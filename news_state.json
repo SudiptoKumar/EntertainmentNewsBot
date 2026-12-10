@@ -1,442 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"662e0acb217dccd45e8679b1d2996f64\"",
-      "last_modified": "Thu, 10 Dec 2026 03:57:09 GMT",
-      "last_checked": "2026-12-10T09:58:16.611805+06:00",
+      "etag": "W/\"7cad2cea682c1c9cf2ccd0c8e88985d6\"",
+      "last_modified": "Thu, 10 Dec 2026 19:27:48 GMT",
+      "last_checked": "2026-12-11T01:28:47.408279+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"8081bd460735daf8a28b066e5080e507\"",
-      "last_modified": "Thu, 10 Dec 2026 03:53:49 GMT",
-      "last_checked": "2026-12-10T09:58:18.195595+06:00",
+      "etag": "W/\"4202e7f46028f1c7b2a07019909e64ba\"",
+      "last_modified": "Thu, 10 Dec 2026 19:27:43 GMT",
+      "last_checked": "2026-12-11T01:28:48.726145+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"ac46afa90383d778a2c4962ecffc9dd8\"",
-      "last_modified": "Thu, 10 Dec 2026 03:50:56 GMT",
-      "last_checked": "2026-12-10T09:58:19.464164+06:00",
+      "etag": "W/\"fe08ef1a197d3324a53496d66b3de8c8\"",
+      "last_modified": "Thu, 10 Dec 2026 19:28:41 GMT",
+      "last_checked": "2026-12-11T01:28:50.106024+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"b28f48213a44a79e1b396771fb8498e9\"",
-      "last_modified": "Thu, 10 Dec 2026 02:55:11 GMT",
-      "last_checked": "2026-12-10T09:58:20.406057+06:00",
+      "etag": "\"8b5b7e77c7e3b1a9d278a76fdd277555\"",
+      "last_modified": "Thu, 10 Dec 2026 19:16:34 GMT",
+      "last_checked": "2026-12-11T01:28:51.315810+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"dae5d27fa2c4c73ea4e2691faa5a1d86\"",
-      "last_modified": "Thu, 10 Dec 2026 01:30:00 GMT",
-      "last_checked": "2026-12-10T09:58:21.434735+06:00",
+      "etag": "W/\"8693f9166a2577c3ee6cf52ac7d00547\"",
+      "last_modified": "Thu, 10 Dec 2026 19:24:56 GMT",
+      "last_checked": "2026-12-11T01:28:52.223273+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-10T09:58:22.533757+06:00",
+      "last_checked": "2026-12-11T01:28:54.020382+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"a0174a01fc32b07ca80282917498daea\"",
-      "last_modified": "Thu, 10 Dec 2026 03:10:22 GMT",
-      "last_checked": "2026-12-10T09:58:23.313548+06:00",
+      "etag": "\"bbb02363150d18c3e99e942fe8baa55f\"",
+      "last_modified": "Thu, 10 Dec 2026 18:00:00 GMT",
+      "last_checked": "2026-12-11T01:28:54.819012+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-10T09:58:26.273739+06:00",
+      "last_checked": "2026-12-11T01:28:57.428068+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Thu, 10 Dec 2026 03:58:26 GMT",
-      "last_checked": "2026-12-10T09:58:26.662722+06:00",
+      "last_modified": "Thu, 10 Dec 2026 19:26:45 GMT",
+      "last_checked": "2026-12-11T01:28:57.932783+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-10T09:58:27.496216+06:00",
+      "last_checked": "2026-12-11T01:28:58.766158+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"f58ab306af675433036fbb292433e43b\"",
-      "last_modified": "Thu, 10 Dec 2026 03:51:28 GMT",
-      "last_checked": "2026-12-10T09:58:28.782033+06:00",
+      "etag": "\"b6eff88d2f68bdb1dca684c1a09780be\"",
+      "last_modified": "Thu, 10 Dec 2026 17:07:19 GMT",
+      "last_checked": "2026-12-11T01:28:59.049311+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-10T09:58:30.967075+06:00",
-      "fail_count": 281,
+      "last_checked": "2026-12-11T01:29:00.427562+06:00",
+      "fail_count": 282,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"fc723b277da5df3bd603a9fb03fdf8d9\"",
-      "last_modified": "Thu, 10 Dec 2026 03:05:36 GMT",
-      "last_checked": "2026-12-10T09:58:31.157888+06:00",
+      "etag": "W/\"27e8d05c67d19e74f9fecab8a1cffb9a\"",
+      "last_modified": "Thu, 10 Dec 2026 14:23:00 GMT",
+      "last_checked": "2026-12-11T01:29:00.673531+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
-      "last_modified": "Wed, 09 Dec 2026 19:13:01 GMT",
-      "last_checked": "2026-12-10T09:58:33.566102+06:00",
+      "last_modified": "Thu, 10 Dec 2026 19:25:54 GMT",
+      "last_checked": "2026-12-11T01:29:02.688358+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-10T09:58:35.331826+06:00",
-      "fail_count": 281,
+      "last_checked": "2026-12-11T01:29:04.292038+06:00",
+      "fail_count": 282,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-10T09:58:35.744133+06:00",
-      "fail_count": 281,
+      "last_checked": "2026-12-11T01:29:04.684243+06:00",
+      "fail_count": 282,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-10T09:58:36.234310+06:00",
-      "fail_count": 281,
+      "last_checked": "2026-12-11T01:29:05.127844+06:00",
+      "fail_count": 282,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-10T09:58:36.403129+06:00",
+      "last_checked": "2026-12-11T01:29:05.364860+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-10T09:58:36.890416+06:00",
-      "fail_count": 281,
+      "last_checked": "2026-12-11T01:29:05.890953+06:00",
+      "fail_count": 282,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-10T09:58:38.116938+06:00",
-      "fail_count": 7,
+      "last_checked": "2026-12-11T01:29:06.458380+06:00",
+      "fail_count": 8,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-10T09:58:38.729091+06:00",
-      "fail_count": 281,
+      "last_checked": "2026-12-11T01:29:07.031496+06:00",
+      "fail_count": 282,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-10T09:58:38.937322+06:00",
-      "fail_count": 281,
+      "last_checked": "2026-12-11T01:29:07.228032+06:00",
+      "fail_count": 282,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-10T09:58:39.449652+06:00",
-      "fail_count": 281,
+      "last_checked": "2026-12-11T01:29:07.800673+06:00",
+      "fail_count": 282,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809": {
-      "title": "Amanda Seyfried Kicks Off ‘SNL’ Debut With “Mamma Mia” Performance, Pitches Third Movie & Does Elizabeth Holmes’ ‘Mean Girls’ Audition",
-      "url": "https://deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809/",
-      "canonical": "deadline.com/2026/12/amanda-seyfried-snl-debut-mamma-mia-3-pitch-1237241809",
-      "published_dt": "2026-12-06T10:58:07+06:00",
-      "published_date": "2026-12-06T10:58:07+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "More than 20 years after making her onscreen debut in the Lorne Michaels-produced Mean Girls, Amanda Seyfried has brought her comedic genius to Saturday Night Live. With her SNL hosting debut this weekend, the two-Oscar nominee joked during her opening monologue tonight that she originally auditioned to play Regina George in the 2004 teen movie. […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-8.44.53-PM-1.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-06T14:37:35.828223+06:00",
-      "last_seen": "2026-12-06T23:42:58.142259+06:00",
-      "importance_score": 23,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Entertainment news about a TV appearance without a release schedule.",
-      "last_ranked_at": "2026-12-06T23:43:40.544226+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/amanda-seyfried-turned-down-snl-quite-bit-times-1237241757": {
-      "title": "Amanda Seyfried Explains Why She Turned Down ‘SNL’ Hosting Spot “Quite A Bit Of Times”: “One Of My Biggest Fears”",
-      "url": "https://deadline.com/2026/12/amanda-seyfried-turned-down-snl-quite-bit-times-1237241757/",
-      "canonical": "deadline.com/2026/12/amanda-seyfried-turned-down-snl-quite-bit-times-1237241757",
-      "published_dt": "2026-12-06T06:13:14+06:00",
-      "published_date": "2026-12-06T06:13:14+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "As Amanda Seyfried makes her Saturday Night Live hosting debut this weekend, she’s overcoming one of her biggest fears. Ahead of tonight’s episode of the NBC sketch comedy show, which also features musical guest Don Toliver, the Oscar nominee explained that she’s turned down the show “quite a bit of times” because “live television” scares […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/NUP_212487_00002.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-06T14:37:36.127167+06:00",
-      "last_seen": "2026-12-06T14:37:36.127187+06:00",
-      "importance_score": 18,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Similar to ID6; no release specifics.",
-      "last_ranked_at": "2026-12-06T23:43:40.544668+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325": {
-      "title": "‘Frisco King’: Samuel L. Jackson & Sylvester Stallone In New Clip For Paramount+ Series From Taylor Sheridan",
-      "url": "https://deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325/",
-      "canonical": "deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325",
-      "published_dt": "2026-12-06T06:00:00+06:00",
-      "published_date": "2026-12-06T06:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Samuel L. Jackson appeared at CCXP in São Paulo, Brazil, to preview a clip from his new series, Frisco King. In the video, Jackson appears alongside Sylvester Stallone, who is helping him buy new clothes and a car to blend in. The new series, written by Taylor Sheridan, will premiere with two episodes on December […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-06T14:37:36.219143+06:00",
-      "last_seen": "2026-12-06T14:37:36.219165+06:00",
-      "importance_score": 33,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Clip preview indicates upcoming series but no confirmed release window; limited release relevance.",
-      "last_ranked_at": "2026-12-06T23:43:40.543924+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738": {
-      "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
-      "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
-      "canonical": "deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738",
-      "published_dt": "2026-12-06T04:49:00+06:00",
-      "published_date": "2026-12-06T04:49:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "As The Boys fans mourn the end of the show’s five-season run, a new look at Vought Rising takes the franchise back to the beginnings. On Saturday at CCXP Brazil, Prime Video released the first trailer for Vought Rising, premiering March 3, 2027 on the platform, teasing the origins of the titular corporations nefarious supe […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-2.41.02-PM.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-06T14:37:36.398284+06:00",
-      "last_seen": "2026-12-06T14:37:36.398303+06:00",
-      "importance_score": 91,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Official premiere date (Mar 3 2027) for the prequel series announced at CCXP Brazil, with trailer and full cast, satisfying release‑only requirements.",
-      "last_ranked_at": "2026-12-06T14:38:25.979650+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-06T14:48:32.647939+06:00"
-    },
-    "variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991": {
-      "title": "Kate McKinnon Crashes ‘SNL’ Cold Open to Grill Bowen Yang as Jensen Huang: We’re Both ‘Straight People Who Look Like Lesbians’",
-      "url": "https://variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991/",
-      "canonical": "variety.com/2026/tv/news/snl-kate-mckinnon-elizabeth-warren-bowen-yang-jensen-huang-1236966991",
-      "published_dt": "2026-12-06T10:55:35+06:00",
-      "published_date": "2026-12-06T10:55:35+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Kate McKinnon returned as Elizabeth Warren on “Saturday Night Live,” making a surprise appearance in a cold open that skewered Nvidia CEO Jensen Huang’s contentious congressional hearing last week. Bowen Yang, who returned to the NBC sketch comedy show last month to debut his impression of the embattled tech billionaire, reprised the role Saturday night, […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/VS-Peacock-SNLAmandaSeyfried-Peacock-10048.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-06T14:37:37.251603+06:00",
-      "last_seen": "2026-12-06T23:43:00.032635+06:00",
-      "importance_score": 23,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Performance highlight lacking release details.",
-      "last_ranked_at": "2026-12-06T23:43:40.544387+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768": {
-      "title": "Amanda Seyfried Says She Turned Down Hosting ‘SNL’ ‘Quite a Bit of Times’ Because Live Television Is ‘One of My Biggest Fears’",
-      "url": "https://variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768/",
-      "canonical": "variety.com/2026/tv/news/amanda-seyfried-turned-down-hosting-snl-biggest-fears-1236966768",
-      "published_dt": "2026-12-06T06:54:49+06:00",
-      "published_date": "2026-12-06T06:54:49+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Amanda Seyfried will overcome one of her biggest fears when she makes her “Saturday Night Live” hosting debut Saturday. The actress recently admitted she’s turned down the show “quite a bit of times” because live television scares her. “I’m about to, finally. I said no quite a bit of times,” she told W Magazine on […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304078472.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-06T14:37:37.405054+06:00",
-      "last_seen": "2026-12-06T14:37:37.405078+06:00",
-      "importance_score": 18,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Interview content without release information.",
-      "last_ranked_at": "2026-12-06T23:43:40.544531+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285": {
-      "title": "'Vought Rising' Trailer: 'The Boys' Prequel Sets Amazon Release Date",
-      "url": "https://variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285/",
-      "canonical": "variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285",
-      "published_dt": "2026-12-06T04:30:00+06:00",
-      "published_date": "2026-12-06T04:30:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Vought-Rising.jpg?w=1000&h=563&crop=1",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-06T14:38:14.291832+06:00",
-      "last_seen": "2026-12-06T14:38:14.291846+06:00",
-      "importance_score": 84,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Official announcement of premiere date provides clear release information across platforms and strong audience interest.",
-      "last_ranked_at": "2026-12-06T23:43:40.542831+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411": {
-      "title": "'Road House 2' Sets Release Date for Jake Gyllenhaal Sequel",
-      "url": "https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411/",
-      "canonical": "variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411",
-      "published_dt": "2026-12-06T04:05:00+06:00",
-      "published_date": "2026-12-06T04:05:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://variety.com/wp-content/uploads/2024/02/MCDROHO_ZU002.jpg?crop=0px%2C0px%2C3000px%2C1688px&resize=1000%2C563",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-06T14:38:19.435474+06:00",
-      "last_seen": "2026-12-06T14:38:19.435490+06:00",
-      "importance_score": 84,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Officially confirmed worldwide release date gives concrete launch details and high anticipation.",
-      "last_ranked_at": "2026-12-06T23:43:40.543206+06:00",
-      "learning_pattern": "sports"
-    },
-    "deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742": {
-      "title": "'Road House 2' Gets Release Date Ahead Of Teaser",
-      "url": "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/",
-      "canonical": "deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742",
-      "published_dt": "2026-12-06T05:08:28+06:00",
-      "published_date": "2026-12-06T05:08:28+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDROHO_ZU002.jpg?w=1024",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-06T14:38:23.129996+06:00",
-      "last_seen": "2026-12-06T14:38:23.130014+06:00",
-      "importance_score": 100,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Official release date (Mar 31 2027) announced for the sequel on Prime Video with full cast details, meeting all release‑only criteria.",
-      "last_ranked_at": "2026-12-06T14:38:25.979476+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-06T14:48:27.711065+06:00"
-    },
-    "deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906": {
-      "title": "Druski Reveals Some Of The Real-Life Shameless Pastors Who Inspired His ‘Collect & Praise’ Role: “Just Calling It How I See It”",
-      "url": "https://deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906/",
-      "canonical": "deadline.com/2026/12/druski-reveals-real-pastors-who-inspired-collect-praise-1237241906",
-      "published_dt": "2026-12-06T22:49:15+06:00",
-      "published_date": "2026-12-06T22:49:15+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "As he brings his greedy megachurch pastor character to Netflix in Collect & Praise, Druski is backing up his comedic portrayal with some receipts. The viral comedian, who stars as Pastor Dru in the semi-scripted comedy series, took to social media with a comparison showing that the pastor’s money-hungry schemes are lifted from real faith […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/0X5A9206_R.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-06T23:42:57.131931+06:00",
-      "last_seen": "2026-12-06T23:42:57.131948+06:00",
-      "importance_score": 0,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Unscored fallback; withheld from publication.",
-      "last_ranked_at": "2026-12-07T15:34:52.674554+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081": {
-      "title": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
-      "url": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
-      "canonical": "variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081",
-      "published_dt": "2026-12-06T23:20:00+06:00",
-      "published_date": "2026-12-06T23:20:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST, throughout the day. The 52nd annual vote arrives at a pivotal point in the season. LAFCA has long been the West Coast critics’ counterweight to the industry consensus, a group as […]",
-      "image": "https://variety.com/wp-content/uploads/2024/12/los-angeles-film-critics-association-awards-the-zone-of-v0-4Xi71xnppVy9PTSFqThEWiIVnESGKBrqjSt1uk7dsLY.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-06T23:42:58.344197+06:00",
-      "last_seen": "2026-12-06T23:42:58.344214+06:00",
-      "importance_score": 27,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Lists award winners without any upcoming release information, resulting in the lowest release relevance score.",
-      "last_ranked_at": "2026-12-07T15:34:52.674436+06:00",
-      "learning_pattern": ""
-    },
-    "tamil.filmibeat.com/news/december-11-theatre-release-movies-list-188017.html": {
-      "title": "ஒரே நாளில் இத்தனை படங்களா? டிசம்பர் 11-ல் பட மழை... களைகட்டும் தியேட்டர்கள்! | December 11 Theatre Release Movies List  - Tamil Filmibeat",
-      "url": "https://tamil.filmibeat.com/news/december-11-theatre-release-movies-list-188017.html",
-      "canonical": "tamil.filmibeat.com/news/december-11-theatre-release-movies-list-188017.html",
-      "published_dt": "2026-12-06T13:09:01+06:00",
-      "published_date": "2026-12-06T13:09:01+06:00",
-      "source": "tamil.filmibeat.com",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://images.filmibeat.com/ta/img/2026/12/three1-63271796540884.jpg",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-06T23:43:32.823037+06:00",
-      "last_seen": "2026-12-06T23:43:32.823056+06:00",
-      "importance_score": 66,
-      "priority_type": "Theatrical Releases / Re-releases",
-      "priority_tier": 1,
-      "priority_rank": 5,
-      "sector": "Indian",
-      "rank_reason": "Provides a list of theatrical releases with specific date and venue, relevant to Indian audience.",
-      "last_ranked_at": "2026-12-06T23:43:40.543257+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/2026/12/naza-drops-guardian-hollywood-landscape-less-censorious-1237239464": {
       "title": "Neon Boarding ‘NAZA’ Proves Hollywood Distribution Landscape “Less Censorious” Than Before, Says Producer James Wilson",
       "url": "https://deadline.com/2026/12/naza-drops-guardian-hollywood-landscape-less-censorious-1237239464/",
@@ -1630,13 +1340,13 @@
       "status": "pending",
       "first_seen": "2026-12-10T09:58:16.837032+06:00",
       "last_seen": "2026-12-10T09:58:16.837052+06:00",
-      "importance_score": 77,
+      "importance_score": 90,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Festival premiere announced for Sundance – provides a release window (next month) and notable platform (festival).",
-      "last_ranked_at": "2026-12-10T10:00:04.744044+06:00",
+      "sector": "Hollywood",
+      "rank_reason": "Announces documentary screenings at Sundance but lacks specific release windows; therefore score remains below publishable threshold.",
+      "last_ranked_at": "2026-12-11T01:29:38.813125+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/makkal-kaavalan-k-manikandan-birla-studios-censorship-1237246344": {
@@ -1679,13 +1389,13 @@
       "status": "pending",
       "first_seen": "2026-12-10T09:58:18.016881+06:00",
       "last_seen": "2026-12-10T09:58:18.016901+06:00",
-      "importance_score": 51,
-      "priority_type": "Season Renewals / New Season Updates",
+      "importance_score": 100,
+      "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
-      "priority_rank": 7,
+      "priority_rank": 6,
       "sector": "International",
-      "rank_reason": "Award announcement at CinemaCon – notable industry event but no release of content, so score stays below publishable threshold.",
-      "last_ranked_at": "2026-12-10T10:00:04.744413+06:00",
+      "rank_reason": "Mentions an industry honor without any release information; thus it is not a publishable release story.",
+      "last_ranked_at": "2026-12-11T01:29:38.812917+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282": {
@@ -1703,13 +1413,13 @@
       "status": "pending",
       "first_seen": "2026-12-10T09:58:18.164196+06:00",
       "last_seen": "2026-12-10T09:58:18.164215+06:00",
-      "importance_score": 45,
-      "priority_type": "Season Renewals / New Season Updates",
+      "importance_score": 100,
+      "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "International",
-      "rank_reason": "Screenplay reading announced; no release date or platform, thus not a publishable release story.",
-      "last_ranked_at": "2026-12-10T10:00:04.744523+06:00",
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Highlights a screenplay reading event without a confirmed release date or platform, so it does not qualify as a release announcement.",
+      "last_ranked_at": "2026-12-11T01:29:38.813010+06:00",
       "learning_pattern": ""
     },
     "variety.com/lists/best-netflix-movies-2026": {
@@ -1882,84 +1592,468 @@
       "last_ranked_at": "2026-12-10T10:00:04.743621+06:00",
       "learning_pattern": "",
       "posted_at": "2026-12-10T10:13:36.512303+06:00"
+    },
+    "deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952": {
+      "title": "Linden Entertainment Signs ‘The Mummy: Book Of The Dead’s Tara Emad",
+      "url": "https://deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952/",
+      "canonical": "deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952",
+      "published_dt": "2026-12-11T00:58:23+06:00",
+      "published_date": "2026-12-11T00:58:23+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Linden Entertainment has signed Tara Emad, the Egyptian-Montenegrin actress who’s set to make her Hollywood debut in Matt Bettinelli and Olpin Tyler Gillett’s The Mummy: Book of The Dead, starring alongside Academy Award winners Brendan Fraser and Rachel Weisz. Plot and character details for the film have been kept under wraps. The first film […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2306411762_30000b.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:47.687820+06:00",
+      "last_seen": "2026-12-11T01:28:47.687837+06:00",
+      "importance_score": 61,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Casting of Tara Emad announced for upcoming film; lacks release schedule, keeping total under 80.",
+      "last_ranked_at": "2026-12-11T01:29:38.813323+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948": {
+      "title": "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
+      "url": "https://deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948/",
+      "canonical": "deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948",
+      "published_dt": "2026-12-11T00:45:00+06:00",
+      "published_date": "2026-12-11T00:45:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Netflix‘s The Corrections has rounded out its core cast with another high-profile hire. Sarah Pidgeon, coming off an Emmy nomination for her breakout role in FX’s Love Story: John F. Kennedy Jr. & Carolyn Bessette, is set to star opposite Meryl Streep, Kevin Kline, Ebon Moss-Bachrach and Alden Ehrenreich in the limited drama from Paramount […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Sarah-Pidgeon.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:47.778393+06:00",
+      "last_seen": "2026-12-11T01:28:47.778411+06:00",
+      "importance_score": 60,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Sarah Pidgeon joins Netflix series; no release window provided.",
+      "last_ranked_at": "2026-12-11T01:29:38.813417+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915": {
+      "title": "Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special ‘Open. Now.’",
+      "url": "https://deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915/",
+      "canonical": "deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915",
+      "published_dt": "2026-12-11T00:26:50+06:00",
+      "published_date": "2026-12-11T00:26:50+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Comedy Dynamics will release Open. Now., the debut stand-up comedy special from comedian, actor and television writer Feraz Ozel, on Prime Video, Apple TV and more on Tuesday, December 15. The special blends observational comedy, personal storytelling and musical accompaniment to explore the complexities of growing up Afghan-Pakistani in America. With his guitar in […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/FerazOzel_OpenNow_Still05.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-11T01:28:47.875627+06:00",
+      "last_seen": "2026-12-11T01:28:47.875644+06:00",
+      "importance_score": 85,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "Official announcement of debut stand‑up special ‘Open. Now.’ releasing on Prime Video and Apple TV on Dec 15, 2026 with clear platform and date.",
+      "last_ranked_at": "2026-12-11T01:29:38.811331+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-11T01:43:43.484736+06:00"
+    },
+    "deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902": {
+      "title": "Molly Shannon Latest To Join Netflix’s ‘Non-Refundable’",
+      "url": "https://deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902/",
+      "canonical": "deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902",
+      "published_dt": "2026-12-11T00:15:39+06:00",
+      "published_date": "2026-12-11T00:15:39+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Molly Shannon has closed on a role in Non-Refundable, Netflix’s new comedy starring Millie Bobby Brown and Jack Innanen, sources tell Deadline. Reps for Netflix declined comment. Shannon is the latest SNL alum to join in a mystery role, following John Higgins and Melissa Villaseñor. Others in the cast include Ayden Mayeri, Avantika, Nicholas […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Molly-Shannon.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:48.042071+06:00",
+      "last_seen": "2026-12-11T01:28:48.042088+06:00",
+      "importance_score": 54,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Molly Shannon added to Netflix series; no release date disclosed.",
+      "last_ranked_at": "2026-12-11T01:29:38.813991+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282": {
+      "title": "Mekki Leeper’s ‘New Money’ Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot",
+      "url": "https://deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282/",
+      "canonical": "deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282",
+      "published_dt": "2026-12-11T00:00:00+06:00",
+      "published_date": "2026-12-11T00:00:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Prime Video’s workplace comedy series New Money has cast five who will join creator, writer and star Mekki Leeper as series regulars: Zack Fox (Abbott Elementary) as Aaron, Holmes (Overcompensating) as Cassie, Chad Damiani (Stampdown) as Doug, and Rachel Kaly (Jury Duty: Company Retreat) as Lauren. In addition to casting, the show has also […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/new-money.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:48.313804+06:00",
+      "last_seen": "2026-12-11T01:28:48.313823+06:00",
+      "importance_score": 59,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Series casting announced without release window; total under 80.",
+      "last_ranked_at": "2026-12-11T01:29:38.813787+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800": {
+      "title": "‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Are An Unlikely Duo In New CBS Series",
+      "url": "https://deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800/",
+      "canonical": "deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800",
+      "published_dt": "2026-12-11T00:00:00+06:00",
+      "published_date": "2026-12-11T00:00:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "CBS has released the trailer for Einstein, the new series starring Matthew Gray Gubler and Melissa Fumero. Monk creator Andy Breckman is executive producer and showrunner of the comedy-drama, which premieres Friday, February 12 at 8 p.m. ET/PT on CBS and streams on Paramount+. Take a sneak peek at the unlikely duo in the video […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/matthew-gray-gubler-einstein-cbs-trailer.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-11T01:28:48.437859+06:00",
+      "last_seen": "2026-12-11T01:28:48.437876+06:00",
+      "importance_score": 83,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
+      "sector": "Hollywood",
+      "rank_reason": "Official trailer release confirming series ‘Einstein’ premieres Feb 12, 2027 on CBS and streams on Paramount+. Provides release date and platform.",
+      "last_ranked_at": "2026-12-11T01:29:38.812118+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-11T01:43:48.210616+06:00"
+    },
+    "deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031": {
+      "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eric Kripke",
+      "url": "https://deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031/",
+      "canonical": "deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031",
+      "published_dt": "2026-12-11T00:00:00+06:00",
+      "published_date": "2026-12-11T00:00:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Sony Pictures Television’s The Boys franchise continues, and so does the studio’s relationship with Paul Grellong, developer, executive producer and showrunner of the upcoming prequel Vought Rising. Under the new pact — Grellong’s fourth consecutive multi-year overall agreement with Sony Pictures Television — he will continue to serve as showrunner and executive producer on […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Paul-Grellong-Vought-Rising-1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:48.616069+06:00",
+      "last_seen": "2026-12-11T01:28:48.616087+06:00",
+      "importance_score": 59,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Deal announcement includes development of new drama but no release schedule; total stays under 80.",
+      "last_ranked_at": "2026-12-11T01:29:38.813716+06:00",
+      "learning_pattern": "celebrity_lifestyle"
+    },
+    "variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066": {
+      "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
+      "canonical": "variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066",
+      "published_dt": "2026-12-11T01:00:00+06:00",
+      "published_date": "2026-12-11T01:00:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Colin Farrell has signed on to star in “We Begin at the End,” a new drama from A24 that has landed at Prime Video, which won a competitive bidding war for the property. The series is based on the novel by Chris Whitaker, and comes from David E. Kelley and Boo Killebrew, who co-wrote the […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Collin-Farrell-We-Begin-at-the-End.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:48.865888+06:00",
+      "last_seen": "2026-12-11T01:28:48.865907+06:00",
+      "importance_score": 62,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Reports Colin Farrell attached to A24 series on Prime Video; no release date disclosed, so score stays below publishable threshold.",
+      "last_ranked_at": "2026-12-11T01:29:38.813219+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424": {
+      "title": "‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending",
+      "url": "https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/",
+      "canonical": "variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424",
+      "published_dt": "2026-12-11T00:45:40+06:00",
+      "published_date": "2026-12-11T00:45:40+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "SPOILER ALERT: This story discusses major plot points, including the ending for “Wild Horse Nine,” currently playing in theaters. Martin McDonagh’s “Wild Horse Nine” is a film about isolation and regret. Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/WHN-00367_v1_crop.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:48.996275+06:00",
+      "last_seen": "2026-12-11T01:28:48.996294+06:00",
+      "importance_score": 54,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Analysis of film ending; no new release info, keeping score low.",
+      "last_ranked_at": "2026-12-11T01:29:38.813890+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738": {
+      "title": "‘Love Story’ Star Sarah Pidgeon Joins ‘The Corrections’ Series at Netflix",
+      "url": "https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738/",
+      "canonical": "variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738",
+      "published_dt": "2026-12-11T00:30:00+06:00",
+      "published_date": "2026-12-11T00:30:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Sarah Pidgeon has joined “The Corrections” series adaptation at Netflix, Variety has learned. Pidgeon will star in the series alongside previously announced cast members Meryl Streep, Kevin Kline, Alden Ehrenreich, and Ebon Moss-Bachrach. “The Corrections” is based on the book of the same name by Jonathan Franzen. The logline describes the show as “a sharply […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Sarah-Pidgeon-Headshot_Credit-PictureGroup-for-FXJPG-e1796853524679.jpeg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:49.092545+06:00",
+      "last_seen": "2026-12-11T01:28:49.092562+06:00",
+      "importance_score": 60,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Duplicate casting news without release details; score remains below publishable level.",
+      "last_ranked_at": "2026-12-11T01:29:38.813513+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532": {
+      "title": "James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct ‘Two Event-Scale Theatrical Tentpoles’",
+      "url": "https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
+      "canonical": "variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532",
+      "published_dt": "2026-12-11T00:22:58+06:00",
+      "published_date": "2026-12-11T00:22:58+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "James Cameron is getting into business with Skydance. The blockbuster director of “Titanic” and “Avatar” and his company Lightstorm have signed an exclusive partnership with the sprawling conglomerate. Under the agreement, Cameron will develop, write and produce original stories across film and television and will direct two event-scale theatrical tentpoles. “Incredibly excited to welcome my […]",
+      "image": "https://variety.com/wp-content/uploads/2025/12/james-cameron.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:49.238245+06:00",
+      "last_seen": "2026-12-11T01:28:49.238267+06:00",
+      "importance_score": 59,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "James Cameron overall deal announced; no specific release dates, so score remains below publishable threshold.",
+      "last_ranked_at": "2026-12-11T01:29:38.813611+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/shopping/news/kpop-demon-hunters-pottery-barn-kids-collection-shop-online-1236971507": {
+      "title": "‘KPop Demon Hunters’ Launches Pottery Barn Kids Collection Featuring Bedding, Backpacks and Derpy Tiger Decor",
+      "url": "https://variety.com/2026/shopping/news/kpop-demon-hunters-pottery-barn-kids-collection-shop-online-1236971507/",
+      "canonical": "variety.com/2026/shopping/news/kpop-demon-hunters-pottery-barn-kids-collection-shop-online-1236971507",
+      "published_dt": "2026-12-11T00:07:16+06:00",
+      "published_date": "2026-12-11T00:07:16+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "The merchandising juggernaut that is “KPop Demon Hunters” has made its way to Pottery Barn Kids, which unveiled a sprawling collection of bedding, home decor and school accessories inspired by the Netflix animated blockbuster. Among the highlights of the 22-item collection are glow-in-the-dark organic cotton sheets ($99-$159), a Huntr/x light-up pillow ($49.50) and an illuminated […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:49.375876+06:00",
+      "last_seen": "2026-12-11T01:28:49.375893+06:00",
+      "importance_score": 52,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Merch collection announced; not a release of a title, score stays below 80.",
+      "last_ranked_at": "2026-12-11T01:29:38.814081+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/digital/columns/gwyneth-paltrow-podcast-avengers-doomsday-appearance-1236971020": {
+      "title": "Gwyneth Paltrow on Goop Podcasting and Possible ‘Avengers: Doomsday’ Appearance: ‘I Don’t Think So, but I’m Not 100% Sure’",
+      "url": "https://variety.com/2026/digital/columns/gwyneth-paltrow-podcast-avengers-doomsday-appearance-1236971020/",
+      "canonical": "variety.com/2026/digital/columns/gwyneth-paltrow-podcast-avengers-doomsday-appearance-1236971020",
+      "published_dt": "2026-12-10T23:56:46+06:00",
+      "published_date": "2026-12-10T23:56:46+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Gwyneth Paltrow is remaining very coy about her possible return to “Avengers: Doomsday.” When asked by Variety on Wednesday night if she’s in the movie, the Oscar winner smiled. “I don’t think so, but I’m not 100% sure,” she said. Variety caught up with Paltrow at her Goop and Netflix launch reception for her video […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/98th-Annual-Oscars-Arrivals-1000_d53beb.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-11T01:28:49.843137+06:00",
+      "last_seen": "2026-12-11T01:28:49.843156+06:00",
+      "importance_score": 36,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Speculative comment about possible cameo; no official confirmation, total well below publishable threshold.",
+      "last_ranked_at": "2026-12-11T01:29:38.814200+06:00",
+      "learning_pattern": ""
+    },
+    "netflix.com/tudum/articles/fight-for-84-release-date-cast-news": {
+      "title": "Fight for ‘84 Movie: Jamie Foxx Boxing Drama Plot, Release Date, News, Trailer - Netflix Tudum",
+      "url": "https://www.netflix.com/tudum/articles/fight-for-84-release-date-cast-news",
+      "canonical": "netflix.com/tudum/articles/fight-for-84-release-date-cast-news",
+      "published_dt": "2026-12-10T19:00:00+06:00",
+      "published_date": "2026-12-10T19:00:00+06:00",
+      "source": "Netflix Tudum",
+      "region": "Entertainment",
+      "excerpt": "N o n e",
+      "image": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQYMZGT2OTGPoAxK5iAUnOqx3bU9jp5cICPyN0LnKwRujAXbOmbwvw9idbE_v6d9w0qVu4-q764T6PcgzXkD24m_DncYnlh9yvvvS3gUHK0R-2ZgiWyHQwq5aa8CicDWIoVvsXFv-5gzfXYbVa8xY3vonjfk.jpg?r=c8b",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-11T01:29:19.310218+06:00",
+      "last_seen": "2026-12-11T01:29:19.310235+06:00",
+      "importance_score": 78,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "Provides a confirmed streaming release date and platform for the new Jamie Foxx boxing drama.",
+      "last_ranked_at": "2026-12-11T01:29:38.811461+06:00",
+      "learning_pattern": "sports"
+    },
+    "about.netflix.com/en/news/echoes-of-a-killer-comes-to-netflix-on-february-12": {
+      "title": "'Echoes of a Killer' comes to Netflix on February 12 -  About Netflix",
+      "url": "http://about.netflix.com/en/news/echoes-of-a-killer-comes-to-netflix-on-february-12",
+      "canonical": "about.netflix.com/en/news/echoes-of-a-killer-comes-to-netflix-on-february-12",
+      "published_dt": "2026-12-10T17:32:29+06:00",
+      "published_date": "2026-12-10T17:32:29+06:00",
+      "source": "about.netflix.com",
+      "region": "Entertainment",
+      "excerpt": "N o n e",
+      "image": "https://images.ctfassets.net/4cd45et68cgf/6iUPzqecAugoeIzc7weaza/d60af921556f1fd85d526144c378bec3/Captura_de_pantalla_2026-12-10_a_las_11.44.51.png",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-11T01:29:19.497032+06:00",
+      "last_seen": "2026-12-11T01:29:19.497048+06:00",
+      "importance_score": 78,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "International",
+      "rank_reason": "Officially announces the release date and platform for the Spanish‑origin drama series.",
+      "last_ranked_at": "2026-12-11T01:29:38.811482+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671": {
+      "title": "'Knight Of The Seven Kingdoms' Sets Season 2 Release Date; Trailer",
+      "url": "https://deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671/",
+      "canonical": "deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671",
+      "published_dt": "2026-12-10T22:55:29+06:00",
+      "published_date": "2026-12-10T22:55:29+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "N o n e",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Seven-Kingdoms-S2.jpg?w=576",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-11T01:29:19.666588+06:00",
+      "last_seen": "2026-12-11T01:29:19.666603+06:00",
+      "importance_score": 81,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
+      "sector": "Hollywood",
+      "rank_reason": "Official HBO announcement sets Season 2 premiere for Feb 21, 2027 on HBO/HBO Max, providing clear date and platform.",
+      "last_ranked_at": "2026-12-11T01:29:38.812671+06:00",
+      "learning_pattern": ""
+    },
+    "tamil.filmibeat.com/ott/list-of-movies-releasing-on-ott-tomorrow-december-11-188239.html": {
+      "title": "OTT Release: மிஸ் பண்ணிடாதீங்க.. நாளை ஒரே நாளில் ஓடிடியில் இத்தனை படங்களா?  | List of Movies Releasing on OTT Tomorrow, December 11 - Tamil Filmibeat",
+      "url": "https://tamil.filmibeat.com/ott/list-of-movies-releasing-on-ott-tomorrow-december-11-188239.html",
+      "canonical": "tamil.filmibeat.com/ott/list-of-movies-releasing-on-ott-tomorrow-december-11-188239.html",
+      "published_dt": "2026-12-10T13:40:53+06:00",
+      "published_date": "2026-12-10T13:40:53+06:00",
+      "source": "tamil.filmibeat.com",
+      "region": "Entertainment",
+      "excerpt": "N o n e",
+      "image": "https://images.filmibeat.com/ta/img/2026/12/13-59911796888429.jpg",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-11T01:29:22.290546+06:00",
+      "last_seen": "2026-12-11T01:29:22.290565+06:00",
+      "importance_score": 60,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Indian",
+      "rank_reason": "Lists a batch of regional films releasing on OTT platforms on a specific date, confirming their availability.",
+      "last_ranked_at": "2026-12-11T01:29:38.811708+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434": {
+      "title": "'The Spot': Claire Danes, Ewan McGregor Are Suspected of Hit and Run",
+      "url": "https://variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434/",
+      "canonical": "variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434",
+      "published_dt": "2026-12-10T23:30:00+06:00",
+      "published_date": "2026-12-10T23:30:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "N o n e",
+      "image": "https://variety.com/wp-content/uploads/2026/12/The-Spot-hulu.jpg?w=1000&h=563&crop=1",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "posted",
+      "first_seen": "2026-12-11T01:29:24.021947+06:00",
+      "last_seen": "2026-12-11T01:29:24.021965+06:00",
+      "importance_score": 82,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
+      "sector": "Hollywood",
+      "rank_reason": "Official trailer and schedule announce ‘The Spot’ debuting Jan 13, 2027 on Hulu with weekly episodes thereafter.",
+      "last_ranked_at": "2026-12-11T01:29:38.812218+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-11T01:43:53.283359+06:00"
+    },
+    "variety.com/2026/film/news/fathom-big-screen-classics-godfather-poltergeist-1236970701": {
+      "title": "Fathom Big Screen Classics Releases: 'The Godfather,' 'Poltergeist'",
+      "url": "https://variety.com/2026/film/news/fathom-big-screen-classics-godfather-poltergeist-1236970701/",
+      "canonical": "variety.com/2026/film/news/fathom-big-screen-classics-godfather-poltergeist-1236970701",
+      "published_dt": "2026-12-10T21:00:00+06:00",
+      "published_date": "2026-12-10T21:00:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "N o n e",
+      "image": "https://variety.com/wp-content/uploads/2022/03/godfather-1.png?w=1000&h=563&crop=1",
+      "discovery": "exa",
+      "source_pool": "primary",
+      "status": "pending",
+      "first_seen": "2026-12-11T01:29:26.339312+06:00",
+      "last_seen": "2026-12-11T01:29:26.339331+06:00",
+      "importance_score": 82,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
+      "sector": "Hollywood",
+      "rank_reason": "Announces specific theatrical dates and venues for classic films, confirming release windows for 2027.",
+      "last_ranked_at": "2026-12-11T01:29:38.812430+06:00",
+      "learning_pattern": ""
     }
   },
   "events": {
-    "welcome_to_el_bulli_nov20_2026": {
-      "event_id": "welcome_to_el_bulli_nov20_2026",
-      "canonical_url": "about.netflix.com/en/news/netflix-releases-welcome-to-el-bulli-on-november-20",
-      "original_url": "https://about.netflix.com/en/news/netflix-releases-welcome-to-el-bulli-on-november-20",
-      "source": "about.netflix.com",
-      "region": "Entertainment",
-      "topic": "Release Dates",
-      "institution": "Netflix",
-      "event_cluster_id": "evt_db98d36b55",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Welcome to El Bulli",
-      "summary": "Netflix announced the series will premiere on November 20, 2026.",
-      "highlights": [
-        "Premieres on Netflix on Nov 20 2026",
-        "Six 45‑minute episodes",
-        "World premiere at the San Sebastián International Film Festival"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-10T17:16:05+06:00",
-      "selected_at": "2026-11-10T22:57:17.596456+06:00",
-      "status": "published",
-      "message_id": 1300
-    },
-    "bucks_harbor_theatrical_run_dec_4_2026": {
-      "event_id": "bucks_harbor_theatrical_run_dec_4_2026",
-      "canonical_url": "deadline.com/2026/11/bucks-harbor-theatrical-release-plus-exclusive-clip-1237218341",
-      "original_url": "https://deadline.com/2026/11/bucks-harbor-theatrical-release-plus-exclusive-clip-1237218341/",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "topic": "Theatrical Releases",
-      "institution": "Firehouse DCTV’s Cinema for Documentary Film",
-      "event_cluster_id": "evt_15a00f2b29",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Bucks Harbor",
-      "summary": "Award‑winning documentary begins its Oscar‑qualifying theatrical run in New York.",
-      "highlights": [
-        "Opens Dec 4 at Firehouse: DCTV’s Cinema for Documentary Film in Manhattan",
-        "Oscar‑qualifying run for Academy consideration",
-        "Winner of multiple awards including Berlin Ecumenical Jury Prize"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-10T23:00:00+06:00",
-      "selected_at": "2026-11-11T04:24:45.333363+06:00",
-      "status": "published",
-      "message_id": 1302
-    },
-    "ink_release": {
-      "event_id": "ink_release",
-      "canonical_url": "netflix.com/tudum/articles/ink-release-date-danny-boyle-movie",
-      "original_url": "https://www.netflix.com/tudum/articles/ink-release-date-danny-boyle-movie",
-      "source": "Netflix Tudum",
-      "region": "Entertainment",
-      "topic": "Release Dates",
-      "institution": "Netflix",
-      "event_cluster_id": "evt_6b2a906558",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Ink",
-      "summary": "Danny Boyle's new film Ink will hit select theaters Dec 11, 2026 and stream on Netflix Jan 8, 2027 in the US and Latin America.",
-      "highlights": [
-        "Select‑theater release set for Dec 11, 2026",
-        "Netflix streaming begins Jan 8, 2027 (US & LATAM)",
-        "Based on James Graham’s Tony‑winning play"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-10T20:30:00+06:00",
-      "selected_at": "2026-11-11T13:40:09.097368+06:00",
-      "status": "published",
-      "message_id": 1304
-    },
     "avengers_doomsday_release": {
       "event_id": "avengers_doomsday_release",
       "canonical_url": "disneyplus.com/en-sg/explore/articles/2026-binge-watch-guide",
@@ -3453,6 +3547,81 @@
       "selected_at": "2026-12-10T10:13:41.280400+06:00",
       "status": "published",
       "message_id": 1364
+    },
+    "open_now_release": {
+      "event_id": "open_now_release",
+      "canonical_url": "deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915",
+      "original_url": "https://deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Comedy Dynamics",
+      "event_cluster_id": "evt_b18839c6d1",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Open. Now.",
+      "summary": "Feraz Ozel’s debut stand‑up special debuts on Prime Video and Apple TV on Dec 15.",
+      "highlights": [
+        "Releases Dec 15 on Prime Video, Apple TV and other platforms",
+        "Blends observational comedy, personal storytelling and musical accompaniment",
+        "Explores growing up Afghan‑Pakistani in America"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-11T00:26:50+06:00",
+      "selected_at": "2026-12-11T01:43:43.484853+06:00",
+      "status": "published",
+      "message_id": 1365
+    },
+    "einstein_trailer": {
+      "event_id": "einstein_trailer",
+      "canonical_url": "deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800",
+      "original_url": "https://deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "CBS",
+      "event_cluster_id": "evt_cb1bc410e1",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Einstein",
+      "summary": "CBS comedy‑drama series starring Matthew Gray Gubler and Melissa Fumero premieres Feb 12 on CBS and Paramount+.",
+      "highlights": [
+        "Premiere set for Friday, February 12 at 8 p.m. ET/PT",
+        "Series streams concurrently on Paramount+",
+        "Gubler also serves as producer and designed the title sequence"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-11T00:00:00+06:00",
+      "selected_at": "2026-12-11T01:43:48.210648+06:00",
+      "status": "published",
+      "message_id": 1366
+    },
+    "the_spot_premiere": {
+      "event_id": "the_spot_premiere",
+      "canonical_url": "variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434",
+      "original_url": "https://variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434/",
+      "source": "Variety",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Hulu",
+      "event_cluster_id": "evt_d0d08fb38f",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "The Spot",
+      "summary": "A surgeon and her husband suspect she caused a child's hit‑and‑run death, spiraling into dark secrets.",
+      "highlights": [
+        "Premieres on Hulu Jan 13 2027",
+        "New episodes drop weekly on Wednesdays",
+        "Season finale set for Mar 3 2027"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-10T23:30:00+06:00",
+      "selected_at": "2026-12-11T01:43:53.283390+06:00",
+      "status": "published",
+      "message_id": 1367
     }
   },
   "event_clusters": {
@@ -23279,12 +23448,105 @@
       "confidence": 0.6,
       "last_seen": "2026-12-10T10:00:04.793546+06:00",
       "headline": "‘Makkal Kaavalan’ Producers Win Battle With CBFC Over Modifying Ambedkar’s Name"
+    },
+    "evt_b18839c6d1": {
+      "event_id": "evt_b18839c6d1",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-11T01:29:38.902185+06:00",
+      "headline": "Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special ‘Open. Now.’"
+    },
+    "evt_cb1bc410e1": {
+      "event_id": "evt_cb1bc410e1",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-11T01:29:38.902198+06:00",
+      "headline": "‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Are An Unlikely Duo In New CBS Series"
+    },
+    "evt_d0d08fb38f": {
+      "event_id": "evt_d0d08fb38f",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-11T01:29:38.902201+06:00",
+      "headline": "'The Spot': Claire Danes, Ewan McGregor Are Suspected of Hit and Run"
+    },
+    "evt_e053aac254": {
+      "event_id": "evt_e053aac254",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-11T01:29:38.902204+06:00",
+      "headline": "Fathom Big Screen Classics Releases: 'The Godfather,' 'Poltergeist'"
+    },
+    "evt_a53f1037e0": {
+      "event_id": "evt_a53f1037e0",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-11T01:29:38.902205+06:00",
+      "headline": "'Knight Of The Seven Kingdoms' Sets Season 2 Release Date; Trailer"
+    },
+    "evt_0808511c4f": {
+      "event_id": "evt_0808511c4f",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-11T01:29:38.902207+06:00",
+      "headline": "Kinepolis CEO Eddy Duquenne Set For CinemaCon Honor"
+    },
+    "evt_cdce44ec31": {
+      "event_id": "evt_cdce44ec31",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-11T01:29:38.902210+06:00",
+      "headline": "‘Being Heumann’: Read The Screenplay About The Activists Who Changed The Course Of Disability Rights"
+    },
+    "evt_49d4d98c21": {
+      "event_id": "evt_49d4d98c21",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-11T01:29:38.902212+06:00",
+      "headline": "Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletubbies"
     }
   },
   "posted_event_ids": [
-    "evt_d31d452aee",
-    "evt_b42dbe6ff2",
-    "evt_de29c10f1e",
     "evt_46921f7652",
     "evt_f3a203adc3",
     "evt_994e9b1e29",
@@ -23781,13 +24043,12 @@
     "evt_b950d945a5",
     "evt_628d3b1c84",
     "evt_1d962c8f70",
-    "evt_c644425576"
+    "evt_c644425576",
+    "evt_b18839c6d1",
+    "evt_cb1bc410e1",
+    "evt_d0d08fb38f"
   ],
   "recent_titles": [
-    "the housemaid s secret",
-    "the beekeeper 2",
-    "frisco king",
-    "street fighter",
     "red rising",
     "bill shankly",
     "the julia set",
@@ -24187,7 +24448,10 @@
     "chasing shadows",
     "squid game the vip challenge",
     "the beloved",
-    "makkal kaavalan"
+    "makkal kaavalan",
+    "open now",
+    "einstein",
+    "the spot"
   ],
   "work_memory": {
     "you can see everything": {
@@ -24385,33 +24649,6 @@
       },
       "last_published_at": "2026-10-14T03:24:51.934329+06:00"
     },
-    "mtv video music awards": {
-      "title": "MTV Video Music Awards",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T11:59:07.826324+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T11:59:07.826329+06:00"
-      },
-      "last_published_at": "2026-09-11T11:59:07.826327+06:00"
-    },
-    "hawaii five o": {
-      "title": "Hawaii Five-O",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T11:59:13.302501+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T11:59:13.302506+06:00"
-      },
-      "last_published_at": "2026-09-11T11:59:13.302504+06:00"
-    },
-    "time zone capital": {
-      "title": "Time Zone Capital",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T11:59:18.578926+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T11:59:18.578931+06:00"
-      },
-      "last_published_at": "2026-09-11T11:59:18.578929+06:00"
-    },
     "being heumann": {
       "title": "Being Heumann",
       "sector": "Hollywood",
@@ -24432,15 +24669,6 @@
       },
       "last_published_at": "2026-11-13T22:23:44.934280+06:00"
     },
-    "whalefall": {
-      "title": "Whalefall",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T11:59:33.593268+06:00",
-      "published_events": {
-        "Trailer Releases": "2026-09-11T11:59:33.593272+06:00"
-      },
-      "last_published_at": "2026-09-11T11:59:33.593271+06:00"
-    },
     "minotaur": {
       "title": "Minotaur",
       "sector": "International",
@@ -24451,42 +24679,6 @@
       },
       "last_published_at": "2026-11-04T22:29:16.377475+06:00"
     },
-    "the gentlemen": {
-      "title": "The Gentlemen",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T16:55:21.908724+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T16:55:21.908733+06:00"
-      },
-      "last_published_at": "2026-09-11T16:55:21.908729+06:00"
-    },
-    "is it cake halloween": {
-      "title": "Is It Cake? Halloween",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T16:55:27.401082+06:00",
-      "published_events": {
-        "Season Renewals / New Season Updates": "2026-09-11T16:55:27.401088+06:00"
-      },
-      "last_published_at": "2026-09-11T16:55:27.401086+06:00"
-    },
-    "all a sudden": {
-      "title": "All Of A Sudden",
-      "sector": "International",
-      "first_published_at": "2026-09-11T16:55:32.868990+06:00",
-      "published_events": {
-        "Trailer Releases": "2026-09-11T16:55:32.868998+06:00"
-      },
-      "last_published_at": "2026-09-11T16:55:32.868995+06:00"
-    },
-    "the smell apples": {
-      "title": "The Smell of Apples",
-      "sector": "International",
-      "first_published_at": "2026-09-11T16:55:38.346278+06:00",
-      "published_events": {
-        "OTT Platform Acquisition / Streaming Rights": "2026-09-11T16:55:38.346286+06:00"
-      },
-      "last_published_at": "2026-09-11T16:55:38.346283+06:00"
-    },
     "disney": {
       "title": "Disney",
       "sector": "International",
@@ -24495,51 +24687,6 @@
         "New Movie / Series Announcements": "2026-10-20T11:56:13.483958+06:00"
       },
       "last_published_at": "2026-10-20T11:56:13.483956+06:00"
-    },
-    "we are all strangers": {
-      "title": "We Are All Strangers",
-      "sector": "International",
-      "first_published_at": "2026-09-11T21:13:37.058132+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T21:13:37.058141+06:00"
-      },
-      "last_published_at": "2026-09-11T21:13:37.058137+06:00"
-    },
-    "crimson moth": {
-      "title": "Crimson Moth",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T21:13:42.430852+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T21:13:42.430860+06:00"
-      },
-      "last_published_at": "2026-09-11T21:13:42.430856+06:00"
-    },
-    "every living thing": {
-      "title": "Every Living Thing",
-      "sector": "International",
-      "first_published_at": "2026-09-11T21:13:47.323119+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T21:13:47.323127+06:00"
-      },
-      "last_published_at": "2026-09-11T21:13:47.323124+06:00"
-    },
-    "quiet": {
-      "title": "Quiet on Set",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T21:13:52.211170+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T21:13:52.211177+06:00"
-      },
-      "last_published_at": "2026-09-11T21:13:52.211174+06:00"
-    },
-    "the love football": {
-      "title": "For the Love of Football",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T21:13:58.970486+06:00",
-      "published_events": {
-        "OTT / Streaming Availability": "2026-09-11T21:13:58.970495+06:00"
-      },
-      "last_published_at": "2026-09-11T21:13:58.970491+06:00"
     },
     "juli n": {
       "title": "Julián",
@@ -24550,42 +24697,6 @@
         "Theatrical Releases / Re-releases": "2026-11-13T13:45:50.847068+06:00"
       },
       "last_published_at": "2026-11-13T13:45:50.847065+06:00"
-    },
-    "task": {
-      "title": "Task",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T21:14:08.802023+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T21:14:08.802031+06:00"
-      },
-      "last_published_at": "2026-09-11T21:14:08.802027+06:00"
-    },
-    "de gaulle": {
-      "title": "De Gaulle",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T21:14:13.799493+06:00",
-      "published_events": {
-        "OTT Platform Acquisition / Streaming Rights": "2026-09-11T21:14:13.799501+06:00"
-      },
-      "last_published_at": "2026-09-11T21:14:13.799497+06:00"
-    },
-    "extraction": {
-      "title": "Extraction 3",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T21:14:18.753428+06:00",
-      "published_events": {
-        "Production / Filming Updates": "2026-09-11T21:14:18.753437+06:00"
-      },
-      "last_published_at": "2026-09-11T21:14:18.753433+06:00"
-    },
-    "netflix nfl gameday openers": {
-      "title": "Netflix NFL Gameday Openers",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-11T21:14:23.491069+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-11T21:14:23.491077+06:00"
-      },
-      "last_published_at": "2026-09-11T21:14:23.491074+06:00"
     },
     "a magnificent life": {
       "title": "A Magnificent Life",
@@ -32324,42 +32435,36 @@
         "Theatrical Releases / Re-releases": "2026-12-10T10:13:41.280450+06:00"
       },
       "last_published_at": "2026-12-10T10:13:41.280448+06:00"
+    },
+    "open": {
+      "title": "Open. Now.",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-11T01:43:43.484889+06:00",
+      "published_events": {
+        "OTT / Streaming Availability": "2026-12-11T01:43:43.484894+06:00"
+      },
+      "last_published_at": "2026-12-11T01:43:43.484892+06:00"
+    },
+    "einstein": {
+      "title": "Einstein",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-11T01:43:48.210683+06:00",
+      "published_events": {
+        "Release Date Confirmations": "2026-12-11T01:43:48.210689+06:00"
+      },
+      "last_published_at": "2026-12-11T01:43:48.210687+06:00"
+    },
+    "the spot": {
+      "title": "The Spot",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-11T01:43:53.283428+06:00",
+      "published_events": {
+        "Release Date Confirmations": "2026-12-11T01:43:53.283433+06:00"
+      },
+      "last_published_at": "2026-12-11T01:43:53.283431+06:00"
     }
   },
   "publication_fingerprints": [
-    {
-      "fingerprint": "pok mon go|New Movie / Series Announcements|erielle sudario collider and feature author from australia and has worked the journalism industry since 2018 she has passion for entertainment and pop culture and has interviewed youtubers voice actors directors and musicians throughout her career when she not writing you can see erielle building keyboards reading good book playing video games and creating content social media another game officially making its anime debut this month the franchise celebrates its 30th anniversary titles outside t",
-      "work_key": "pok mon go",
-      "priority_type": "New Movie / Series Announcements",
-      "headline": "Pokémon GO",
-      "event_text": "Pokémon GO Erielle Sudario is a Collider News and Feature Author from Australia and has worked in the journalism industry since 2018. She has a passion for entertainment and pop culture news and has interviewed YouTubers, voice actors, film directors, and musicians throughout her career. When she's not writing, you can see Erielle building keyboards, reading a good book, playing video games, and creating content on social media.\nAnother Pokémon game is officially making its anime debut this month. As the franchise celebrates its 30th anniversary, titles outside the mainline games have continued to receive more attention, introducing players to different corners of the popular IP in its long-running TV series. This spin-off is no exception, as while it has crossed over with the Pokémon anime before through a collaboration event, it has never been directly featured in the series until now.\nPokémon is a long-running, world-leading multimedia franchise that began in 1996, where humans co-exist with superpowered beings called Pokémon, aka \"pocket monsters,\" with the intent of training them and becoming a Pokémon Master. For the first 25 seasons of the Pokémon anime, the show followed Ash Ketchum a Pokémon GO makes its first anime appearance in a Pokémon Horizons crossover episode. The crossover airs in Japan on September 18, 2026 It features Professor Willow and in‑game items like P",
-      "core": "erielle sudario collider and feature author from australia and has worked the journalism industry since 2018 she has passion for entertainment and pop culture and has interviewed youtubers voice actors directors and musicians throughout her career when she not writing you can see erielle building keyboards reading good book playing video games and creating content social media another game officially making its anime debut this month the franchise celebrates its 30th anniversary titles outside t",
-      "event_key": "anime_debut_announced",
-      "canonical": "collider.com/pokemon-go-anime-debut-pokemon-horizons-episode-150",
-      "published_at": "2026-09-08T17:02:09.296481+06:00"
-    },
-    {
-      "fingerprint": "beasts the colosseum|New Movie / Series Announcements|international distributor balanga has its major international sales its documentary produced antoine henriquet and jean luc berlot adline for novo france association with mediaset italy zdf terra germany svt sweden and radio canada have history documentary which tells history documentary roman animal hunts secures major international sales zdf terra germany doc svt sweden and radio canada canada bought world premiered cannes festival",
-      "work_key": "beasts the colosseum",
-      "priority_type": "New Movie / Series Announcements",
-      "headline": "Beasts of the Colosseum",
-      "event_text": "Beasts of the Colosseum International distributor Balanga has announced its first major international sales of its documentary “Beasts of the Colosseum,” produced by Antoine Henriquet’s AH! Production and Jean-Luc Berlot’s Adline for Novo 19 in France, in association with Mediaset in Italy. ZDF/Terra X in Germany, SVT in Sweden and Radio-Canada have acquired the history documentary, which tells the […] History documentary on Roman animal hunts secures major international sales. ZDF/Terra X (Germany) acquired the doc SVT (Sweden) and Radio‑Canada (Canada) bought rights World premiered at Cannes AI Film Festival",
-      "core": "international distributor balanga has its major international sales its documentary produced antoine henriquet and jean luc berlot adline for novo france association with mediaset italy zdf terra germany svt sweden and radio canada have history documentary which tells history documentary roman animal hunts secures major international sales zdf terra germany doc svt sweden and radio canada canada bought world premiered cannes festival",
-      "event_key": "Beasts of the Colosseum sales",
-      "canonical": "variety.com/2026/tv/global/balanga-beasts-of-the-colosseum-ai-unifrance-rendez-vous-1236850308",
-      "published_at": "2026-09-08T17:02:14.688487+06:00"
-    },
-    {
-      "fingerprint": "boys tommen|First Look / First Glimpse / Posters|exclusive prime video has gotten the gang together with campus style retreat the bavarian alps off campus love love maxton hall and our fault london were the fore germany and got this year class photo above showing many those attendance there were also prime video its images for the photos feature nancy surridge shannon lynch and conor nchez johnny kavanagh the adapts chloe walsh novel and other international originals prime video slate prime video",
-      "work_key": "boys tommen",
-      "priority_type": "First Look / First Glimpse / Posters",
-      "headline": "Boys of Tommen",
-      "event_text": "Boys of Tommen EXCLUSIVE: Prime Video has gotten the YA gang together, with a campus-style retreat in the Bavarian alps. Off Campus, Boys of Tommen, Love Me Love Me 2, Maxton Hall and Our Fault: London were to the fore in Germany, and we’ve got this year’s class photo (above), showing many of those in attendance. There were also […] Prime Video released its first-look images for the upcoming YA series Boys of Tommen. First-look photos feature Nancy Surridge as Shannon Lynch and Conor Sánchez as Johnny Kavanagh The series adapts Chloe Walsh's novel and joins other international originals in Prime Video's YA slate Prime Video",
-      "core": "exclusive prime video has gotten the gang together with campus style retreat the bavarian alps off campus love love maxton hall and our fault london were the fore germany and got this year class photo above showing many those attendance there were also prime video its images for the photos feature nancy surridge shannon lynch and conor nchez johnny kavanagh the adapts chloe walsh novel and other international originals prime video slate prime video",
-      "event_key": "prime_ya_first_looks",
-      "canonical": "deadline.com/2026/09/prime-video-ya-retreat-boys-of-tommen-our-fault-london-1237070628",
-      "published_at": "2026-09-08T17:02:20.911551+06:00"
-    },
     {
       "fingerprint": "the odyssey|New Movie / Series Announcements|over last years adventure genre has produced few precious movies that have become highly influential including lord rings nolan already hit and steering wave epic adaptations highest grossing christopher nolan date strong oscar contender with matt damon eyed for best industry buzz predicts more greek mythology epics development",
       "work_key": "the odyssey",
@@ -43326,22 +43431,50 @@
       "event_key": "Makkal_Kaavalan_Theatrical_Dec10_2026",
       "canonical": "deadline.com/2026/12/makkal-kaavalan-k-manikandan-birla-studios-censorship-1237246344",
       "published_at": "2026-12-10T10:13:41.280807+06:00"
+    },
+    {
+      "fingerprint": "open|OTT / Streaming Availability|exclusive comedy dynamics will the debut stand comedy special from comedian and television writer feraz ozel prime video apple and more tuesday december the special blends observational comedy personal storytelling and musical accompaniment explore the complexities growing afghan pakistani america with his guitar feraz ozel debut stand special debuts prime video and apple dec releases dec prime video apple and other platforms blends observational comedy personal storytelling and musical accompan",
+      "work_key": "open",
+      "priority_type": "OTT / Streaming Availability",
+      "headline": "Open. Now.",
+      "event_text": "Open. Now. EXCLUSIVE: Comedy Dynamics will release Open. Now., the debut stand-up comedy special from comedian, actor and television writer Feraz Ozel, on Prime Video, Apple TV and more on Tuesday, December 15. The special blends observational comedy, personal storytelling and musical accompaniment to explore the complexities of growing up Afghan-Pakistani in America. With his guitar in […] Feraz Ozel’s debut stand‑up special debuts on Prime Video and Apple TV on Dec 15. Releases Dec 15 on Prime Video, Apple TV and other platforms Blends observational comedy, personal storytelling and musical accompaniment Explores growing up Afghan‑Pakistani in America Prime Video, Apple TV 2026-12-15",
+      "core": "exclusive comedy dynamics will the debut stand comedy special from comedian and television writer feraz ozel prime video apple and more tuesday december the special blends observational comedy personal storytelling and musical accompaniment explore the complexities growing afghan pakistani america with his guitar feraz ozel debut stand special debuts prime video and apple dec releases dec prime video apple and other platforms blends observational comedy personal storytelling and musical accompan",
+      "event_key": "Open. Now. Release",
+      "canonical": "deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915",
+      "published_at": "2026-12-11T01:43:43.485142+06:00"
+    },
+    {
+      "fingerprint": "einstein|Release Date Confirmations|cbs has the for the starring matthew gray gubler and melissa fumero monk creator andy breckman executive producer and showrunner the comedy drama which friday february cbs and streams paramount take sneak peek the unlikely duo the video cbs comedy drama starring matthew gray gubler and melissa fumero feb cbs and paramount set for friday february streams concurrently paramount gubler also serves producer and designed the title sequence cbs paramount february 2027",
+      "work_key": "einstein",
+      "priority_type": "Release Date Confirmations",
+      "headline": "Einstein",
+      "event_text": "Einstein CBS has released the trailer for Einstein, the new series starring Matthew Gray Gubler and Melissa Fumero. Monk creator Andy Breckman is executive producer and showrunner of the comedy-drama, which premieres Friday, February 12 at 8 p.m. ET/PT on CBS and streams on Paramount+. Take a sneak peek at the unlikely duo in the video […] CBS comedy‑drama series starring Matthew Gray Gubler and Melissa Fumero premieres Feb 12 on CBS and Paramount+. Premiere set for Friday, February 12 at 8 p.m. ET/PT Series streams concurrently on Paramount+ Gubler also serves as producer and designed the title sequence CBS, Paramount+ February 12, 2027",
+      "core": "cbs has the for the starring matthew gray gubler and melissa fumero monk creator andy breckman executive producer and showrunner the comedy drama which friday february cbs and streams paramount take sneak peek the unlikely duo the video cbs comedy drama starring matthew gray gubler and melissa fumero feb cbs and paramount set for friday february streams concurrently paramount gubler also serves producer and designed the title sequence cbs paramount february 2027",
+      "event_key": "Einstein Trailer",
+      "canonical": "deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800",
+      "published_at": "2026-12-11T01:43:48.210936+06:00"
+    },
+    {
+      "fingerprint": "the spot|Release Date Confirmations|hulu has for drama starring claire danes and ewan mcgregor logline for states that follows successful surgeon danes and her schoolteacher husband mcgregor who begin suspect she might responsible for child hit and run death their quest for truth spirals into web mounting suspicion and dark secrets testing their resolve and their relationship they confront possibility hidden guilt and betrayal check out full below will hulu jan 2027 will then drop wednesday weekly thereafter with finale set for ma",
+      "work_key": "the spot",
+      "priority_type": "Release Date Confirmations",
+      "headline": "The Spot",
+      "event_text": "The Spot Hulu has released the trailer for the upcoming drama series “The Spot” starring Claire Danes and Ewan McGregor.\nThe official logline for the show states that it follows “a successful surgeon (Danes) and her schoolteacher husband (McGregor) who begin to suspect she might be responsible for a child’s hit-and-run death. Their quest for truth spirals into a web of mounting suspicion and dark secrets, testing their resolve and their relationship as they confront the possibility of hidden guilt and betrayal.”\nCheck out the full trailer below.\nThe series will premiere on Hulu on Jan. 13, 2027. New episodes will then drop on Wednesday weekly thereafter, with the season finale set for March 3.\nAlong with Danes and McGregor, the cast includes Daveed Diggs, Michael Patrick Thornton, and Macon Blair.\nEd Solomon serves as writer, executive producer and showrunner on the series, serving as his TV follow-up to co-creating and writing the HBO Max limited series “Full Circle” with Steven Soderbergh. Robin Sweet and Ariel Kleiman also executive producers, with Kleiman also directing the series. A24 serves as the lead studio, with 20th Television co-producing.\nDanes previously worked with Solomon on A surgeon and her husband suspect she caused a child's hit‑and‑run death, spiraling into dark secrets. Premieres on Hulu Jan 13 2027 New episodes drop weekly on Wednesdays Season finale set f",
+      "core": "hulu has for drama starring claire danes and ewan mcgregor logline for states that follows successful surgeon danes and her schoolteacher husband mcgregor who begin suspect she might responsible for child hit and run death their quest for truth spirals into web mounting suspicion and dark secrets testing their resolve and their relationship they confront possibility hidden guilt and betrayal check out full below will hulu jan 2027 will then drop wednesday weekly thereafter with finale set for ma",
+      "event_key": "The Spot Premiere",
+      "canonical": "variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434",
+      "published_at": "2026-12-11T01:43:53.283874+06:00"
     }
   ],
   "fresh_start_at": "2026-09-07T13:58:06.173598+06:00",
   "learned_rejections": {
     "sports": {
-      "observations": 244,
-      "low_score_count": 201,
-      "total_score": 11704,
-      "avg_score": 48.0,
-      "last_seen": "2026-12-06T23:43:40.545163+06:00",
+      "observations": 245,
+      "low_score_count": 202,
+      "total_score": 11782,
+      "avg_score": 48.1,
+      "last_seen": "2026-12-11T01:29:38.814429+06:00",
       "examples": [
-        {
-          "title": "Jason Voorhees Makes His Animated Debut in New ‘Never Hike Alone’ Short",
-          "score": 26,
-          "priority_type": "Theatrical Releases / Re-releases"
-        },
         {
           "title": "Ray McKinnon Joins AMC NASCAR Drama Series ‘Thunder Road’",
           "score": 44,
@@ -43361,21 +43494,21 @@
           "title": "What’s new on Prime Video in December 2026, including the final season of ‘Maxton Hall’ and new holiday movie ‘The Man with the Bag’",
           "score": 75,
           "priority_type": "Upcoming OTT Releases"
+        },
+        {
+          "title": "Fight for ‘84 Movie: Jamie Foxx Boxing Drama Plot, Release Date, News, Trailer - Netflix Tudum",
+          "score": 78,
+          "priority_type": "OTT / Streaming Availability"
         }
       ]
     },
     "celebrity_lifestyle": {
-      "observations": 89,
-      "low_score_count": 83,
-      "total_score": 3195,
-      "avg_score": 35.9,
-      "last_seen": "2026-11-11T04:13:43.132270+06:00",
+      "observations": 90,
+      "low_score_count": 84,
+      "total_score": 3254,
+      "avg_score": 36.2,
+      "last_seen": "2026-12-11T01:29:38.816715+06:00",
       "examples": [
-        {
-          "title": "Judi Dench Says Robin Williams Was ‘Gently Supportive’ During Her Late Husband’s Cancer Battle: ‘I’ve Often Thought About’ His ‘Sensitivity ",
-          "score": 36,
-          "priority_type": "Cast / Character Announcements"
-        },
         {
           "title": "Judi Dench Says Robin Williams Was ‘Gently Supportive’ During Her Late Husband’s Cancer Battle: ‘I’ve Often Thought About’ His ‘Sensitivity ",
           "score": 36,
@@ -43395,6 +43528,11 @@
           "title": "Johnny Depp & Ti West Land In A Chilly London For ‘Ebenezer’ Global Premiere",
           "score": 28,
           "priority_type": "Theatrical Releases / Re-releases"
+        },
+        {
+          "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
+          "score": 59,
+          "priority_type": "New Movie / Series Announcements"
         }
       ]
     },
@@ -43491,214 +43629,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "Jennifer Lopez Wears 186-Carat Diamond Necklace to ‘JLo Show’ Premiere: ‘There’s Security All Around’",
-      "score": 28,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-11-21T22:39:46.917985+06:00"
-    },
-    {
-      "title": "Princess Of Wales Documentary ‘Heal’ Set At BBC & NBC; Special About Kate Middleton’s Cancer Journey Gets Release Date & Trailer",
-      "score": 100,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-21T22:39:46.918107+06:00"
-    },
-    {
-      "title": "Princess Kate Cancer Documentary ‘Heal’ Sets BBC, NBC and International Premiere Dates",
-      "score": 100,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-21T22:39:46.918216+06:00"
-    },
-    {
-      "title": "‘Godavari’ Director Nikhil Mahajan Turns a Malegaon Carjacking Into Neo-Noir With WAVES Film Bazaar Project ‘Mongoose’",
-      "score": 36,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-21T22:39:46.918348+06:00"
-    },
-    {
-      "title": "Tracy Oliver & Issa Rae Drama ‘Open’ Lands At HBO",
-      "score": 29,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-21T22:39:46.918471+06:00"
-    },
-    {
-      "title": "Busan-Selected Director Anoop Lokkur Turns His Own Tenant War Into Bengaluru Dark Comedy ‘Melgade Mane Kelgade Mane’ at India’s WAVES Film B",
-      "score": 43,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-22T04:04:01.224763+06:00"
-    },
-    {
-      "title": "Berlinale Forum-Selected Director R. Gowtham Salutes Village Health Workers in Tamil Dark Comedy ‘Superman Vivagaram’ at India’s WAVES Film ",
-      "score": 43,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-22T04:04:01.224867+06:00"
-    },
-    {
-      "title": "Netflix’s ‘Minimum Wage’ Ushers In Streaming’s Short Ep Sitcom Era: “The Future Is 15-Minute ‘SpongeBob’-Length Episodes”",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T04:04:27.272613+06:00"
-    },
-    {
-      "title": "Bill Maher Mocks ‘Grand Theft Auto 6’-Playing Young Men With Awful ICE Joke",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "Variety",
-      "seen_at": "2026-11-22T04:04:27.272712+06:00"
-    },
-    {
-      "title": "CMA Awards See a 55% Ratings Bump in Key Adult Demo With Taylor Swift’s Return to the Show",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "Variety",
-      "seen_at": "2026-11-22T04:04:27.272808+06:00"
-    },
-    {
-      "title": "‘Artificial’ Filmmaker Luca Guadagnino On Whether AI Is Humanity’s Doomsday & Sam Altman’s Arsenal – Crew Call Podcast",
-      "score": 38,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T04:04:27.272909+06:00"
-    },
-    {
-      "title": "Kaitlan Collins Notes ‘Real Time’ Absence Was Due To White House Press Conference",
-      "score": 42,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T04:04:27.273000+06:00"
-    },
-    {
-      "title": "Michael Jackson Biopic ‘Michael’ Skipping BAFTAs",
-      "score": 38,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T04:04:27.273092+06:00"
-    },
-    {
-      "title": "Melania Trump Calls for ‘Peace’ When Asked About Children in Gaza and Israel at Amazon Series Premiere",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-11-22T04:04:27.273192+06:00"
-    },
-    {
-      "title": "Princess Of Wales Documentary ‘Heal’ Set At BBC & NBC; Special About Kate Middleton’s Cancer Journey Gets Release Date & Trailer",
-      "score": 89,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T04:04:27.273290+06:00"
-    },
-    {
-      "title": "Princess Kate Cancer Documentary ‘Heal’ Sets BBC, NBC and International Premiere Dates",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-22T04:04:27.273378+06:00"
-    },
-    {
-      "title": "‘Godavari’ Director Nikhil Mahajan Turns a Malegaon Carjacking Into Neo-Noir With WAVES Film Bazaar Project ‘Mongoose’",
-      "score": 38,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-22T04:04:27.273480+06:00"
-    },
-    {
-      "title": "Actor Awards Predictions: Andrew Garfield, Inde Navarrette and ‘The Odyssey’ Lead an Unsettled Film Race as ‘Widow’s Bay’ and HBO Max Could ",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-11-22T04:04:27.273582+06:00"
-    },
-    {
-      "title": "‘Lanterns’ Star Aaron Pierre On DCU Future After Safran & Gunn’s DC Studios Exit: “I’m Very At Peace”",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T04:04:27.273679+06:00"
-    },
-    {
-      "title": "Busan-Selected Director Anoop Lokkur Turns His Own Tenant War Into Bengaluru Dark Comedy ‘Melgade Mane Kelgade Mane’ at India’s WAVES Film B",
-      "score": 43,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-22T13:51:23.425322+06:00"
-    },
-    {
-      "title": "Berlinale Forum-Selected Director R. Gowtham Salutes Village Health Workers in Tamil Dark Comedy ‘Superman Vivagaram’ at India’s WAVES Film ",
-      "score": 43,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-22T13:51:23.425459+06:00"
-    },
-    {
-      "title": "Actor Awards Predictions: Andrew Garfield, Inde Navarrette and ‘The Odyssey’ Lead an Unsettled Film Race as ‘Widow’s Bay’ and HBO Max Could ",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-11-22T13:51:23.425586+06:00"
-    },
-    {
-      "title": "Princess Of Wales Documentary ‘Heal’ Set At BBC & NBC; Special About Kate Middleton’s Cancer Journey Gets Release Date & Trailer",
-      "score": 100,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T13:51:50.707945+06:00"
-    },
-    {
-      "title": "Princess Kate Cancer Documentary ‘Heal’ Sets BBC, NBC and International Premiere Dates",
-      "score": 100,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-11-22T13:51:50.708063+06:00"
-    },
-    {
-      "title": "Kaitlan Collins Notes ‘Real Time’ Absence Was Due To White House Press Conference",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T13:51:50.708180+06:00"
-    },
-    {
-      "title": "‘Artificial’ Filmmaker Luca Guadagnino On Whether AI Is Humanity’s Doomsday & Sam Altman’s Arsenal – Crew Call Podcast",
-      "score": 32,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-22T13:51:50.708309+06:00"
-    },
     {
       "title": "Netflix’s ‘Minimum Wage’ Ushers In Streaming’s Short Ep Sitcom Era: “The Future Is 15-Minute ‘SpongeBob’-Length Episodes”",
       "score": 31,
@@ -47490,18 +47420,226 @@
       "priority_type": "OTT Platform Acquisition / Streaming Rights",
       "source": "telugu.filmibeat.com",
       "seen_at": "2026-12-10T10:00:04.748803+06:00"
+    },
+    {
+      "title": "Netflix’s Ted Sarandos on Why He Hired Pamela Abdy and Michael De Luca, Where Streamer Sees Value of AI, Slowdown of Viewer Engagement and M",
+      "score": 32,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:28:45.834087+06:00"
+    },
+    {
+      "title": "The Black List 2026: Two Nerds Steal Guy Fieri’s Lamborghini, Three Frat Boys Invent Four Loko, Reed Hastings and Marc Randolph Start Netfli",
+      "score": 40,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:28:45.834210+06:00"
+    },
+    {
+      "title": "Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletub",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:28:45.834300+06:00"
+    },
+    {
+      "title": "Bhogi On OTT: శర్వానంద్‌కు షాక్.. రెండు వారాలకే ఓటీటీలోకి భోగి, స్ట్రీమింగ్ ఎందులో అంటే? | Bhogi OTT Release Date: Sharwanand's Film to Stre",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "source": "telugu.filmibeat.com",
+      "seen_at": "2026-12-11T01:28:45.834370+06:00"
+    },
+    {
+      "title": "Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special ‘Open. Now.’",
+      "score": 85,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.814403+06:00"
+    },
+    {
+      "title": "Fight for ‘84 Movie: Jamie Foxx Boxing Drama Plot, Release Date, News, Trailer - Netflix Tudum",
+      "score": 78,
+      "pattern": "sports",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Netflix Tudum",
+      "seen_at": "2026-12-11T01:29:38.814435+06:00"
+    },
+    {
+      "title": "'Echoes of a Killer' comes to Netflix on February 12 -  About Netflix",
+      "score": 78,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "about.netflix.com",
+      "seen_at": "2026-12-11T01:29:38.814657+06:00"
+    },
+    {
+      "title": "OTT Release: மிஸ் பண்ணிடாதீங்க.. நாளை ஒரே நாளில் ஓடிடியில் இத்தனை படங்களா?  | List of Movies Releasing on OTT Tomorrow, December 11 - Tamil ",
+      "score": 60,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "tamil.filmibeat.com",
+      "seen_at": "2026-12-11T01:29:38.815062+06:00"
+    },
+    {
+      "title": "‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Are An Unlikely Duo In New CBS Series",
+      "score": 83,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.815167+06:00"
+    },
+    {
+      "title": "'The Spot': Claire Danes, Ewan McGregor Are Suspected of Hit and Run",
+      "score": 82,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:29:38.815378+06:00"
+    },
+    {
+      "title": "Fathom Big Screen Classics Releases: 'The Godfather,' 'Poltergeist'",
+      "score": 82,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:29:38.815622+06:00"
+    },
+    {
+      "title": "'Knight Of The Seven Kingdoms' Sets Season 2 Release Date; Trailer",
+      "score": 81,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.815867+06:00"
+    },
+    {
+      "title": "Kinepolis CEO Eddy Duquenne Set For CinemaCon Honor",
+      "score": 100,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.815959+06:00"
+    },
+    {
+      "title": "‘Being Heumann’: Read The Screenplay About The Activists Who Changed The Course Of Disability Rights",
+      "score": 100,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.816061+06:00"
+    },
+    {
+      "title": "Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletub",
+      "score": 90,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.816160+06:00"
+    },
+    {
+      "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
+      "score": 62,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:29:38.816262+06:00"
+    },
+    {
+      "title": "Linden Entertainment Signs ‘The Mummy: Book Of The Dead’s Tara Emad",
+      "score": 61,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.816353+06:00"
+    },
+    {
+      "title": "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
+      "score": 60,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.816447+06:00"
+    },
+    {
+      "title": "‘Love Story’ Star Sarah Pidgeon Joins ‘The Corrections’ Series at Netflix",
+      "score": 60,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:29:38.816540+06:00"
+    },
+    {
+      "title": "James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct ‘Two Event-Scale Theatrical Tentpoles’",
+      "score": 59,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:29:38.816642+06:00"
+    },
+    {
+      "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
+      "score": 59,
+      "pattern": "celebrity_lifestyle",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.816720+06:00"
+    },
+    {
+      "title": "Mekki Leeper’s ‘New Money’ Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot",
+      "score": 59,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.816820+06:00"
+    },
+    {
+      "title": "‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending",
+      "score": 54,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:29:38.816918+06:00"
+    },
+    {
+      "title": "Molly Shannon Latest To Join Netflix’s ‘Non-Refundable’",
+      "score": 54,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-11T01:29:38.817007+06:00"
+    },
+    {
+      "title": "‘KPop Demon Hunters’ Launches Pottery Barn Kids Collection Featuring Bedding, Backpacks and Derpy Tiger Decor",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:29:38.817124+06:00"
+    },
+    {
+      "title": "Gwyneth Paltrow on Goop Podcasting and Possible ‘Avengers: Doomsday’ Appearance: ‘I Don’t Think So, but I’m Not 100% Sure’",
+      "score": 36,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-11T01:29:38.817231+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 72,
-    "pre_cerebras_rejected": 31726,
-    "hard_rejected": 11282,
-    "duplicate_rejected": 236,
-    "learned_rejected": 20208,
-    "passed_to_cerebras": 4927,
-    "cerebras_ranked": 11410,
-    "published": 1025,
-    "estimated_candidates_avoided": 31726
+    "raw_discovered": 79,
+    "pre_cerebras_rejected": 31879,
+    "hard_rejected": 11333,
+    "duplicate_rejected": 237,
+    "learned_rejected": 20309,
+    "passed_to_cerebras": 4949,
+    "cerebras_ranked": 11432,
+    "published": 1028,
+    "estimated_candidates_avoided": 31879
   },
   "source_quality": {
     "collider.com": {
@@ -47533,11 +47671,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5245,
-      "low_score_count": 4250,
-      "total_score": 264513,
-      "avg_score": 50.4,
-      "last_seen": "2026-12-10T10:00:04.748933+06:00"
+      "observations": 5256,
+      "low_score_count": 4255,
+      "total_score": 265345,
+      "avg_score": 50.5,
+      "last_seen": "2026-12-11T01:29:38.817367+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -47554,11 +47692,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5478,
-      "low_score_count": 4522,
-      "total_score": 260627,
+      "observations": 5486,
+      "low_score_count": 4528,
+      "total_score": 261114,
       "avg_score": 47.6,
-      "last_seen": "2026-12-10T10:00:04.748912+06:00"
+      "last_seen": "2026-12-11T01:29:38.817377+06:00"
     },
     "indiewire.com": {
       "observations": 10,
@@ -47617,18 +47755,18 @@
       "last_seen": "2026-12-04T19:40:49.073735+06:00"
     },
     "netflix.com": {
-      "observations": 55,
-      "low_score_count": 23,
-      "total_score": 3969,
-      "avg_score": 72.2,
-      "last_seen": "2026-12-10T10:00:04.748843+06:00"
+      "observations": 56,
+      "low_score_count": 24,
+      "total_score": 4047,
+      "avg_score": 72.3,
+      "last_seen": "2026-12-11T01:29:38.817268+06:00"
     },
     "about.netflix.com": {
-      "observations": 21,
-      "low_score_count": 9,
-      "total_score": 1232,
-      "avg_score": 58.7,
-      "last_seen": "2026-12-10T10:00:04.748832+06:00"
+      "observations": 22,
+      "low_score_count": 10,
+      "total_score": 1310,
+      "avg_score": 59.5,
+      "last_seen": "2026-12-11T01:29:38.817275+06:00"
     },
     "disneyplus.com": {
       "observations": 16,
@@ -47645,11 +47783,11 @@
       "last_seen": "2026-10-03T01:08:38.911842+06:00"
     },
     "tamil.filmibeat.com": {
-      "observations": 7,
-      "low_score_count": 7,
-      "total_score": 415,
-      "avg_score": 59.3,
-      "last_seen": "2026-12-06T23:43:40.546665+06:00"
+      "observations": 8,
+      "low_score_count": 8,
+      "total_score": 475,
+      "avg_score": 59.4,
+      "last_seen": "2026-12-11T01:29:38.817282+06:00"
     },
     "press.disneyplus.com": {
       "observations": 2,
@@ -47682,7 +47820,7 @@
   },
   "category_coverage": {
     "Major Film Announcements": "2026-11-06T22:18:20.099531+06:00",
-    "Release Dates": "2026-12-10T10:13:41.280824+06:00",
+    "Release Dates": "2026-12-11T01:43:53.283894+06:00",
     "Studio Business": "2026-10-24T20:35:57.113797+06:00",
     "Streaming Platform News": "2026-11-06T22:17:44.559012+06:00",
     "Franchises and IP": "2026-11-06T22:17:34.555229+06:00",
