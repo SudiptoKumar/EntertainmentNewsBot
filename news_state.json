@@ -1,468 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"02151222824b8e645dceecf29a752097\"",
-      "last_modified": "Fri, 11 Dec 2026 16:09:53 GMT",
-      "last_checked": "2026-12-11T22:09:59.297501+06:00",
+      "etag": "W/\"44fa3a9fd186d03f7421fc604b93589c\"",
+      "last_modified": "Sat, 12 Dec 2026 03:58:39 GMT",
+      "last_checked": "2026-12-12T14:37:53.904335+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"bfefd93378701e100b78e7cba16bbc6f\"",
-      "last_modified": "Fri, 11 Dec 2026 16:09:46 GMT",
-      "last_checked": "2026-12-11T22:10:00.728925+06:00",
+      "etag": "W/\"ee3e5996b559486c55e6e97636cf9535\"",
+      "last_modified": "Sat, 12 Dec 2026 07:32:50 GMT",
+      "last_checked": "2026-12-12T14:37:55.772409+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"76a8c79523f0c234dd05c812b6e05fca\"",
-      "last_modified": "Fri, 11 Dec 2026 15:49:55 GMT",
-      "last_checked": "2026-12-11T22:10:02.257547+06:00",
+      "etag": "W/\"67aedb4aea2e7748feffec0a3f4718e9\"",
+      "last_modified": "Sat, 12 Dec 2026 07:18:41 GMT",
+      "last_checked": "2026-12-12T14:37:56.971365+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"63375c1850d301b22b652caf70e29b43\"",
-      "last_modified": "Fri, 11 Dec 2026 16:07:27 GMT",
-      "last_checked": "2026-12-11T22:10:03.460571+06:00",
+      "etag": "\"b493b38e7eb6d53286afc2b62a0ee9b2\"",
+      "last_modified": "Sat, 12 Dec 2026 06:05:46 GMT",
+      "last_checked": "2026-12-12T14:37:57.914248+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"14c857d2e2a40e938f3fc58b4769717b\"",
-      "last_modified": "Fri, 11 Dec 2026 16:07:36 GMT",
-      "last_checked": "2026-12-11T22:10:04.604609+06:00",
+      "etag": "W/\"1cfb7c98c20a0857f7f57de5a796a87d\"",
+      "last_modified": "Sat, 12 Dec 2026 02:09:24 GMT",
+      "last_checked": "2026-12-12T14:37:58.947027+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-11T22:10:05.852148+06:00",
+      "last_checked": "2026-12-12T14:37:59.912776+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"d36528a6151c3d55afb5d3ff663686fa\"",
-      "last_modified": "Fri, 11 Dec 2026 15:55:58 GMT",
-      "last_checked": "2026-12-11T22:10:07.031855+06:00",
+      "etag": "\"34d4b44b25fea321b73c13c9c7a8a684\"",
+      "last_modified": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "last_checked": "2026-12-12T14:38:01.449184+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-11T22:10:10.500291+06:00",
+      "last_checked": "2026-12-12T14:38:04.738264+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 16:06:15 GMT",
-      "last_checked": "2026-12-11T22:10:10.870094+06:00",
+      "last_modified": "Sat, 12 Dec 2026 08:35:47 GMT",
+      "last_checked": "2026-12-12T14:38:05.037777+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-11T22:10:11.836241+06:00",
+      "last_checked": "2026-12-12T14:38:05.789883+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"89819bf6736cfbd6e2b1a5ce6ec9ddb4\"",
-      "last_modified": "Fri, 11 Dec 2026 15:42:30 GMT",
-      "last_checked": "2026-12-11T22:10:12.161498+06:00",
+      "etag": "\"2989468624c8ed268d265e0660cec625\"",
+      "last_modified": "Sat, 12 Dec 2026 08:34:58 GMT",
+      "last_checked": "2026-12-12T14:38:06.317549+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-11T22:10:14.033407+06:00",
-      "fail_count": 283,
+      "last_checked": "2026-12-12T14:38:08.207541+06:00",
+      "fail_count": 284,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"d9968abc91b9f67873b77e3648d1d57d\"",
-      "last_modified": "Fri, 11 Dec 2026 16:01:34 GMT",
-      "last_checked": "2026-12-11T22:10:14.273609+06:00",
+      "etag": "W/\"86b63c4c6c971289f9fe7618454ee338\"",
+      "last_modified": "Sat, 12 Dec 2026 06:56:21 GMT",
+      "last_checked": "2026-12-12T14:38:08.393479+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 11:00:56 GMT",
-      "last_checked": "2026-12-11T22:10:17.208102+06:00",
+      "last_modified": "Sat, 12 Dec 2026 00:05:20 GMT",
+      "last_checked": "2026-12-12T14:38:09.930581+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-11T22:10:19.267299+06:00",
-      "fail_count": 283,
+      "last_checked": "2026-12-12T14:38:11.255197+06:00",
+      "fail_count": 284,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-11T22:10:19.617433+06:00",
-      "fail_count": 283,
+      "last_checked": "2026-12-12T14:38:11.535418+06:00",
+      "fail_count": 284,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-11T22:10:20.194212+06:00",
-      "fail_count": 283,
+      "last_checked": "2026-12-12T14:38:11.907536+06:00",
+      "fail_count": 284,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-11T22:10:20.260804+06:00",
+      "last_checked": "2026-12-12T14:38:12.102940+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-11T22:10:20.396123+06:00",
-      "fail_count": 283,
+      "last_checked": "2026-12-12T14:38:12.221752+06:00",
+      "fail_count": 284,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-11T22:10:20.611731+06:00",
-      "fail_count": 9,
+      "last_checked": "2026-12-12T14:38:12.367718+06:00",
+      "fail_count": 10,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-11T22:10:21.048515+06:00",
-      "fail_count": 283,
+      "last_checked": "2026-12-12T14:38:12.850648+06:00",
+      "fail_count": 284,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-11T22:10:21.147013+06:00",
-      "fail_count": 283,
+      "last_checked": "2026-12-12T14:38:12.926819+06:00",
+      "fail_count": 284,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-11T22:10:21.592390+06:00",
-      "fail_count": 283,
+      "last_checked": "2026-12-12T14:38:13.312571+06:00",
+      "fail_count": 284,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/netflix-ted-sarandos-praises-peter-rice-pam-abdy-mike-deluca-1237243295": {
-      "title": "Great Taste & Strong Ties With Talent: Ted Sarandos Praises Netflix’s New Power Players",
-      "url": "https://deadline.com/2026/12/netflix-ted-sarandos-praises-peter-rice-pam-abdy-mike-deluca-1237243295/",
-      "canonical": "deadline.com/2026/12/netflix-ted-sarandos-praises-peter-rice-pam-abdy-mike-deluca-1237243295",
-      "published_dt": "2026-12-08T03:59:54+06:00",
-      "published_date": "2026-12-08T03:59:54+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Netflix co-CEO Ted Sarandos called new content chief Peter Rice and former Warner Bros. Motion Picture co-chairs Pam Abdy and Michael De Luca, who recently entered the Netflix fold, “like-minded” and just what the giant streamer needs. These are rare public comments since slowing engagement, mixed third quarter financials and commentary, and unexpected, deep layoffs […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Ted-Sarandos-Peter-Rice-Pam-Abdy-and-Michael-De-Luca.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-08T05:39:47.496569+06:00",
-      "last_seen": "2026-12-08T05:39:47.496586+06:00",
-      "importance_score": 32,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Commentary piece without a release; low score.",
-      "last_ranked_at": "2026-12-08T17:45:37.093667+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/beef-creator-x-men-cast-season-2-golden-globe-nominations-1237243376": {
-      "title": "‘Beef’ Creator Lee Sung Jin Praises ‘X Factor’ Of Season 2’s Golden Globe Nominees & Teases “On Another Planet” Acting By ‘X-Men’ Ensemble",
-      "url": "https://deadline.com/2026/12/beef-creator-x-men-cast-season-2-golden-globe-nominations-1237243376/",
-      "canonical": "deadline.com/2026/12/beef-creator-x-men-cast-season-2-golden-globe-nominations-1237243376",
-      "published_dt": "2026-12-08T03:36:17+06:00",
-      "published_date": "2026-12-08T03:36:17+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Beef creator Lee Sung Jin is “surprised” and “truly honored” by the five Golden Globes nominations for Season 2 of Netflix’s anthology series. The second installment of the drama series scored the most nominations in on the television front — one for Best Television Limited Series, Anthology or Motion Picture Made For Television and four […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2270489303-e1796678553654.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-08T05:39:47.662115+06:00",
-      "last_seen": "2026-12-08T05:39:47.662133+06:00",
-      "importance_score": 32,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "International",
-      "rank_reason": "Interview content, no release details; low score.",
-      "last_ranked_at": "2026-12-08T17:45:37.094492+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/netflix-ted-sarandos-cliff-booth-box-office-bomb-windows-1237243134": {
-      "title": "Netflix’s Ted Sarandos On “Unfilled Demand” Of Cliff Booth & What Streamer Doesn’t Know About The 45-Day Window",
-      "url": "https://deadline.com/2026/12/netflix-ted-sarandos-cliff-booth-box-office-bomb-windows-1237243134/",
-      "canonical": "deadline.com/2026/12/netflix-ted-sarandos-cliff-booth-box-office-bomb-windows-1237243134",
-      "published_dt": "2026-12-08T02:59:54+06:00",
-      "published_date": "2026-12-08T02:59:54+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "When it came to the $4.1M 5-day opening of the Brad Pitt $120M movie The Further Mis-Adventures of Cliff Booth, Netflix co-CEO Ted Sarandos tried to make lemonade out of lemons during a UBS Global Media and Communications Conference today. “We did a little theatrical release for it in just 200 Imax screens and around […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Ted-Sarandos-The-Further-Mis-Adventures-of-Cliff-Booth.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-08T05:39:48.056238+06:00",
-      "last_seen": "2026-12-08T05:39:48.056256+06:00",
-      "importance_score": 32,
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "priority_tier": 2,
-      "priority_rank": 8,
-      "sector": "International",
-      "rank_reason": "Business commentary without a release date; low score.",
-      "last_ranked_at": "2026-12-08T17:45:37.094610+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/love-island-amaya-movie-acting-debut-one-last-bad-decision-1237243265": {
-      "title": "‘Love Island USA’ Winner Amaya Espinal Makes Movie Acting Debut In Comedy ‘One Last Bad Decision’",
-      "url": "https://deadline.com/2026/12/love-island-amaya-movie-acting-debut-one-last-bad-decision-1237243265/",
-      "canonical": "deadline.com/2026/12/love-island-amaya-movie-acting-debut-one-last-bad-decision-1237243265",
-      "published_dt": "2026-12-08T02:50:11+06:00",
-      "published_date": "2026-12-08T02:50:11+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Love Island USA alum Amaya Espinal, also known mononymously as Amaya, is making her feature-film acting debut in One Last Bad Decision, an ensemble comedy-drama written and directed by Venezuelan filmmaker Andreina P. Aristeiguieta. Amaya, who won season seven of Love Island USA alongside Bryan Arenales in July 2025, will star in the film […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2277618271.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-08T05:39:48.190698+06:00",
-      "last_seen": "2026-12-08T05:39:48.190717+06:00",
-      "importance_score": 32,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Casting announcement lacking release info; low score.",
-      "last_ranked_at": "2026-12-08T17:45:37.093769+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-1236967711": {
-      "title": "Netflix’s Ted Sarandos on Why He Hired Pamela Abdy and Michael De Luca, Where Streamer Sees Value of AI, Slowdown of Viewer Engagement and More",
-      "url": "https://variety.com/2026/tv/news/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-1236967711/",
-      "canonical": "variety.com/2026/tv/news/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-1236967711",
-      "published_dt": "2026-12-08T02:41:44+06:00",
-      "published_date": "2026-12-08T02:41:44+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Netflix co-CEO Ted Sarandos said he jumped at the chance to hire Pamela Abdy and Michael De Luca, the former heads of Warner Bros. Pictures, after they exited the studio with the Paramount-WBD merger because “they bring with them great taste” and excellent talent relationships. Sarandos spoke about the hiring of the Warner Bros. Pictures […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Ted-Sarandos.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-08T05:39:48.881514+06:00",
-      "last_seen": "2026-12-08T05:39:48.881533+06:00",
-      "importance_score": 32,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Executive interview without a release; low score.",
-      "last_ranked_at": "2026-12-08T17:45:37.093870+06:00",
-      "learning_pattern": ""
-    },
-    "netflix.com/tudum/articles/la-bola-negra-release-date-cast-photos": {
-      "title": "La Bola Negra Release Date, Cast, and Where to Watch - Netflix",
-      "url": "https://www.netflix.com/tudum/articles/la-bola-negra-release-date-cast-photos",
-      "canonical": "netflix.com/tudum/articles/la-bola-negra-release-date-cast-photos",
-      "published_dt": "2026-12-08T03:49:26+06:00",
-      "published_date": "2026-12-08T03:49:26+06:00",
-      "source": "Netflix Tudum",
-      "region": "Entertainment",
-      "excerpt": "La Bola Negra Release Date, Cast, and Where to Watch Netflix",
-      "image": "",
-      "discovery": "google_news",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-08T05:40:12.211162+06:00",
-      "last_seen": "2026-12-08T05:40:12.211178+06:00",
-      "importance_score": 85,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "The article confirms the film is now available to watch on Netflix in the US and Canada with a release date, satisfying the release‑only criteria.",
-      "last_ranked_at": "2026-12-08T05:40:35.753228+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-08T05:49:44.941841+06:00"
-    },
-    "press.wbd.com/us/media-release/hbo-max/hbo-original-series-sopranos-now-streaming-globally-4k-ultra-hd-hbo-max": {
-      "title": "HBO Original Series THE SOPRANOS Now Streaming Globally In 4K Ultra HD On HBO Max | Pressroom",
-      "url": "https://press.wbd.com/us/media-release/hbo-max/hbo-original-series-sopranos-now-streaming-globally-4k-ultra-hd-hbo-max",
-      "canonical": "press.wbd.com/us/media-release/hbo-max/hbo-original-series-sopranos-now-streaming-globally-4k-ultra-hd-hbo-max",
-      "published_dt": "2026-12-07T06:00:00+06:00",
-      "published_date": "2026-12-07T06:00:00+06:00",
-      "source": "Warner Bros. Discovery / HBO Max Pressroom",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-08T05:40:15.441390+06:00",
-      "last_seen": "2026-12-08T05:40:15.441408+06:00",
-      "importance_score": 90,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "Hollywood",
-      "rank_reason": "Official press release confirming global 4K streaming availability on HBO Max, a major OTT platform, with high audience anticipation and international relevance.",
-      "last_ranked_at": "2026-12-08T05:40:35.752329+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-08T05:49:39.277274+06:00"
-    },
-    "netflix.com/tudum/articles/the-diplomat-season-4-release-date-photos-news": {
-      "title": "The Diplomat Season 4: The Political Drama Is Now Streaming. Watch All Eight Episodes. - Netflix Tudum",
-      "url": "https://www.netflix.com/tudum/articles/the-diplomat-season-4-release-date-photos-news",
-      "canonical": "netflix.com/tudum/articles/the-diplomat-season-4-release-date-photos-news",
-      "published_dt": "2026-12-07T23:37:12+06:00",
-      "published_date": "2026-12-07T23:37:12+06:00",
-      "source": "Netflix Tudum",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQRvy9ZHBxoTWSjK2nrcDdEXEMRlNqkQeaSyQUV9kS-44cP7xbQBDKRecphLecjuZxQ8D1rpTJGgHs6-Fwm7RbHph6v81RwBE4oodyg7R_rDQbJKyZTnlJM4E7b-FAIFGIEdlB3Btf55kRSp_4KMo2hNDAyA.jpg?r=ade",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-08T05:40:15.866719+06:00",
-      "last_seen": "2026-12-08T05:40:15.866738+06:00",
-      "importance_score": 87,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "International",
-      "rank_reason": "Netflix Tudum article officially states that all eight episodes of Season 4 are now streaming, providing a clear release point and platform for an internationally‑distributed series.",
-      "last_ranked_at": "2026-12-08T17:45:37.091072+06:00",
-      "learning_pattern": ""
-    },
-    "netflix.com/tudum/articles/beef-season-2-news-photos-premiere-date": {
-      "title": "BEEF Season 2 Is Now Streaming: Trailer, Teaser, Cast, Plot, New Photos, and More - Netflix Tudum",
-      "url": "https://www.netflix.com/tudum/articles/beef-season-2-news-photos-premiere-date",
-      "canonical": "netflix.com/tudum/articles/beef-season-2-news-photos-premiere-date",
-      "published_dt": "2026-12-07T22:18:25+06:00",
-      "published_date": "2026-12-07T22:18:25+06:00",
-      "source": "Netflix Tudum",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQStumThymDROKJDhvlRCrxHAa63QdfauJFZ_gKnZQU6Xy9StHoDPja0grznIxOIHNUKbbJsFiYnmAAEeTryf3w-eqTJG2W_0m4-M70lR6r5baASnCiGAuELuT8bN_eUqMTvvs6U2dGZQGY2dptR7y-L3-js.jpg?r=507",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-08T05:40:16.062183+06:00",
-      "last_seen": "2026-12-08T05:40:16.062200+06:00",
-      "importance_score": 82,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "Hollywood",
-      "rank_reason": "Season 2 of BEEF is now available to stream on Netflix, meeting the release‑only criteria with immediate availability.",
-      "last_ranked_at": "2026-12-08T17:45:37.091819+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-08T18:09:43.990902+06:00"
-    },
-    "deadline.com/2026/12/netflix-sesame-street-puffin-rock-renewed-animation-motel-transylvania-1237241100": {
-      "title": "Netflix Reveals New 'Sesame Street' & Reveals 'Motel Transylvania' Image",
-      "url": "https://deadline.com/2026/12/netflix-sesame-street-puffin-rock-renewed-animation-motel-transylvania-1237241100/",
-      "canonical": "deadline.com/2026/12/netflix-sesame-street-puffin-rock-renewed-animation-motel-transylvania-1237241100",
-      "published_dt": "2026-12-07T23:00:00+06:00",
-      "published_date": "2026-12-07T23:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/split-image-1000-2.jpg?w=1000",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-08T05:40:20.043061+06:00",
-      "last_seen": "2026-12-08T05:40:20.043079+06:00",
-      "importance_score": 83,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "International",
-      "rank_reason": "Netflix press release gives exact release date (Mar 1 2027) and platform for a major family series, satisfying release‑only requirements.",
-      "last_ranked_at": "2026-12-08T17:45:37.092459+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-08T18:09:55.700181+06:00"
-    },
-    "deadline.com/2026/12/netflix-arctic-series-north-of-north-narrator-anna-lambe-1237242708": {
-      "title": "Netflix Making 'Arctic' Natural History Series With Anna Lambe",
-      "url": "https://deadline.com/2026/12/netflix-arctic-series-north-of-north-narrator-anna-lambe-1237242708/",
-      "canonical": "deadline.com/2026/12/netflix-arctic-series-north-of-north-narrator-anna-lambe-1237242708",
-      "published_dt": "2026-12-07T22:19:10+06:00",
-      "published_date": "2026-12-07T22:19:10+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Arctic_S1_E1_1.jpg?w=1024",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-08T05:40:20.636373+06:00",
-      "last_seen": "2026-12-08T05:40:20.636391+06:00",
-      "importance_score": 82,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "International",
-      "rank_reason": "Netflix announced the Jan 20 premiere of the four‑part Arctic series, providing a definitive release window on a major streaming platform.",
-      "last_ranked_at": "2026-12-08T17:45:37.092693+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/news/children-of-blood-bone-nigeria-premiere-gina-prince-bythewood-1236967601": {
-      "title": "'Chldren of Blood and Bone' Set for World Premiere in Lagos, Nigeria",
-      "url": "https://variety.com/2026/film/news/children-of-blood-bone-nigeria-premiere-gina-prince-bythewood-1236967601/",
-      "canonical": "variety.com/2026/film/news/children-of-blood-bone-nigeria-premiere-gina-prince-bythewood-1236967601",
-      "published_dt": "2026-12-07T20:30:00+06:00",
-      "published_date": "2026-12-07T20:30:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2304796123.jpg?w=1000&h=563&crop=1",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-08T05:40:22.771689+06:00",
-      "last_seen": "2026-12-08T05:40:22.771708+06:00",
-      "importance_score": 82,
-      "priority_type": "Theatrical Releases / Re-releases",
-      "priority_tier": 1,
-      "priority_rank": 5,
-      "sector": "International",
-      "rank_reason": "The film will have its world premiere in Lagos on Dec 8, providing a concrete theatrical release date and location.",
-      "last_ranked_at": "2026-12-08T17:45:37.093145+06:00",
-      "learning_pattern": ""
-    },
-    "netflix.com/tudum/articles/possible-love-cast-release-date-photos": {
-      "title": "Director Lee Chang-dong Returns with Drama Possible Love - Netflix Tudum",
-      "url": "https://www.netflix.com/tudum/articles/possible-love-cast-release-date-photos",
-      "canonical": "netflix.com/tudum/articles/possible-love-cast-release-date-photos",
-      "published_dt": "2026-12-07T22:20:31+06:00",
-      "published_date": "2026-12-07T22:20:31+06:00",
-      "source": "Netflix Tudum",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQS99ztTshMBSzdm6DHWiIlKHFV4gbdfarKK747rdWDoXG6u6VMaQqdNZGWXYDzrffjehD-UHL9_mxxO0bYjOlMj8auujXGnWJlgI3EprigDGULF6-6J_i_0vrUmm1DcV9dbU-DdvtFINQGlDV8AgHFhzwlc.jpg?r=6b0",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-08T05:40:24.819881+06:00",
-      "last_seen": "2026-12-08T05:40:24.819896+06:00",
-      "importance_score": 70,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "International",
-      "rank_reason": "The drama premiered at the Venice Film Festival, but no broader release date or platform was disclosed, limiting its release‑only score.",
-      "last_ranked_at": "2026-12-08T17:45:37.092928+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/2026/12/george-miller-steps-down-afi-creating-new-awards-body-1237244002": {
       "title": "George Miller Steps Down As Australian Film Institute Patron To Launch New Awards Body",
       "url": "https://deadline.com/2026/12/george-miller-steps-down-afi-creating-new-awards-body-1237244002/",
@@ -1971,13 +1655,13 @@
       "status": "pending",
       "first_seen": "2026-12-11T22:09:59.484794+06:00",
       "last_seen": "2026-12-11T22:09:59.484813+06:00",
-      "importance_score": 34,
-      "priority_type": "New Movie / Series Announcements",
+      "importance_score": 38,
+      "priority_type": "Season Renewals / New Season Updates",
       "priority_tier": 2,
-      "priority_rank": 6,
+      "priority_rank": 7,
       "sector": "International",
-      "rank_reason": "Policy/gossip story, no release date for any title.",
-      "last_ranked_at": "2026-12-11T22:12:39.121399+06:00",
+      "rank_reason": "Policy decision, not a release announcement; score below publishable threshold.",
+      "last_ranked_at": "2026-12-12T14:40:29.672831+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/netflix-malbaie-first-french-canadian-scripted-series-1237246595": {
@@ -1995,13 +1679,13 @@
       "status": "pending",
       "first_seen": "2026-12-11T22:09:59.604392+06:00",
       "last_seen": "2026-12-11T22:09:59.604413+06:00",
-      "importance_score": 45,
+      "importance_score": 65,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
-      "sector": "Indian",
-      "rank_reason": "Series approved but no release window; below publishable threshold.",
-      "last_ranked_at": "2026-12-11T22:12:39.120362+06:00",
+      "sector": "International",
+      "rank_reason": "Netflix confirmed the series will be produced, but no release window provided, limiting its publishable score.",
+      "last_ranked_at": "2026-12-12T14:40:29.672319+06:00",
       "learning_pattern": ""
     },
     "deadline.com/feature/2026-tv-premiere-dates-1236391902": {
@@ -2019,13 +1703,13 @@
       "status": "pending",
       "first_seen": "2026-12-11T22:09:59.863930+06:00",
       "last_seen": "2026-12-11T22:09:59.863950+06:00",
-      "importance_score": 40,
+      "importance_score": 69,
       "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
       "priority_rank": 3,
       "sector": "International",
-      "rank_reason": "Aggregated list without a specific title’s release details.",
-      "last_ranked_at": "2026-12-11T22:12:39.119277+06:00",
+      "rank_reason": "Comprehensive list of upcoming premiere dates, but without a single title’s confirmed release details.",
+      "last_ranked_at": "2026-12-12T14:40:29.671776+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/the-traitors-bbc-season-5-premiere-date-trailer-1237248085": {
@@ -2043,13 +1727,13 @@
       "status": "pending",
       "first_seen": "2026-12-11T22:10:00.430256+06:00",
       "last_seen": "2026-12-11T22:10:00.430276+06:00",
-      "importance_score": 80,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
+      "importance_score": 82,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
       "sector": "International",
-      "rank_reason": "Official BBC announcement of season‑5 premiere dates with teaser trailer, clear release window and platform.",
-      "last_ranked_at": "2026-12-11T22:12:39.121527+06:00",
+      "rank_reason": "BBC officially set premiere dates for Season 5, giving clear release windows.",
+      "last_ranked_at": "2026-12-12T14:40:29.671899+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/gaming/news/bioshock-memento-mori-details-netflix-movie-update-1236972412": {
@@ -2067,13 +1751,13 @@
       "status": "pending",
       "first_seen": "2026-12-11T22:10:00.942556+06:00",
       "last_seen": "2026-12-11T22:10:00.942576+06:00",
-      "importance_score": 50,
+      "importance_score": 65,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "First look announced at The Game Awards; no release date or platform disclosed, so score stays below publishable threshold.",
-      "last_ranked_at": "2026-12-11T22:12:39.120086+06:00",
+      "sector": "International",
+      "rank_reason": "Official announcement of the next game with title and platform, but no release date, so score stays below publishable threshold.",
+      "last_ranked_at": "2026-12-12T14:40:29.672176+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/global/iona-bell-joins-netflix-assassins-creed-series-1236972401": {
@@ -2091,13 +1775,13 @@
       "status": "pending",
       "first_seen": "2026-12-11T22:10:01.652654+06:00",
       "last_seen": "2026-12-11T22:10:01.652675+06:00",
-      "importance_score": 45,
-      "priority_type": "New Movie / Series Announcements",
+      "importance_score": 46,
+      "priority_type": "Season Renewals / New Season Updates",
       "priority_tier": 2,
-      "priority_rank": 6,
+      "priority_rank": 7,
       "sector": "Hollywood",
-      "rank_reason": "Casting news without confirmed release window; not a publishable release story.",
-      "last_ranked_at": "2026-12-11T22:12:39.120228+06:00",
+      "rank_reason": "Casting announcement without release schedule; score remains under publishable threshold.",
+      "last_ranked_at": "2026-12-12T14:40:29.672561+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/global/bfi-universal-trained-uk-next-gen-film-projectionists-1236969912": {
@@ -2115,13 +1799,13 @@
       "status": "pending",
       "first_seen": "2026-12-11T22:10:01.854913+06:00",
       "last_seen": "2026-12-11T22:10:01.854933+06:00",
-      "importance_score": 36,
-      "priority_type": "New Movie / Series Announcements",
+      "importance_score": 28,
+      "priority_type": "Season Renewals / New Season Updates",
       "priority_tier": 2,
-      "priority_rank": 6,
+      "priority_rank": 7,
       "sector": "International",
-      "rank_reason": "Feature article about training program; no release information.",
-      "last_ranked_at": "2026-12-11T22:12:39.121129+06:00",
+      "rank_reason": "Feature story about training, no release details; total remains under 80.",
+      "last_ranked_at": "2026-12-12T14:40:29.672957+06:00",
       "learning_pattern": ""
     },
     "netflix.com/tudum/articles/jean-michel-basquiat-release-date-news": {
@@ -2173,33 +1857,106 @@
       "last_ranked_at": "2026-12-11T22:12:39.118322+06:00",
       "learning_pattern": "",
       "posted_at": "2026-12-11T22:27:42.542568+06:00"
+    },
+    "deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756": {
+      "title": "David Harbour On Reuniting With Kristen Bell In ‘Violent Night 2’ After They Were “Broadway Kids Together”",
+      "url": "https://deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756/",
+      "canonical": "deadline.com/2026/12/david-harbour-kristen-bell-violent-night-2-broadway-kids-1237248756",
+      "published_dt": "2026-12-12T04:32:46+06:00",
+      "published_date": "2026-12-12T04:32:46+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "When it came to casting his Mrs. Claus in Violent Night 2, David Harbour chose an actress with whom he has real history. The 2x Golden Globe nominee recently noted that he’s known Kristen Bell “for a long time” before starring together in the Christmas action comedy sequel, which premieres Dec. 4 in theaters, having […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Violent-Night-2.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-12T14:37:55.432647+06:00",
+      "last_seen": "2026-12-12T14:37:55.432665+06:00",
+      "importance_score": 79,
+      "priority_type": "Theatrical Releases / Re-releases",
+      "priority_tier": 1,
+      "priority_rank": 5,
+      "sector": "Hollywood",
+      "rank_reason": "Release date and theatrical rollout announced for Dec 4, confirming the film’s upcoming cinema debut.",
+      "last_ranked_at": "2026-12-12T14:40:29.672022+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058": {
+      "title": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058/",
+      "canonical": "variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058",
+      "published_dt": "2026-12-12T10:30:00+06:00",
+      "published_date": "2026-12-12T10:30:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "The Hulu comedy pilot inspired by “The Cable Guy” starring Jake Johnson and Damon Wayans Jr. will not be moving forward to series, Variety has learned exclusively. The pilot was originally reported to be in the works at Hulu in June. It would have marked a reunion for Johnson and Wayans, who first worked together […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Cable-Guy-Pilot-Hulu-Jake-Johnson-Damon-Wayans-Jr.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-12T14:37:56.106409+06:00",
+      "last_seen": "2026-12-12T14:37:56.106427+06:00",
+      "importance_score": 50,
+      "priority_type": "Season Renewals / New Season Updates",
+      "priority_tier": 2,
+      "priority_rank": 7,
+      "sector": "Hollywood",
+      "rank_reason": "Cancellation news lacks a release date, keeping total below 80.",
+      "last_ranked_at": "2026-12-12T14:40:29.672435+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/film/features/jesse-eisenberg-the-debut-songs-julianne-moore-1236972911": {
+      "title": "Jesse Eisenberg on Writing Musical Theater Songs for Years Before ‘The Debut,’ and How He Created Julianne Moore’s Big Musical Moment",
+      "url": "https://variety.com/2026/film/features/jesse-eisenberg-the-debut-songs-julianne-moore-1236972911/",
+      "canonical": "variety.com/2026/film/features/jesse-eisenberg-the-debut-songs-julianne-moore-1236972911",
+      "published_dt": "2026-12-12T04:45:58+06:00",
+      "published_date": "2026-12-12T04:45:58+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Jesse Eisenberg has been writing musical theater music for 20 years. “I’ve been too shy to show it to people,” he admits in the middle of promoting his latest film, “The Debut.” Eisenberg is somewhere in New York, on his way to an appearance. It’s only in recent years that he’s been a part of […]",
+      "image": "https://variety.com/wp-content/uploads/2026/11/The-Debut.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-12T14:37:56.584481+06:00",
+      "last_seen": "2026-12-12T14:37:56.584500+06:00",
+      "importance_score": 41,
+      "priority_type": "Season Renewals / New Season Updates",
+      "priority_tier": 2,
+      "priority_rank": 7,
+      "sector": "Hollywood",
+      "rank_reason": "Interview content, no release information; total stays below 80.",
+      "last_ranked_at": "2026-12-12T14:40:29.672693+06:00",
+      "learning_pattern": ""
+    },
+    "disneyplus.com/explore/articles/percy-jackson-season-3": {
+      "title": "Percy Jackson and the Olympians Season 3 Is Now Streaming | Explore Disney+ - Disney Plus",
+      "url": "https://www.disneyplus.com/explore/articles/percy-jackson-season-3",
+      "canonical": "disneyplus.com/explore/articles/percy-jackson-season-3",
+      "published_dt": "2026-12-12T12:36:35+06:00",
+      "published_date": "2026-12-12T12:36:35+06:00",
+      "source": "disneyplus.com",
+      "region": "Entertainment",
+      "excerpt": "Percy Jackson and the Olympians Season 3 Is Now Streaming | Explore Disney+ Disney Plus",
+      "image": "",
+      "discovery": "google_news",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-12T14:38:16.765382+06:00",
+      "last_seen": "2026-12-12T14:38:16.765399+06:00",
+      "importance_score": 88,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "Official Disney+ announcement confirms Season 3 is now streaming, providing title, platform and availability details.",
+      "last_ranked_at": "2026-12-12T14:40:29.671423+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-12T14:49:51.733811+06:00"
     }
   },
   "events": {
-    "streaming_release": {
-      "event_id": "streaming_release",
-      "canonical_url": "deadline.com/2026/11/avengers-endgame-encore-disney-plus-stream-release-date-1237220911",
-      "original_url": "https://deadline.com/2026/11/avengers-endgame-encore-disney-plus-stream-release-date-1237220911/",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "topic": "Release Dates",
-      "institution": "Disney+",
-      "event_cluster_id": "evt_1b3060e1f4",
-      "event_confidence": 1.0,
-      "event_source_count": 2,
-      "headline": "Avengers Endgame: Encore",
-      "summary": "Disney+ has scheduled the special presentation Avengers Endgame: Encore for November 13.",
-      "highlights": [
-        "Release set for Friday, November 13 on Disney+",
-        "Includes first look at upcoming Avengers: Doomsday"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-12T04:02:06+06:00",
-      "selected_at": "2026-11-12T04:40:24.476525+06:00",
-      "status": "published",
-      "message_id": 1306
-    },
     "star_wars_imax_2027": {
       "event_id": "star_wars_imax_2027",
       "canonical_url": "deadline.com/2026/11/lucasfilm-star-wars-50th-anniversary-rerelease-imax-1237221738",
@@ -3744,6 +3501,31 @@
       "selected_at": "2026-12-11T22:27:48.051701+06:00",
       "status": "published",
       "message_id": 1369
+    },
+    "percy_jackson_s3_streaming": {
+      "event_id": "percy_jackson_s3_streaming",
+      "canonical_url": "disneyplus.com/explore/articles/percy-jackson-season-3",
+      "original_url": "https://www.disneyplus.com/explore/articles/percy-jackson-season-3",
+      "source": "disneyplus.com",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Disney+",
+      "event_cluster_id": "evt_db2a592225",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Percy Jackson and the Olympians Season 3",
+      "summary": "Season 3 of Percy Jackson streams on Disney+ and Hulu, following Percy’s quest to rescue Annabeth from Kronos’ forces.",
+      "highlights": [
+        "Premiered Nov 20 2026 on Disney+ and Hulu",
+        "Eight episodes released two per week, finale Dec 11 2026",
+        "Adapted from Rick Riordan’s third book, The Titan’s Curse"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-12T12:36:35+06:00",
+      "selected_at": "2026-12-12T14:49:51.733950+06:00",
+      "status": "published",
+      "message_id": 1370
     }
   },
   "event_clusters": {
@@ -22801,14 +22583,14 @@
     },
     "evt_db2a592225": {
       "event_id": "evt_db2a592225",
-      "topic": "Streaming Premieres",
+      "topic": "Release Dates",
       "region": "Entertainment",
       "sources": [
         "disneyplus.com"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-11-26T15:14:55.325053+06:00",
+      "last_seen": "2026-12-12T14:40:29.701414+06:00",
       "headline": "Percy Jackson and the Olympians Season 3 Is Now Streaming | Explore Disney+ - Disney Plus"
     },
     "evt_e2bce7ca13": {
@@ -23693,19 +23475,18 @@
     },
     "evt_478b145ea0": {
       "event_id": "evt_478b145ea0",
-      "topic": "New Season Releases",
+      "topic": "Release Dates",
       "region": "Entertainment",
       "sources": [
         "Deadline"
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-11T22:12:39.231256+06:00",
+      "last_seen": "2026-12-12T14:40:29.701432+06:00",
       "headline": "‘The Traitors’ Returns: BBC Sets Season 5 Premiere Date & Drops Teaser Trailer"
     }
   },
   "posted_event_ids": [
-    "evt_994e9b1e29",
     "evt_95404d68a0",
     "evt_fdacaaceab",
     "evt_e46b79b558",
@@ -24204,11 +23985,10 @@
     "evt_cb1bc410e1",
     "evt_d0d08fb38f",
     "evt_69a9350c4d",
-    "evt_b6e0e15bb2"
+    "evt_b6e0e15bb2",
+    "evt_db2a592225"
   ],
   "recent_titles": [
-    "it",
-    "peter rice",
     "renoir",
     "harry styles together together tour doc",
     "quentin tarantino s tenth film",
@@ -24608,7 +24388,8 @@
     "einstein",
     "the spot",
     "ramayana part one",
-    "jean michel basquiat"
+    "jean michel basquiat",
+    "percy jackson and the olympians season 3"
   ],
   "work_memory": {
     "you can see everything": {
@@ -24884,105 +24665,6 @@
         "Release Date Confirmations": "2026-11-26T02:12:17.768614+06:00"
       },
       "last_published_at": "2026-11-26T02:12:17.768612+06:00"
-    },
-    "diablo v": {
-      "title": "Diablo V",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-13T01:17:06.544743+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T01:17:06.544752+06:00"
-      },
-      "last_published_at": "2026-09-13T01:17:06.544748+06:00"
-    },
-    "hope": {
-      "title": "Hope",
-      "sector": "International",
-      "first_published_at": "2026-09-13T01:17:11.960206+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T01:17:11.960214+06:00"
-      },
-      "last_published_at": "2026-09-13T01:17:11.960210+06:00"
-    },
-    "obsession": {
-      "title": "Obsession",
-      "sector": "International",
-      "first_published_at": "2026-09-13T01:17:17.202085+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T01:17:17.202093+06:00"
-      },
-      "last_published_at": "2026-09-13T01:17:17.202090+06:00"
-    },
-    "the lost children tuam": {
-      "title": "The Lost Children of Tuam",
-      "sector": "International",
-      "first_published_at": "2026-09-13T01:17:22.606642+06:00",
-      "published_events": {
-        "Production / Filming Updates": "2026-09-13T01:17:22.606650+06:00"
-      },
-      "last_published_at": "2026-09-13T01:17:22.606647+06:00"
-    },
-    "behalf my son": {
-      "title": "On Behalf of My Son",
-      "sector": "International",
-      "first_published_at": "2026-09-13T01:17:27.919307+06:00",
-      "published_events": {
-        "Release Date Confirmations": "2026-09-13T01:17:27.919314+06:00"
-      },
-      "last_published_at": "2026-09-13T01:17:27.919311+06:00"
-    },
-    "jeremy thomas": {
-      "title": "Jeremy Thomas",
-      "sector": "International",
-      "first_published_at": "2026-09-13T01:17:33.483673+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T01:17:33.483681+06:00"
-      },
-      "last_published_at": "2026-09-13T01:17:33.483678+06:00"
-    },
-    "ignition": {
-      "title": "Ignition",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-13T01:17:38.156180+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T01:17:38.156188+06:00"
-      },
-      "last_published_at": "2026-09-13T01:17:38.156185+06:00"
-    },
-    "darlene love i know where i ve been": {
-      "title": "Darlene Love: I Know Where I’ve Been",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-13T11:51:05.420105+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T11:51:05.420113+06:00"
-      },
-      "last_published_at": "2026-09-13T11:51:05.420110+06:00"
-    },
-    "woman unknown": {
-      "title": "Woman Unknown",
-      "sector": "International",
-      "first_published_at": "2026-09-13T11:51:10.911141+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T11:51:10.911148+06:00"
-      },
-      "last_published_at": "2026-09-13T11:51:10.911146+06:00"
-    },
-    "the families stone": {
-      "title": "The Families Stone",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-13T11:51:16.263766+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T11:51:16.263775+06:00"
-      },
-      "last_published_at": "2026-09-13T11:51:16.263771+06:00"
-    },
-    "the wedding hustlers": {
-      "title": "The Wedding Hustlers",
-      "sector": "International",
-      "first_published_at": "2026-09-13T11:51:21.574710+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-13T11:51:21.574717+06:00"
-      },
-      "last_published_at": "2026-09-13T11:51:21.574715+06:00"
     },
     "jim queen": {
       "title": "Jim Queen",
@@ -31326,13 +31008,14 @@
       "last_published_at": "2026-11-03T00:19:25.967189+06:00"
     },
     "percy jackson and the olympians": {
-      "title": "Percy Jackson and the Olympians",
+      "title": "Percy Jackson and the Olympians Season 3",
       "sector": "Hollywood",
       "first_published_at": "2026-11-03T00:19:31.894655+06:00",
       "published_events": {
-        "Trailer Releases": "2026-11-03T00:19:31.894660+06:00"
+        "Trailer Releases": "2026-11-03T00:19:31.894660+06:00",
+        "OTT / Streaming Availability": "2026-12-12T14:49:51.734027+06:00"
       },
-      "last_published_at": "2026-11-03T00:19:31.894658+06:00"
+      "last_published_at": "2026-12-12T14:49:51.734023+06:00"
     },
     "magic atlas": {
       "title": "Magic Atlas",
@@ -32488,17 +32171,6 @@
     }
   },
   "publication_fingerprints": [
-    {
-      "fingerprint": "ms|New Movie / Series Announcements|will enter the direct consumer era wednesday launching membership plan and dedicated service the year old cable network like its linear peers has been looking for ways balance with traditional pay delivery cord cutting continues eat into subscriber levels the business the track record for subscription streamers launching per month membership and its own outlet starting wednesday membership costs month year intro offer reduces annual price through sept subscribers get video plus talent access 202",
-      "work_key": "ms",
-      "priority_type": "New Movie / Series Announcements",
-      "headline": "MS NOW",
-      "event_text": "MS NOW MS NOW will enter the direct-to-consumer era on Wednesday, launching a membership plan and dedicated streaming service. The 30-year-old cable network, like its linear peers, has been looking for ways to balance streaming with traditional pay-TV delivery as cord-cutting continues to eat into subscriber levels. In the news business, the track record for subscription streamers […] MS NOW is launching a $7.99‑per‑month membership and its own streaming outlet starting Wednesday. Membership costs $7.99/month or $79.99/year Intro offer reduces annual price to $39.99 through Sept. 30 Subscribers get 24/7 video plus talent Q&A access  2026-09-09",
-      "core": "will enter the direct consumer era wednesday launching membership plan and dedicated service the year old cable network like its linear peers has been looking for ways balance with traditional pay delivery cord cutting continues eat into subscriber levels the business the track record for subscription streamers launching per month membership and its own outlet starting wednesday membership costs month year intro offer reduces annual price through sept subscribers get video plus talent access 202",
-      "event_key": "membership_launch",
-      "canonical": "deadline.com/2026/09/ms-now-launches-memberships-streaming-1237066939",
-      "published_at": "2026-09-08T21:14:16.673889+06:00"
-    },
     {
       "fingerprint": "mayor kingstown|Release Date Confirmations|the next major piece the paramount licensing puzzle officially falling into place and this time global affair following the massive international rollout the hit military drama seal team earlier this summer the next heavyweight title from paramount getting ready for its netflix debut learned that multiple seasons the gritty crime thriller are set land netflix the and most international regions october 5th 2026 you might recall previously reported this surprise paramount licensing deal the top th",
       "work_key": "mayor kingstown",
@@ -43487,6 +43159,17 @@
       "event_key": "basquiat_doc_2026_12_11_stream",
       "canonical": "netflix.com/tudum/articles/jean-michel-basquiat-release-date-news",
       "published_at": "2026-12-11T22:27:48.052490+06:00"
+    },
+    {
+      "fingerprint": "percy jackson and the olympians|OTT / Streaming Availability|brings titan curse disney hulu explore disney contributor revised december 2026 growing threat puts future olympus risk his allies set out rescue annabeth demigod sea may back dry land for but about face titan sized trouble takes you another quest rescue annabeth after forces kronos capture her faced with challenges higher stakes than ever before but thankfully has his best friend grover there help him get all details including returning members how catch seasons where watch latest adventure add",
+      "work_key": "percy jackson and the olympians",
+      "priority_type": "OTT / Streaming Availability",
+      "headline": "Percy Jackson and the Olympians Season 3",
+      "event_text": "Percy Jackson and the Olympians Season 3 Percy Jackson Season 3 Brings The Titan’s Curse To Disney+ & Hulu\nby Explore Disney+ Contributor\nRevised: December 11, 2026\nA growing threat puts the future of Olympus at risk as Percy and his allies set out to rescue Annabeth\nThe demigod of the sea may be back on dry land for now, but he is about to face Titan-sized trouble. Season 3 of Percy Jackson and the Olympians takes you on another quest to rescue Annabeth after the forces of Kronos capture her. Percy is faced with challenges and higher stakes than ever before, but thankfully he has his best friend Grover there to help him.\nGet all the details on Percy Jackson Season 3, including new and returning cast members, how to catch up on Seasons 1 and 2, and where to watch the latest adventure.\nAdd Percy Jackson and the Olympians to Watchlist\nWhen did Percy Jackson and the Olympians Season 3 come out?\nThe 2-episode premiere arrived exclusively on Disney+ and Hulu on November 20, 2026.\nHow many episodes are in Percy Jackson Season 3?\nThere are eight episodes, with two releasing each week until the season finale on December 11.\nWhat is Percy Jackson and the Olympians Season 3 about?\nAfter forming a close bond over two quests, Annabet Season 3 of Percy Jackson streams on Disney+ and Hulu, following Percy’s quest to rescue Annabeth from Kronos’ forces. Premiered Nov 20 2026 on Disney+ and Hu",
+      "core": "brings titan curse disney hulu explore disney contributor revised december 2026 growing threat puts future olympus risk his allies set out rescue annabeth demigod sea may back dry land for but about face titan sized trouble takes you another quest rescue annabeth after forces kronos capture her faced with challenges higher stakes than ever before but thankfully has his best friend grover there help him get all details including returning members how catch seasons where watch latest adventure add",
+      "event_key": "Percy_Jackson_S3_Streaming",
+      "canonical": "disneyplus.com/explore/articles/percy-jackson-season-3",
+      "published_at": "2026-12-12T14:49:51.735053+06:00"
     }
   ],
   "fresh_start_at": "2026-09-07T13:58:06.173598+06:00",
@@ -43526,17 +43209,12 @@
       ]
     },
     "celebrity_lifestyle": {
-      "observations": 92,
-      "low_score_count": 86,
-      "total_score": 3369,
-      "avg_score": 36.6,
-      "last_seen": "2026-12-11T22:12:39.123474+06:00",
+      "observations": 93,
+      "low_score_count": 87,
+      "total_score": 3425,
+      "avg_score": 36.8,
+      "last_seen": "2026-12-12T14:37:53.814384+06:00",
       "examples": [
-        {
-          "title": "Judi Dench Says Robin Williams Was ‘Gently Supportive’ During Her Late Husband’s Cancer Battle: ‘I’ve Often Thought About’ His ‘Sensitivity ",
-          "score": 36,
-          "priority_type": "Cast / Character Announcements"
-        },
         {
           "title": "Johnny Depp & Ti West Land In A Chilly London For ‘Ebenezer’ Global Premiere",
           "score": 28,
@@ -43550,6 +43228,11 @@
         {
           "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
           "score": 59,
+          "priority_type": "New Movie / Series Announcements"
+        },
+        {
+          "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
+          "score": 56,
           "priority_type": "New Movie / Series Announcements"
         },
         {
@@ -43652,126 +43335,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "Reliant Talent Adds Jason Zenowich, Kyle Levinson,  Rick Ferrell & Michelle Romeo As Agents",
-      "score": 25,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-24T02:59:23.351261+06:00"
-    },
-    {
-      "title": "‘Ted Lasso’ Renewed For Season 5 By Apple TV",
-      "score": 40,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-11-24T02:59:23.351342+06:00"
-    },
-    {
-      "title": "Actor Awards Predictions: Andrew Garfield, Inde Navarrette and ‘The Odyssey’ Lead an Unsettled Film Race as ‘Widow’s Bay’ and HBO Max Could ",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-24T16:43:43.549913+06:00"
-    },
-    {
-      "title": "Vanessa Ferlito, John Carroll Lynch And Ted Levine Join Denzel Washington In New Thriller From Christopher McQuarrie And United Artists",
-      "score": 86,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Deadline",
-      "seen_at": "2026-11-24T16:45:04.279274+06:00"
-    },
-    {
-      "title": "Netflix’s Hit French Action Thriller ‘Elite Force’ Starring Tomer Sisley Starts Production on Season 2",
-      "score": 57,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-24T16:45:04.279410+06:00"
-    },
-    {
-      "title": "Ray McKinnon Joins AMC NASCAR Drama Series ‘Thunder Road’",
-      "score": 44,
-      "pattern": "sports",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-24T16:45:04.279439+06:00"
-    },
-    {
-      "title": "Gijón Film Festival Prizes: Mads Mengel’s Debut ‘The Guest’ Wins Big as Peter Mullan and Carlos Reygadas Receive Honorary Awards",
-      "score": 40,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-24T16:45:04.279578+06:00"
-    },
-    {
-      "title": "Oscars: 38 Animated Movies, 104 International Films and 190 Documentaries Make the Eligibility Lists, Setting New Records",
-      "score": 39,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-24T16:45:04.279708+06:00"
-    },
-    {
-      "title": "Bela Bajaria Says Her Phone Has Been Ringing Since Netflix Exit, But “I’m Not Really A ‘Just Do The Exact Same Thing’ Kind Of Person”",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-24T16:45:04.279849+06:00"
-    },
-    {
-      "title": "Reliant Talent Adds Jason Zenowich, Kyle Levinson,  Rick Ferrell & Michelle Romeo As Agents",
-      "score": 24,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-24T16:45:04.279973+06:00"
-    },
-    {
-      "title": "‘Ted Lasso’ Renewed For Season 5 By Apple TV",
-      "score": 50,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-11-24T16:45:04.280082+06:00"
-    },
-    {
-      "title": "Actor Awards Predictions: Andrew Garfield, Inde Navarrette and ‘The Odyssey’ Lead an Unsettled Film Race as ‘Widow’s Bay’ and HBO Max Could ",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-25T03:00:57.408334+06:00"
-    },
-    {
-      "title": "‘Namaslay’ Sets Streaming Release Date on Digital Platforms (EXCLUSIVE)",
-      "score": 86,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Variety",
-      "seen_at": "2026-11-25T03:02:19.514281+06:00"
-    },
-    {
-      "title": "NBC Tracking Storm Due To Hit 100th Annual Macy’s Thanksgiving Day Parade: Will Balloons Be Grounded?",
-      "score": 46,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Deadline",
-      "seen_at": "2026-11-25T03:02:19.514410+06:00"
-    },
-    {
-      "title": "‘Bunker’ Trailer: Penélope Cruz & Javier Bardem Clash In Florian Zeller’s Venice Breakout; UK Release Date Set",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Deadline",
-      "seen_at": "2026-11-25T03:02:19.514544+06:00"
-    },
     {
       "title": "‘Hexed’ Creatives on Telling a Modern-Day Witchcraft Story, Casting Hailee Steinfeld, and Their Favorite Easter Eggs",
       "score": 75,
@@ -47651,18 +47214,138 @@
       "priority_type": "Season Renewals / New Season Updates",
       "source": "Deadline",
       "seen_at": "2026-12-11T22:12:39.125044+06:00"
+    },
+    {
+      "title": "The Black List 2026: Two Nerds Steal Guy Fieri’s Lamborghini, Three Frat Boys Invent Four Loko, Reed Hastings and Marc Randolph Start Netfli",
+      "score": 40,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-12T14:37:53.814174+06:00"
+    },
+    {
+      "title": "Bhogi On OTT: శర్వానంద్‌కు షాక్.. రెండు వారాలకే ఓటీటీలోకి భోగి, స్ట్రీమింగ్ ఎందులో అంటే? | Bhogi OTT Release Date: Sharwanand's Film to Stre",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "source": "telugu.filmibeat.com",
+      "seen_at": "2026-12-12T14:37:53.814282+06:00"
+    },
+    {
+      "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
+      "score": 56,
+      "pattern": "celebrity_lifestyle",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-12T14:37:53.814392+06:00"
+    },
+    {
+      "title": "OTT Release: மிஸ் பண்ணிடாதீங்க.. நாளை ஒரே நாளில் ஓடிடியில் இத்தனை படங்களா?  | List of Movies Releasing on OTT Tomorrow, December 11 - Tamil ",
+      "score": 60,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "tamil.filmibeat.com",
+      "seen_at": "2026-12-12T14:37:53.814473+06:00"
+    },
+    {
+      "title": "Percy Jackson and the Olympians Season 3 Is Now Streaming | Explore Disney+ - Disney Plus",
+      "score": 88,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "disneyplus.com",
+      "seen_at": "2026-12-12T14:40:29.673448+06:00"
+    },
+    {
+      "title": "2026-27 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+      "score": 69,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-12T14:40:29.673570+06:00"
+    },
+    {
+      "title": "‘The Traitors’ Returns: BBC Sets Season 5 Premiere Date & Drops Teaser Trailer",
+      "score": 82,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-12T14:40:29.673687+06:00"
+    },
+    {
+      "title": "David Harbour On Reuniting With Kristen Bell In ‘Violent Night 2’ After They Were “Broadway Kids Together”",
+      "score": 79,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-12T14:40:29.673815+06:00"
+    },
+    {
+      "title": "‘BioShock’ Boss on ‘Memento Mori’ Reveal and Why ‘The Hunter Games’ Director Is the Perfect Choice for the Live-Action Movie",
+      "score": 65,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-12T14:40:29.673952+06:00"
+    },
+    {
+      "title": "Netflix Sets ‘Malbaie’ As First French-Canadian Scripted Series",
+      "score": 65,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-12T14:40:29.674065+06:00"
+    },
+    {
+      "title": "‘Cable Guy’ Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)",
+      "score": 50,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-12T14:40:29.674201+06:00"
+    },
+    {
+      "title": "‘Hunger Games: Sunrise on the Reaping’ Star Iona Bell Joins Netflix’s ‘Assassin’s Creed’ Series (EXCLUSIVE)",
+      "score": 46,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-12T14:40:29.674337+06:00"
+    },
+    {
+      "title": "Jesse Eisenberg on Writing Musical Theater Songs for Years Before ‘The Debut,’ and How He Created Julianne Moore’s Big Musical Moment",
+      "score": 41,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-12T14:40:29.674473+06:00"
+    },
+    {
+      "title": "BBC Chart Show Refuses To Play “Tasteless” AI Song Protesting Against “Netflix Tax”",
+      "score": 38,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2026-12-12T14:40:29.674597+06:00"
+    },
+    {
+      "title": "How the BFI and Universal Trained the U.K.’s Next Generation of Film Projectionists — With a Little Help From ‘The Odyssey’",
+      "score": 28,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-12T14:40:29.674733+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 84,
-    "pre_cerebras_rejected": 32047,
-    "hard_rejected": 11395,
-    "duplicate_rejected": 241,
-    "learned_rejected": 20411,
-    "passed_to_cerebras": 4960,
-    "cerebras_ranked": 11453,
-    "published": 1030,
-    "estimated_candidates_avoided": 32047
+    "raw_discovered": 75,
+    "pre_cerebras_rejected": 32202,
+    "hard_rejected": 11458,
+    "duplicate_rejected": 242,
+    "learned_rejected": 20502,
+    "passed_to_cerebras": 4966,
+    "cerebras_ranked": 11464,
+    "published": 1031,
+    "estimated_candidates_avoided": 32202
   },
   "source_quality": {
     "collider.com": {
@@ -47694,11 +47377,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5266,
-      "low_score_count": 4263,
-      "total_score": 265897,
+      "observations": 5271,
+      "low_score_count": 4267,
+      "total_score": 266230,
       "avg_score": 50.5,
-      "last_seen": "2026-12-11T22:12:39.125214+06:00"
+      "last_seen": "2026-12-12T14:40:29.674840+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -47715,11 +47398,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5496,
-      "low_score_count": 4537,
-      "total_score": 261582,
+      "observations": 5501,
+      "low_score_count": 4542,
+      "total_score": 261812,
       "avg_score": 47.6,
-      "last_seen": "2026-12-11T22:12:39.125201+06:00"
+      "last_seen": "2026-12-12T14:40:29.674847+06:00"
     },
     "indiewire.com": {
       "observations": 10,
@@ -47792,11 +47475,11 @@
       "last_seen": "2026-12-11T01:29:38.817275+06:00"
     },
     "disneyplus.com": {
-      "observations": 16,
+      "observations": 17,
       "low_score_count": 6,
-      "total_score": 1048,
-      "avg_score": 65.5,
-      "last_seen": "2026-11-28T14:44:11.687167+06:00"
+      "total_score": 1136,
+      "avg_score": 66.8,
+      "last_seen": "2026-12-12T14:40:29.674768+06:00"
     },
     "blog.asianwiki.com": {
       "observations": 1,
@@ -47843,7 +47526,7 @@
   },
   "category_coverage": {
     "Major Film Announcements": "2026-11-06T22:18:20.099531+06:00",
-    "Release Dates": "2026-12-11T22:27:48.052514+06:00",
+    "Release Dates": "2026-12-12T14:49:51.735075+06:00",
     "Studio Business": "2026-10-24T20:35:57.113797+06:00",
     "Streaming Platform News": "2026-11-06T22:17:44.559012+06:00",
     "Franchises and IP": "2026-11-06T22:17:34.555229+06:00",
