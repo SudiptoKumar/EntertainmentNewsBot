@@ -1,420 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"39cf854f5fcf04232b03d4f87f869c24\"",
-      "last_modified": "Sun, 13 Dec 2026 11:19:16 GMT",
-      "last_checked": "2026-12-13T20:20:30.132569+06:00",
+      "etag": "W/\"3d624f1502e5ac0cf05396cb1e3a026a\"",
+      "last_modified": "Mon, 14 Dec 2026 04:53:09 GMT",
+      "last_checked": "2026-12-14T11:28:40.683370+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"049213e1c916d04accf6de86793efd54\"",
-      "last_modified": "Sun, 13 Dec 2026 14:17:09 GMT",
-      "last_checked": "2026-12-13T20:20:31.955856+06:00",
+      "etag": "W/\"bfe202fc62aeb560cea40ac7bd5c987b\"",
+      "last_modified": "Mon, 14 Dec 2026 02:31:25 GMT",
+      "last_checked": "2026-12-14T11:28:42.301670+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"648a3edc42d77d9b400eca750d4cc180\"",
-      "last_modified": "Sun, 13 Dec 2026 13:47:57 GMT",
-      "last_checked": "2026-12-13T20:20:33.542543+06:00",
+      "etag": "W/\"6c8b08793a2f1312cae1bb4c7558e2a0\"",
+      "last_modified": "Mon, 14 Dec 2026 05:03:26 GMT",
+      "last_checked": "2026-12-14T11:28:43.849272+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"031e3eac9b2a7f5a552df190fc2e22da\"",
-      "last_modified": "Sun, 13 Dec 2026 05:13:39 GMT",
-      "last_checked": "2026-12-13T20:20:34.873391+06:00",
+      "etag": "\"45e88cbf3355b8edb95baca54961e8f0\"",
+      "last_modified": "Mon, 14 Dec 2026 01:15:24 GMT",
+      "last_checked": "2026-12-14T11:28:45.190633+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"91edaa268338a1868611539e9ea6ac1e\"",
-      "last_modified": "Sat, 12 Dec 2026 16:38:42 GMT",
-      "last_checked": "2026-12-13T20:20:35.730286+06:00",
+      "etag": "W/\"b5f6605c1c21dda293b1c5b824318e57\"",
+      "last_modified": "Sun, 13 Dec 2026 18:40:00 GMT",
+      "last_checked": "2026-12-14T11:28:46.032425+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-13T20:20:36.105206+06:00",
+      "last_checked": "2026-12-14T11:28:46.136302+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"8b947cfef2e795cd5855cf86b65b0f82\"",
-      "last_modified": "Sun, 13 Dec 2026 14:12:00 GMT",
-      "last_checked": "2026-12-13T20:20:37.493447+06:00",
+      "etag": "\"46952dd5f81a7bf27378800efa1e9860\"",
+      "last_modified": "Mon, 14 Dec 2026 03:00:00 GMT",
+      "last_checked": "2026-12-14T11:28:47.354041+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-13T20:20:40.134121+06:00",
+      "last_checked": "2026-12-14T11:28:50.248673+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 14:11:48 GMT",
-      "last_checked": "2026-12-13T20:20:40.590835+06:00",
+      "last_modified": "Mon, 14 Dec 2026 05:26:08 GMT",
+      "last_checked": "2026-12-14T11:28:50.618790+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-13T20:20:41.099667+06:00",
+      "last_checked": "2026-12-14T11:28:51.522187+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"62d451d8987d50ef692dd8b3aa776a81\"",
-      "last_modified": "Sun, 13 Dec 2026 13:43:33 GMT",
-      "last_checked": "2026-12-13T20:20:41.276203+06:00",
+      "etag": "\"757461155d0071d3146b9985ff5a2d37\"",
+      "last_modified": "Mon, 14 Dec 2026 05:25:34 GMT",
+      "last_checked": "2026-12-14T11:28:52.124358+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-13T20:20:43.265771+06:00",
-      "fail_count": 286,
+      "last_checked": "2026-12-14T11:28:53.883112+06:00",
+      "fail_count": 287,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"e866b0391ebc0e1f0be0e47ba40c26f9\"",
-      "last_modified": "Sun, 13 Dec 2026 13:46:32 GMT",
-      "last_checked": "2026-12-13T20:20:43.577676+06:00",
+      "etag": "W/\"69163f6498d6040694b20abbaf9f72af\"",
+      "last_modified": "Mon, 14 Dec 2026 05:26:15 GMT",
+      "last_checked": "2026-12-14T11:28:54.065364+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
-      "last_modified": "Sat, 12 Dec 2026 19:15:53 GMT",
-      "last_checked": "2026-12-13T20:20:45.721506+06:00",
+      "last_modified": "Sun, 13 Dec 2026 17:01:55 GMT",
+      "last_checked": "2026-12-14T11:28:56.529857+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-13T20:20:45.960078+06:00",
-      "fail_count": 286,
+      "last_checked": "2026-12-14T11:28:57.456571+06:00",
+      "fail_count": 287,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-13T20:20:47.000048+06:00",
-      "fail_count": 286,
+      "last_checked": "2026-12-14T11:28:57.704089+06:00",
+      "fail_count": 287,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-13T20:20:49.178227+06:00",
-      "fail_count": 286,
+      "last_checked": "2026-12-14T11:28:58.302916+06:00",
+      "fail_count": 287,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-13T20:20:49.369454+06:00",
+      "last_checked": "2026-12-14T11:28:58.384064+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-13T20:20:50.136522+06:00",
-      "fail_count": 286,
+      "last_checked": "2026-12-14T11:28:58.756091+06:00",
+      "fail_count": 287,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-13T20:20:51.371511+06:00",
-      "fail_count": 12,
+      "last_checked": "2026-12-14T11:28:59.511871+06:00",
+      "fail_count": 13,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-13T20:20:51.741340+06:00",
-      "fail_count": 286,
+      "last_checked": "2026-12-14T11:28:59.875141+06:00",
+      "fail_count": 287,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-13T20:20:51.853819+06:00",
-      "fail_count": 286,
+      "last_checked": "2026-12-14T11:28:59.963758+06:00",
+      "fail_count": 287,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-13T20:20:52.255812+06:00",
-      "fail_count": 286,
+      "last_checked": "2026-12-14T11:29:00.369992+06:00",
+      "fail_count": 287,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/2027-sundance-film-festival-documentary-lineup-1237246381": {
-      "title": "Sundance Documentaries To Shine Light On Stars Of Hollywood, Politics, Fashion, Kids TV: Julie Andrews, Mayor Mamdani, Calvin Klein, Teletubbies",
-      "url": "https://deadline.com/2026/12/2027-sundance-film-festival-documentary-lineup-1237246381/",
-      "canonical": "deadline.com/2026/12/2027-sundance-film-festival-documentary-lineup-1237246381",
-      "published_dt": "2026-12-10T09:57:07+06:00",
-      "published_date": "2026-12-10T09:57:07+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "At next month’s Sundance Film Festival, the hills will be alive with the sound of Julie Andrews. The beloved Oscar-winning star is the focus of Our Julie, directed by R.J. Cutler, set to bow in the Premieres section. That’s one of the high-profile documentaries heading to Boulder, CO, new home of the festival founded by […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Sundance-Film-Festival-2027-Docs.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-10T09:58:16.837032+06:00",
-      "last_seen": "2026-12-10T09:58:16.837052+06:00",
-      "importance_score": 90,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Announces documentary screenings at Sundance but lacks specific release windows; therefore score remains below publishable threshold.",
-      "last_ranked_at": "2026-12-11T01:29:38.813125+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/makkal-kaavalan-k-manikandan-birla-studios-censorship-1237246344": {
-      "title": "‘Makkal Kaavalan’ Producers Win Battle With CBFC Over Modifying Ambedkar’s Name",
-      "url": "https://deadline.com/2026/12/makkal-kaavalan-k-manikandan-birla-studios-censorship-1237246344/",
-      "canonical": "deadline.com/2026/12/makkal-kaavalan-k-manikandan-birla-studios-censorship-1237246344",
-      "published_dt": "2026-12-10T09:30:06+06:00",
-      "published_date": "2026-12-10T09:30:06+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Tamil-language action drama Makkal Kaavalan will be released in Indian theatres today (December 10) in an uncensored version after India’s Central Board of Film Certification (CBFC) reversed its decision to modify the name of politician and social reformer Dr B.R. Ambedkar. The film triggered a political controversy in the Indian state of Tamil Nadu when […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Makkal-Kaavalan.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-10T09:58:16.961810+06:00",
-      "last_seen": "2026-12-10T09:58:16.961827+06:00",
-      "importance_score": 84,
-      "priority_type": "Theatrical Releases / Re-releases",
-      "priority_tier": 1,
-      "priority_rank": 5,
-      "sector": "Indian",
-      "rank_reason": "Official confirmation of theatrical release in Indian theatres on Dec 10 2026 after CBFC decision – clear release info for a domestic market.",
-      "last_ranked_at": "2026-12-10T10:00:04.743908+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-10T10:13:41.280366+06:00"
-    },
-    "deadline.com/2026/12/kinepolis-ceo-eddy-duquenne-set-for-cinemacon-honor-1237245987": {
-      "title": "Kinepolis CEO Eddy Duquenne Set For CinemaCon Honor",
-      "url": "https://deadline.com/2026/12/kinepolis-ceo-eddy-duquenne-set-for-cinemacon-honor-1237245987/",
-      "canonical": "deadline.com/2026/12/kinepolis-ceo-eddy-duquenne-set-for-cinemacon-honor-1237245987",
-      "published_dt": "2026-12-10T05:43:51+06:00",
-      "published_date": "2026-12-10T05:43:51+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Eddy Duquenne, the chief executive of Belgian-based global exhibitor Kinepolis, will receive CinemaCon’s Marquee Award during the 2027 edition of the leading theatrical exhibition industry event sponsored by Cinema United. The honor, presented during opening night of the Las Vegas confab at Caesar’s Palace, recognizes “an exceptional executive within theatrical exhibition whose strategic vision, leadership […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/04/CinemaCon-logo.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-10T09:58:18.016881+06:00",
-      "last_seen": "2026-12-10T09:58:18.016901+06:00",
-      "importance_score": 100,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Mentions an industry honor without any release information; thus it is not a publishable release story.",
-      "last_ranked_at": "2026-12-11T01:29:38.812917+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282": {
-      "title": "‘Being Heumann’: Read The Screenplay About The Activists Who Changed The Course Of Disability Rights",
-      "url": "https://deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282/",
-      "canonical": "deadline.com/2026/12/being-heumann-script-sian-heder-rebekah-taussig-1237245282",
-      "published_dt": "2026-12-10T05:30:00+06:00",
-      "published_date": "2026-12-10T05:30:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with Apple Original Films’ Being Heumann, from Oscar-winning CODA writer-director Siân Heder. Heder and Rebekah Taussig co-wrote the script which is based on Judith Heumann’s 2020 memoir, written with Kristen Joiner. The film had its world premiere as the opening-night film of the […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Being-Heumann.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-10T09:58:18.164196+06:00",
-      "last_seen": "2026-12-10T09:58:18.164215+06:00",
-      "importance_score": 100,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Highlights a screenplay reading event without a confirmed release date or platform, so it does not qualify as a release announcement.",
-      "last_ranked_at": "2026-12-11T01:29:38.813010+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/lists/best-netflix-movies-2026": {
-      "title": "The Best Netflix Movies of 2026",
-      "url": "https://variety.com/lists/best-netflix-movies-2026/",
-      "canonical": "variety.com/lists/best-netflix-movies-2026",
-      "published_dt": "2026-12-10T00:30:00+06:00",
-      "published_date": "2026-12-10T00:30:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-10T09:58:47.846913+06:00",
-      "last_seen": "2026-12-10T09:58:47.846925+06:00",
-      "importance_score": 35,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "International",
-      "rank_reason": "List article without any new release announcement; only curatorial content.",
-      "last_ranked_at": "2026-12-10T10:00:04.744647+06:00",
-      "learning_pattern": ""
-    },
-    "telugu.filmibeat.com/ott/bhogi-ott-release-date-sharwanands-film-to-stream-on-amazon-prime-video-179817.html": {
-      "title": "Bhogi On OTT: శర్వానంద్‌కు షాక్.. రెండు వారాలకే ఓటీటీలోకి భోగి, స్ట్రీమింగ్ ఎందులో అంటే? | Bhogi OTT Release Date: Sharwanand's Film to Stream on Amazon Prime Video - Telugu Filmibeat",
-      "url": "https://telugu.filmibeat.com/ott/bhogi-ott-release-date-sharwanands-film-to-stream-on-amazon-prime-video-179817.html",
-      "canonical": "telugu.filmibeat.com/ott/bhogi-ott-release-date-sharwanands-film-to-stream-on-amazon-prime-video-179817.html",
-      "published_dt": "2026-12-09T20:37:25+06:00",
-      "published_date": "2026-12-09T20:37:25+06:00",
-      "source": "telugu.filmibeat.com",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://images.filmibeat.com/te/img/2026/12/bhogi-48321796826973.jpg",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-10T09:58:49.664245+06:00",
-      "last_seen": "2026-12-10T09:58:49.664267+06:00",
-      "importance_score": 35,
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "priority_tier": 2,
-      "priority_rank": 8,
-      "sector": "Indian",
-      "rank_reason": "Mentions OTT move but lacks clear platform/date confirmation; treated as rumor, scoring low.",
-      "last_ranked_at": "2026-12-10T10:00:04.745144+06:00",
-      "learning_pattern": ""
-    },
-    "netflix.com/tudum/articles/squid-game-the-challenge-vip-release-date-news": {
-      "title": "Squid Game The VIP Challenge: Release Date, Celebrities, News - Netflix Tudum",
-      "url": "https://www.netflix.com/tudum/articles/squid-game-the-challenge-vip-release-date-news",
-      "canonical": "netflix.com/tudum/articles/squid-game-the-challenge-vip-release-date-news",
-      "published_dt": "2026-12-09T20:30:00+06:00",
-      "published_date": "2026-12-09T20:30:00+06:00",
-      "source": "Netflix Tudum",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQRS7qLYfooeZ5o6p0zIuFNX4yhqOgK4hKKnu_XWWsaNi5-04MVs7q2iuL91tvA2RiBPk79UoLj0sRXGcIJ9NogLIPJgNHMVKfEVEKpEEYNHlZmlc16OwVX72B20-d4_WhpPKJGIB-SDQVP7LMbqLhMItp1U.jpg?r=d6e",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-10T09:58:51.139757+06:00",
-      "last_seen": "2026-12-10T09:58:51.139778+06:00",
-      "importance_score": 85,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "International",
-      "rank_reason": "Official Netflix announcement of a new season premiering Jan 27 2027 – provides release date and platform for a globally‑relevant series.",
-      "last_ranked_at": "2026-12-10T10:00:04.742738+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-10T10:13:31.526183+06:00"
-    },
-    "about.netflix.com/en/news/chasing-shadows-premieres-december-18": {
-      "title": "Every Con Comes With a New Face. One Detective Is Willing to Lose Everything to Uncover the Truth. 'Chasing Shadows' Premieres December 18 on Netflix -  About Netflix",
-      "url": "http://about.netflix.com/en/news/chasing-shadows-premieres-december-18",
-      "canonical": "about.netflix.com/en/news/chasing-shadows-premieres-december-18",
-      "published_dt": "2026-12-10T03:57:10+06:00",
-      "published_date": "2026-12-10T03:57:10+06:00",
-      "source": "about.netflix.com",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://i.ytimg.com/vi/Ee-BNzBw77E/hqdefault.jpg",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-10T09:58:51.348744+06:00",
-      "last_seen": "2026-12-10T09:58:51.348759+06:00",
-      "importance_score": 91,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "International",
-      "rank_reason": "Official Netflix announcement of an Arabic drama thriller premiering on Dec 18, 2026 on the platform – clear release date, platform and audience interest.",
-      "last_ranked_at": "2026-12-10T10:00:04.742389+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-10T10:13:25.528623+06:00"
-    },
-    "deadline.com/2026/12/squid-game-the-vip-challenge-netflix-premiere-1237240843": {
-      "title": "‘Squid Game: The VIP Challenge’ Sets Netflix Premiere",
-      "url": "https://deadline.com/2026/12/squid-game-the-vip-challenge-netflix-premiere-1237240843/",
-      "canonical": "deadline.com/2026/12/squid-game-the-vip-challenge-netflix-premiere-1237240843",
-      "published_dt": "2026-12-09T20:00:00+06:00",
-      "published_date": "2026-12-09T20:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/SGVIP_S1_VIPPortraits_00156R2_C.jpg?w=1024",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-10T09:58:51.429773+06:00",
-      "last_seen": "2026-12-10T09:58:51.429783+06:00",
-      "importance_score": 84,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "International",
-      "rank_reason": "Deadline’s exclusive confirmation of the same Netflix premiere – reinforces release info with strong source authority.",
-      "last_ranked_at": "2026-12-10T10:00:04.743042+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/global/rajkummar-rao-keerthy-suresh-raftaar-february-release-1236968869": {
-      "title": "Rajkummar Rao, Keerthy Suresh's 'Raftaar' Dated for February Release",
-      "url": "https://variety.com/2026/film/global/rajkummar-rao-keerthy-suresh-raftaar-february-release-1236968869/",
-      "canonical": "variety.com/2026/film/global/rajkummar-rao-keerthy-suresh-raftaar-february-release-1236968869",
-      "published_dt": "2026-12-09T11:25:00+06:00",
-      "published_date": "2026-12-09T11:25:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Raftaar.jpg?w=1000&h=563&crop=1",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-10T09:58:53.437319+06:00",
-      "last_seen": "2026-12-10T09:58:53.437336+06:00",
-      "importance_score": 75,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Indian",
-      "rank_reason": "Officially confirmed theatrical release date (Feb 26 2027) for the Indian drama ‘Raftaar’, providing clear release details and strong audience interest.",
-      "last_ranked_at": "2026-12-10T10:00:04.743330+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/javier-bardem-the-beloved-release-date-1237245855": {
-      "title": "Javier Bardem Movie  'The Beloved' Sets 2027 Release With Kino Lorber",
-      "url": "https://deadline.com/2026/12/javier-bardem-the-beloved-release-date-1237245855/",
-      "canonical": "deadline.com/2026/12/javier-bardem-the-beloved-release-date-1237245855",
-      "published_dt": "2026-12-10T02:56:48+06:00",
-      "published_date": "2026-12-10T02:56:48+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Beloved_Still-1.jpeg?w=1024",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-10T09:58:53.532047+06:00",
-      "last_seen": "2026-12-10T09:58:53.532059+06:00",
-      "importance_score": 88,
-      "priority_type": "Theatrical Releases / Re-releases",
-      "priority_tier": 1,
-      "priority_rank": 5,
-      "sector": "Hollywood",
-      "rank_reason": "Official theatrical release date (Feb 19 2027) and rollout plan announced by Kino Lorber for the Javier Bardem‑starring film.",
-      "last_ranked_at": "2026-12-10T10:00:04.743621+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-10T10:13:36.512303+06:00"
-    },
     "deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952": {
       "title": "Linden Entertainment Signs ‘The Mummy: Book Of The Dead’s Tara Emad",
       "url": "https://deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952/",
@@ -1276,13 +1008,13 @@
       "status": "pending",
       "first_seen": "2026-12-13T20:20:30.503417+06:00",
       "last_seen": "2026-12-13T20:20:30.503434+06:00",
-      "importance_score": 50,
-      "priority_type": "Theatrical Releases / Re-releases",
+      "importance_score": 39,
+      "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
-      "priority_rank": 5,
+      "priority_rank": 4,
       "sector": "Hollywood",
-      "rank_reason": "The piece discusses Rowling’s absence from the Leicester Square premiere but does not announce a new release; therefore it scores below the publishable threshold.",
-      "last_ranked_at": "2026-12-13T20:21:03.117785+06:00",
+      "rank_reason": "The article discusses a celebrity’s attendance at a premiere; it does not provide a new release date, platform or language information, so it does not qualify as a release‑only story.",
+      "last_ranked_at": "2026-12-14T11:29:07.779147+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008": {
@@ -1309,59 +1041,33 @@
       "last_ranked_at": "2026-12-13T20:21:03.117619+06:00",
       "learning_pattern": "",
       "posted_at": "2026-12-13T20:21:07.049866+06:00"
+    },
+    "deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177": {
+      "title": "‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”",
+      "url": "https://deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177/",
+      "canonical": "deadline.com/2026/12/the-body-tatu-song-was-changed-because-heated-rivalry-1237249177",
+      "published_dt": "2026-12-14T01:03:52+06:00",
+      "published_date": "2026-12-14T01:03:52+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "After Heated Rivalry had a 2002 bop running through our heads again, The Body had to come up with another regionals-worthy track. The cast of the Netflix series recently confirmed that they originally performed the dance team’s routine to t.A.T.u.’s “All the Things She Said” before the aughts anthem was thrust back into the charts […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Heated-Rivalry-The-Body-2-shot.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-14T11:28:41.564519+06:00",
+      "last_seen": "2026-12-14T11:28:41.564536+06:00",
+      "importance_score": 35,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "The story only reveals a behind‑the‑scenes music swap; it does not announce a release date, platform window or language version, so it is not a publishable release update.",
+      "last_ranked_at": "2026-12-14T11:29:07.779325+06:00",
+      "learning_pattern": ""
     }
   },
   "events": {
-    "digital_release_the_awakening_us": {
-      "event_id": "digital_release_the_awakening_us",
-      "canonical_url": "variety.com/2026/film/global/conspiracy-thriller-the-awakening-kevin-spacey-us-release-1236946183",
-      "original_url": "https://variety.com/2026/film/global/conspiracy-thriller-the-awakening-kevin-spacey-us-release-1236946183/",
-      "source": "Variety",
-      "region": "Entertainment",
-      "topic": "Release Dates",
-      "institution": "Blue Harbor Entertainment",
-      "event_cluster_id": "evt_658016f22e",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "The Awakening",
-      "summary": "British conspiracy thriller starring Kevin Spacey set for U.S. digital release.",
-      "highlights": [
-        "Digital and cable launch on Nov. 24 via Blue Harbor Entertainment",
-        "Premiered at Italy’s Matera Film Festival on Nov. 10",
-        "U.K. release scheduled after U.S. launch"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-13T21:51:49+06:00",
-      "selected_at": "2026-11-13T22:23:40.020201+06:00",
-      "status": "published",
-      "message_id": 1311
-    },
-    "doc_release_russell_brand_open_secret": {
-      "event_id": "doc_release_russell_brand_open_secret",
-      "canonical_url": "variety.com/2026/tv/global/russell-brand-open-secret-netflix-revelations-1236946877",
-      "original_url": "https://variety.com/2026/tv/global/russell-brand-open-secret-netflix-revelations-1236946877/",
-      "source": "Variety",
-      "region": "Entertainment",
-      "topic": "Release Dates",
-      "institution": "Netflix",
-      "event_cluster_id": "evt_27a7ad2d55",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Russell Brand: Open Secret",
-      "summary": "Netflix has released the documentary “Russell Brand: Open Secret” following his recent rape conviction.",
-      "highlights": [
-        "The film streams on Netflix now",
-        "Features interviews with ex‑partners and archive footage of Brand’s early gigs",
-        "Examines his rise, controversial behavior and shift to political commentary"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-13T21:54:06+06:00",
-      "selected_at": "2026-11-13T22:23:54.830073+06:00",
-      "status": "published",
-      "message_id": 1314
-    },
     "the_good_daughter_release": {
       "event_id": "the_good_daughter_release",
       "canonical_url": "variety.com/2026/tv/news/the-good-daughter-spoilers-rose-byrne-meghann-fahy-season-finale-1236945641",
@@ -23233,7 +22939,6 @@
     "evt_94d294d995"
   ],
   "recent_titles": [
-    "harry styles together together tour doc",
     "quentin tarantino s tenth film",
     "mutiny on the stargazer",
     "you can see everything",
@@ -23919,42 +23624,6 @@
         "New Movie / Series Announcements": "2026-10-14T03:24:31.040846+06:00"
       },
       "last_published_at": "2026-10-14T03:24:31.040843+06:00"
-    },
-    "yaga": {
-      "title": "Yaga",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-15T00:30:30.137003+06:00",
-      "published_events": {
-        "Release Date Confirmations": "2026-09-15T00:30:30.137011+06:00"
-      },
-      "last_published_at": "2026-09-15T00:30:30.137008+06:00"
-    },
-    "crazy taxi": {
-      "title": "Crazy Taxi",
-      "sector": "International",
-      "first_published_at": "2026-09-15T00:30:37.658467+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T00:30:37.658474+06:00"
-      },
-      "last_published_at": "2026-09-15T00:30:37.658471+06:00"
-    },
-    "lupin": {
-      "title": "Lupin",
-      "sector": "International",
-      "first_published_at": "2026-09-15T00:30:42.829308+06:00",
-      "published_events": {
-        "Trailer Releases": "2026-09-15T00:30:42.829315+06:00"
-      },
-      "last_published_at": "2026-09-15T00:30:42.829312+06:00"
-    },
-    "this summer will be different": {
-      "title": "This Summer Will Be Different",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-15T00:30:47.992356+06:00",
-      "published_events": {
-        "Cast / Character Announcements": "2026-09-15T00:30:47.992365+06:00"
-      },
-      "last_published_at": "2026-09-15T00:30:47.992361+06:00"
     },
     "widow s bay": {
       "title": "Widow’s Bay",
@@ -42327,15 +41996,15 @@
       ]
     },
     "celebrity_lifestyle": {
-      "observations": 95,
-      "low_score_count": 89,
-      "total_score": 3537,
-      "avg_score": 37.2,
-      "last_seen": "2026-12-13T20:20:29.949327+06:00",
+      "observations": 96,
+      "low_score_count": 90,
+      "total_score": 3593,
+      "avg_score": 37.4,
+      "last_seen": "2026-12-14T11:28:40.593679+06:00",
       "examples": [
         {
           "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
-          "score": 59,
+          "score": 56,
           "priority_type": "New Movie / Series Announcements"
         },
         {
@@ -42453,46 +42122,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "‘Hexed’ Creatives on Telling a Modern-Day Witchcraft Story, Casting Hailee Steinfeld, and Their Favorite Easter Eggs",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-11-25T15:40:06.858813+06:00"
-    },
-    {
-      "title": "‘The Remarried Empress’ Star Shin Mina On Playing Royalty, Shooting In Europe & Why The Show Is Such A Huge Hit",
-      "score": 54,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-25T15:40:06.858916+06:00"
-    },
-    {
-      "title": "Indonesia-France Film Lab Unveils Six Projects as Paris Readies First Southeast Asia Co-Production Forum (EXCLUSIVE)",
-      "score": 48,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-25T15:40:06.859019+06:00"
-    },
-    {
-      "title": "Imax Vet Craig Dehmel Joins Qube Cinema As Head Of Studio Relations",
-      "score": 38,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-11-25T15:40:06.859108+06:00"
-    },
-    {
-      "title": "Gijón Film Festival Prizes: Mads Mengel’s Debut ‘The Guest’ Wins Big as Peter Mullan and Carlos Reygadas Receive Honorary Awards",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-25T15:40:06.859218+06:00"
-    },
     {
       "title": "Kelly Rowland Joins Hulu’s ‘Reasonable Doubt’ For Season 5",
       "score": 49,
@@ -46452,18 +46081,58 @@
       "priority_type": "New Movie / Series Announcements",
       "source": "Variety",
       "seen_at": "2026-12-13T20:21:03.118808+06:00"
+    },
+    {
+      "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
+      "score": 56,
+      "pattern": "celebrity_lifestyle",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-14T11:28:40.593686+06:00"
+    },
+    {
+      "title": "OTT Release: மிஸ் பண்ணிடாதீங்க.. நாளை ஒரே நாளில் ஓடிடியில் இத்தனை படங்களா?  | List of Movies Releasing on OTT Tomorrow, December 11 - Tamil ",
+      "score": 60,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "tamil.filmibeat.com",
+      "seen_at": "2026-12-14T11:28:40.594139+06:00"
+    },
+    {
+      "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It W",
+      "score": 44,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-14T11:28:40.594284+06:00"
+    },
+    {
+      "title": "J.K. Rowling Missing ‘Harry Potter’ Premiere For Family Reasons — Not Because Of Trans Rights Views: “There Was No Banishment!”",
+      "score": 39,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-14T11:29:07.779617+06:00"
+    },
+    {
+      "title": "‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-14T11:29:07.779788+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 48,
-    "pre_cerebras_rejected": 32391,
-    "hard_rejected": 11548,
+    "raw_discovered": 38,
+    "pre_cerebras_rejected": 32497,
+    "hard_rejected": 11599,
     "duplicate_rejected": 242,
-    "learned_rejected": 20601,
-    "passed_to_cerebras": 4971,
-    "cerebras_ranked": 11472,
+    "learned_rejected": 20656,
+    "passed_to_cerebras": 4972,
+    "cerebras_ranked": 11474,
     "published": 1032,
-    "estimated_candidates_avoided": 32391
+    "estimated_candidates_avoided": 32497
   },
   "source_quality": {
     "collider.com": {
@@ -46495,11 +46164,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5274,
-      "low_score_count": 4269,
-      "total_score": 266393,
+      "observations": 5276,
+      "low_score_count": 4271,
+      "total_score": 266467,
       "avg_score": 50.5,
-      "last_seen": "2026-12-13T20:21:03.118845+06:00"
+      "last_seen": "2026-12-14T11:29:07.779833+06:00"
     },
     "thewrap.com": {
       "observations": 16,
