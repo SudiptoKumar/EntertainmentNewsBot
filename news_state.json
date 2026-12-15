@@ -1,611 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"3d624f1502e5ac0cf05396cb1e3a026a\"",
-      "last_modified": "Mon, 14 Dec 2026 04:53:09 GMT",
-      "last_checked": "2026-12-14T11:28:40.683370+06:00",
+      "etag": "W/\"5e191955d40b1569f5c28547bde3d1b5\"",
+      "last_modified": "Tue, 15 Dec 2026 00:54:37 GMT",
+      "last_checked": "2026-12-15T06:56:09.866703+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"bfe202fc62aeb560cea40ac7bd5c987b\"",
-      "last_modified": "Mon, 14 Dec 2026 02:31:25 GMT",
-      "last_checked": "2026-12-14T11:28:42.301670+06:00",
+      "etag": "W/\"5e1730c3c6c2cf2dc2d1470825fa4b86\"",
+      "last_modified": "Tue, 15 Dec 2026 00:51:09 GMT",
+      "last_checked": "2026-12-15T06:56:11.081836+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"6c8b08793a2f1312cae1bb4c7558e2a0\"",
-      "last_modified": "Mon, 14 Dec 2026 05:03:26 GMT",
-      "last_checked": "2026-12-14T11:28:43.849272+06:00",
+      "etag": "W/\"6e60f5d9810f2d43157616c72013a1fc\"",
+      "last_modified": "Tue, 15 Dec 2026 00:55:32 GMT",
+      "last_checked": "2026-12-15T06:56:12.502047+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"45e88cbf3355b8edb95baca54961e8f0\"",
-      "last_modified": "Mon, 14 Dec 2026 01:15:24 GMT",
-      "last_checked": "2026-12-14T11:28:45.190633+06:00",
+      "etag": "\"201546ca37cfba959e078555543890ad\"",
+      "last_modified": "Tue, 15 Dec 2026 00:34:06 GMT",
+      "last_checked": "2026-12-15T06:56:13.191377+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"b5f6605c1c21dda293b1c5b824318e57\"",
-      "last_modified": "Sun, 13 Dec 2026 18:40:00 GMT",
-      "last_checked": "2026-12-14T11:28:46.032425+06:00",
+      "etag": "W/\"56d50bf64ad12391b3746ec5c3c77018\"",
+      "last_modified": "Tue, 15 Dec 2026 00:55:13 GMT",
+      "last_checked": "2026-12-15T06:56:14.108488+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-14T11:28:46.136302+06:00",
+      "last_checked": "2026-12-15T06:56:14.979001+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"46952dd5f81a7bf27378800efa1e9860\"",
-      "last_modified": "Mon, 14 Dec 2026 03:00:00 GMT",
-      "last_checked": "2026-12-14T11:28:47.354041+06:00",
+      "etag": "\"7569ad74fc2e8a2cef943fd1668fcf5a\"",
+      "last_modified": "Tue, 15 Dec 2026 00:17:03 GMT",
+      "last_checked": "2026-12-15T06:56:15.839279+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-14T11:28:50.248673+06:00",
+      "last_checked": "2026-12-15T06:56:18.483528+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Mon, 14 Dec 2026 05:26:08 GMT",
-      "last_checked": "2026-12-14T11:28:50.618790+06:00",
+      "last_modified": "Tue, 15 Dec 2026 00:52:32 GMT",
+      "last_checked": "2026-12-15T06:56:18.851032+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-14T11:28:51.522187+06:00",
+      "last_checked": "2026-12-15T06:56:19.541727+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"757461155d0071d3146b9985ff5a2d37\"",
-      "last_modified": "Mon, 14 Dec 2026 05:25:34 GMT",
-      "last_checked": "2026-12-14T11:28:52.124358+06:00",
+      "etag": "\"b944557d506306f5c707e41359d020b3\"",
+      "last_modified": "Mon, 14 Dec 2026 21:41:10 GMT",
+      "last_checked": "2026-12-15T06:56:19.884499+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-14T11:28:53.883112+06:00",
-      "fail_count": 287,
+      "last_checked": "2026-12-15T06:56:21.015164+06:00",
+      "fail_count": 288,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"69163f6498d6040694b20abbaf9f72af\"",
-      "last_modified": "Mon, 14 Dec 2026 05:26:15 GMT",
-      "last_checked": "2026-12-14T11:28:54.065364+06:00",
+      "etag": "W/\"1ec65b3e2dfeeb14bb83244f94178687\"",
+      "last_modified": "Mon, 14 Dec 2026 15:33:23 GMT",
+      "last_checked": "2026-12-15T06:56:21.246577+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
-      "last_modified": "Sun, 13 Dec 2026 17:01:55 GMT",
-      "last_checked": "2026-12-14T11:28:56.529857+06:00",
+      "last_modified": "Mon, 14 Dec 2026 20:10:41 GMT",
+      "last_checked": "2026-12-15T06:56:24.178242+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-14T11:28:57.456571+06:00",
-      "fail_count": 287,
+      "last_checked": "2026-12-15T06:56:26.171977+06:00",
+      "fail_count": 288,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-14T11:28:57.704089+06:00",
-      "fail_count": 287,
+      "last_checked": "2026-12-15T06:56:26.480512+06:00",
+      "fail_count": 288,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-14T11:28:58.302916+06:00",
-      "fail_count": 287,
+      "last_checked": "2026-12-15T06:56:27.346166+06:00",
+      "fail_count": 288,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-14T11:28:58.384064+06:00",
+      "last_checked": "2026-12-15T06:56:27.443672+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-14T11:28:58.756091+06:00",
-      "fail_count": 287,
+      "last_checked": "2026-12-15T06:56:28.004455+06:00",
+      "fail_count": 288,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-14T11:28:59.511871+06:00",
-      "fail_count": 13,
+      "last_checked": "2026-12-15T06:56:28.192378+06:00",
+      "fail_count": 14,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-14T11:28:59.875141+06:00",
-      "fail_count": 287,
+      "last_checked": "2026-12-15T06:56:28.529355+06:00",
+      "fail_count": 288,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-14T11:28:59.963758+06:00",
-      "fail_count": 287,
+      "last_checked": "2026-12-15T06:56:28.699188+06:00",
+      "fail_count": 288,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-14T11:29:00.369992+06:00",
-      "fail_count": 287,
+      "last_checked": "2026-12-15T06:56:29.119970+06:00",
+      "fail_count": 288,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952": {
-      "title": "Linden Entertainment Signs ‘The Mummy: Book Of The Dead’s Tara Emad",
-      "url": "https://deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952/",
-      "canonical": "deadline.com/2026/12/tara-emad-signs-linden-entertainment-1237246952",
-      "published_dt": "2026-12-11T00:58:23+06:00",
-      "published_date": "2026-12-11T00:58:23+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Linden Entertainment has signed Tara Emad, the Egyptian-Montenegrin actress who’s set to make her Hollywood debut in Matt Bettinelli and Olpin Tyler Gillett’s The Mummy: Book of The Dead, starring alongside Academy Award winners Brendan Fraser and Rachel Weisz. Plot and character details for the film have been kept under wraps. The first film […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2306411762_30000b.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:47.687820+06:00",
-      "last_seen": "2026-12-11T01:28:47.687837+06:00",
-      "importance_score": 44,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Casting news; film’s release date not disclosed.",
-      "last_ranked_at": "2026-12-11T22:12:39.120616+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948": {
-      "title": "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
-      "url": "https://deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948/",
-      "canonical": "deadline.com/2026/12/sarah-pidgeon-the-corrections-the-corrections-neryl-streep-1237246948",
-      "published_dt": "2026-12-11T00:45:00+06:00",
-      "published_date": "2026-12-11T00:45:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Netflix‘s The Corrections has rounded out its core cast with another high-profile hire. Sarah Pidgeon, coming off an Emmy nomination for her breakout role in FX’s Love Story: John F. Kennedy Jr. & Carolyn Bessette, is set to star opposite Meryl Streep, Kevin Kline, Ebon Moss-Bachrach and Alden Ehrenreich in the limited drama from Paramount […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Sarah-Pidgeon.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:47.778393+06:00",
-      "last_seen": "2026-12-11T01:28:47.778411+06:00",
-      "importance_score": 44,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Casting addition; no release window announced.",
-      "last_ranked_at": "2026-12-11T22:12:39.120748+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915": {
-      "title": "Comedian Feraz Ozel Sets Comedy Dynamics Release For Debut Special ‘Open. Now.’",
-      "url": "https://deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915/",
-      "canonical": "deadline.com/2026/12/feraz-ozel-comedy-special-where-to-watch-1237246915",
-      "published_dt": "2026-12-11T00:26:50+06:00",
-      "published_date": "2026-12-11T00:26:50+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Comedy Dynamics will release Open. Now., the debut stand-up comedy special from comedian, actor and television writer Feraz Ozel, on Prime Video, Apple TV and more on Tuesday, December 15. The special blends observational comedy, personal storytelling and musical accompaniment to explore the complexities of growing up Afghan-Pakistani in America. With his guitar in […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/FerazOzel_OpenNow_Still05.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-11T01:28:47.875627+06:00",
-      "last_seen": "2026-12-11T01:28:47.875644+06:00",
-      "importance_score": 85,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "Hollywood",
-      "rank_reason": "Official announcement of debut stand‑up special ‘Open. Now.’ releasing on Prime Video and Apple TV on Dec 15, 2026 with clear platform and date.",
-      "last_ranked_at": "2026-12-11T01:29:38.811331+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-11T01:43:43.484736+06:00"
-    },
-    "deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902": {
-      "title": "Molly Shannon Latest To Join Netflix’s ‘Non-Refundable’",
-      "url": "https://deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902/",
-      "canonical": "deadline.com/2026/12/molly-shannon-joins-non-refundable-netflix-1237246902",
-      "published_dt": "2026-12-11T00:15:39+06:00",
-      "published_date": "2026-12-11T00:15:39+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Molly Shannon has closed on a role in Non-Refundable, Netflix’s new comedy starring Millie Bobby Brown and Jack Innanen, sources tell Deadline. Reps for Netflix declined comment. Shannon is the latest SNL alum to join in a mystery role, following John Higgins and Melissa Villaseñor. Others in the cast include Ayden Mayeri, Avantika, Nicholas […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Molly-Shannon.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:48.042071+06:00",
-      "last_seen": "2026-12-11T01:28:48.042088+06:00",
-      "importance_score": 64,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Casting news confirms the title and platform but lacks a release date, so score stays below publishable threshold.",
-      "last_ranked_at": "2026-12-11T22:12:39.119742+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282": {
-      "title": "Mekki Leeper’s ‘New Money’ Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot",
-      "url": "https://deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282/",
-      "canonical": "deadline.com/2026/12/new-money-series-main-cast-rhys-thomas-director-pilot-1237246282",
-      "published_dt": "2026-12-11T00:00:00+06:00",
-      "published_date": "2026-12-11T00:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Prime Video’s workplace comedy series New Money has cast five who will join creator, writer and star Mekki Leeper as series regulars: Zack Fox (Abbott Elementary) as Aaron, Holmes (Overcompensating) as Cassie, Chad Damiani (Stampdown) as Doug, and Rachel Kaly (Jury Duty: Company Retreat) as Lauren. In addition to casting, the show has also […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/new-money.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:48.313804+06:00",
-      "last_seen": "2026-12-11T01:28:48.313823+06:00",
-      "importance_score": 58,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Provides cast additions for an upcoming series but no confirmed release window; therefore total score remains under 80.",
-      "last_ranked_at": "2026-12-11T22:12:39.119862+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800": {
-      "title": "‘Einstein’ Trailer: Matthew Gray Gubler & Melissa Fumero Are An Unlikely Duo In New CBS Series",
-      "url": "https://deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800/",
-      "canonical": "deadline.com/2026/12/einstein-trailer-matthew-gray-gubler-melissa-fumero-cbs-1237246800",
-      "published_dt": "2026-12-11T00:00:00+06:00",
-      "published_date": "2026-12-11T00:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "CBS has released the trailer for Einstein, the new series starring Matthew Gray Gubler and Melissa Fumero. Monk creator Andy Breckman is executive producer and showrunner of the comedy-drama, which premieres Friday, February 12 at 8 p.m. ET/PT on CBS and streams on Paramount+. Take a sneak peek at the unlikely duo in the video […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/matthew-gray-gubler-einstein-cbs-trailer.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-11T01:28:48.437859+06:00",
-      "last_seen": "2026-12-11T01:28:48.437876+06:00",
-      "importance_score": 83,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Official trailer release confirming series ‘Einstein’ premieres Feb 12, 2027 on CBS and streams on Paramount+. Provides release date and platform.",
-      "last_ranked_at": "2026-12-11T01:29:38.812118+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-11T01:43:48.210616+06:00"
-    },
-    "deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031": {
-      "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eric Kripke",
-      "url": "https://deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031/",
-      "canonical": "deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031",
-      "published_dt": "2026-12-11T00:00:00+06:00",
-      "published_date": "2026-12-11T00:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Sony Pictures Television’s The Boys franchise continues, and so does the studio’s relationship with Paul Grellong, developer, executive producer and showrunner of the upcoming prequel Vought Rising. Under the new pact — Grellong’s fourth consecutive multi-year overall agreement with Sony Pictures Television — he will continue to serve as showrunner and executive producer on […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Paul-Grellong-Vought-Rising-1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:48.616069+06:00",
-      "last_seen": "2026-12-11T01:28:48.616087+06:00",
-      "importance_score": 56,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Deal announcement and development slate lack a concrete release date or window, keeping the score below publishable level.",
-      "last_ranked_at": "2026-12-11T22:12:39.119993+06:00",
-      "learning_pattern": "celebrity_lifestyle"
-    },
-    "variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066": {
-      "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
-      "canonical": "variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066",
-      "published_dt": "2026-12-11T01:00:00+06:00",
-      "published_date": "2026-12-11T01:00:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Colin Farrell has signed on to star in “We Begin at the End,” a new drama from A24 that has landed at Prime Video, which won a competitive bidding war for the property. The series is based on the novel by Chris Whitaker, and comes from David E. Kelley and Boo Killebrew, who co-wrote the […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Collin-Farrell-We-Begin-at-the-End.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:48.865888+06:00",
-      "last_seen": "2026-12-11T01:28:48.865907+06:00",
-      "importance_score": 45,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Casting announcement; no confirmed release date or window.",
-      "last_ranked_at": "2026-12-11T22:12:39.120478+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424": {
-      "title": "‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending",
-      "url": "https://variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424/",
-      "canonical": "variety.com/2026/artisans/news/wild-horse-nine-cinematographer-breaks-down-ending-1236971424",
-      "published_dt": "2026-12-11T00:45:40+06:00",
-      "published_date": "2026-12-11T00:45:40+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "SPOILER ALERT: This story discusses major plot points, including the ending for “Wild Horse Nine,” currently playing in theaters. Martin McDonagh’s “Wild Horse Nine” is a film about isolation and regret. Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter Island by their […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/WHN-00367_v1_crop.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:48.996275+06:00",
-      "last_seen": "2026-12-11T01:28:48.996294+06:00",
-      "importance_score": 35,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Analysis of a film already in theatres; no new release info.",
-      "last_ranked_at": "2026-12-11T22:12:39.121269+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738": {
-      "title": "‘Love Story’ Star Sarah Pidgeon Joins ‘The Corrections’ Series at Netflix",
-      "url": "https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738/",
-      "canonical": "variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738",
-      "published_dt": "2026-12-11T00:30:00+06:00",
-      "published_date": "2026-12-11T00:30:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Sarah Pidgeon has joined “The Corrections” series adaptation at Netflix, Variety has learned. Pidgeon will star in the series alongside previously announced cast members Meryl Streep, Kevin Kline, Alden Ehrenreich, and Ebon Moss-Bachrach. “The Corrections” is based on the book of the same name by Jonathan Franzen. The logline describes the show as “a sharply […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Sarah-Pidgeon-Headshot_Credit-PictureGroup-for-FXJPG-e1796853524679.jpeg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:49.092545+06:00",
-      "last_seen": "2026-12-11T01:28:49.092562+06:00",
-      "importance_score": 37,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Similar casting news as ID 13; no release date.",
-      "last_ranked_at": "2026-12-11T22:12:39.121006+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532": {
-      "title": "James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct ‘Two Event-Scale Theatrical Tentpoles’",
-      "url": "https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
-      "canonical": "variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532",
-      "published_dt": "2026-12-11T00:22:58+06:00",
-      "published_date": "2026-12-11T00:22:58+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "James Cameron is getting into business with Skydance. The blockbuster director of “Titanic” and “Avatar” and his company Lightstorm have signed an exclusive partnership with the sprawling conglomerate. Under the agreement, Cameron will develop, write and produce original stories across film and television and will direct two event-scale theatrical tentpoles. “Incredibly excited to welcome my […]",
-      "image": "https://variety.com/wp-content/uploads/2025/12/james-cameron.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:49.238245+06:00",
-      "last_seen": "2026-12-11T01:28:49.238267+06:00",
-      "importance_score": 44,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Business deal announcement; no specific release dates for upcoming projects.",
-      "last_ranked_at": "2026-12-11T22:12:39.120872+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/shopping/news/kpop-demon-hunters-pottery-barn-kids-collection-shop-online-1236971507": {
-      "title": "‘KPop Demon Hunters’ Launches Pottery Barn Kids Collection Featuring Bedding, Backpacks and Derpy Tiger Decor",
-      "url": "https://variety.com/2026/shopping/news/kpop-demon-hunters-pottery-barn-kids-collection-shop-online-1236971507/",
-      "canonical": "variety.com/2026/shopping/news/kpop-demon-hunters-pottery-barn-kids-collection-shop-online-1236971507",
-      "published_dt": "2026-12-11T00:07:16+06:00",
-      "published_date": "2026-12-11T00:07:16+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "The merchandising juggernaut that is “KPop Demon Hunters” has made its way to Pottery Barn Kids, which unveiled a sprawling collection of bedding, home decor and school accessories inspired by the Netflix animated blockbuster. Among the highlights of the 22-item collection are glow-in-the-dark organic cotton sheets ($99-$159), a Huntr/x light-up pillow ($49.50) and an illuminated […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:49.375876+06:00",
-      "last_seen": "2026-12-11T01:28:49.375893+06:00",
-      "importance_score": 50,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "International",
-      "rank_reason": "Merchandise launch is not a release of media content; scores reflect limited relevance to release‑only criteria.",
-      "last_ranked_at": "2026-12-11T22:12:39.118992+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/digital/columns/gwyneth-paltrow-podcast-avengers-doomsday-appearance-1236971020": {
-      "title": "Gwyneth Paltrow on Goop Podcasting and Possible ‘Avengers: Doomsday’ Appearance: ‘I Don’t Think So, but I’m Not 100% Sure’",
-      "url": "https://variety.com/2026/digital/columns/gwyneth-paltrow-podcast-avengers-doomsday-appearance-1236971020/",
-      "canonical": "variety.com/2026/digital/columns/gwyneth-paltrow-podcast-avengers-doomsday-appearance-1236971020",
-      "published_dt": "2026-12-10T23:56:46+06:00",
-      "published_date": "2026-12-10T23:56:46+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Gwyneth Paltrow is remaining very coy about her possible return to “Avengers: Doomsday.” When asked by Variety on Wednesday night if she’s in the movie, the Oscar winner smiled. “I don’t think so, but I’m not 100% sure,” she said. Variety caught up with Paltrow at her Goop and Netflix launch reception for her video […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/98th-Annual-Oscars-Arrivals-1000_d53beb.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-11T01:28:49.843137+06:00",
-      "last_seen": "2026-12-11T01:28:49.843156+06:00",
-      "importance_score": 42,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "Hollywood",
-      "rank_reason": "Speculative interview without confirmation; total score stays well below publishable threshold.",
-      "last_ranked_at": "2026-12-11T22:12:39.119137+06:00",
-      "learning_pattern": ""
-    },
-    "netflix.com/tudum/articles/fight-for-84-release-date-cast-news": {
-      "title": "Fight for ‘84 Movie: Jamie Foxx Boxing Drama Plot, Release Date, News, Trailer - Netflix Tudum",
-      "url": "https://www.netflix.com/tudum/articles/fight-for-84-release-date-cast-news",
-      "canonical": "netflix.com/tudum/articles/fight-for-84-release-date-cast-news",
-      "published_dt": "2026-12-10T19:00:00+06:00",
-      "published_date": "2026-12-10T19:00:00+06:00",
-      "source": "Netflix Tudum",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://dnm.nflximg.net/api/v6/s0XAg4q_jvYbSSbLvySyUsliNSg/AAAAQYMZGT2OTGPoAxK5iAUnOqx3bU9jp5cICPyN0LnKwRujAXbOmbwvw9idbE_v6d9w0qVu4-q764T6PcgzXkD24m_DncYnlh9yvvvS3gUHK0R-2ZgiWyHQwq5aa8CicDWIoVvsXFv-5gzfXYbVa8xY3vonjfk.jpg?r=c8b",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-11T01:29:19.310218+06:00",
-      "last_seen": "2026-12-11T01:29:19.310235+06:00",
-      "importance_score": 78,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "Hollywood",
-      "rank_reason": "Provides a confirmed streaming release date and platform for the new Jamie Foxx boxing drama.",
-      "last_ranked_at": "2026-12-11T01:29:38.811461+06:00",
-      "learning_pattern": "sports"
-    },
-    "about.netflix.com/en/news/echoes-of-a-killer-comes-to-netflix-on-february-12": {
-      "title": "'Echoes of a Killer' comes to Netflix on February 12 -  About Netflix",
-      "url": "http://about.netflix.com/en/news/echoes-of-a-killer-comes-to-netflix-on-february-12",
-      "canonical": "about.netflix.com/en/news/echoes-of-a-killer-comes-to-netflix-on-february-12",
-      "published_dt": "2026-12-10T17:32:29+06:00",
-      "published_date": "2026-12-10T17:32:29+06:00",
-      "source": "about.netflix.com",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://images.ctfassets.net/4cd45et68cgf/6iUPzqecAugoeIzc7weaza/d60af921556f1fd85d526144c378bec3/Captura_de_pantalla_2026-12-10_a_las_11.44.51.png",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-11T01:29:19.497032+06:00",
-      "last_seen": "2026-12-11T01:29:19.497048+06:00",
-      "importance_score": 78,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "International",
-      "rank_reason": "Officially announces the release date and platform for the Spanish‑origin drama series.",
-      "last_ranked_at": "2026-12-11T01:29:38.811482+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671": {
-      "title": "'Knight Of The Seven Kingdoms' Sets Season 2 Release Date; Trailer",
-      "url": "https://deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671/",
-      "canonical": "deadline.com/2026/12/a-knight-of-the-seven-kingdoms-season-2-release-date-trailer-1237246671",
-      "published_dt": "2026-12-10T22:55:29+06:00",
-      "published_date": "2026-12-10T22:55:29+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Seven-Kingdoms-S2.jpg?w=576",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-11T01:29:19.666588+06:00",
-      "last_seen": "2026-12-11T01:29:19.666603+06:00",
-      "importance_score": 87,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Official HBO announcement includes exact premiere date (Feb 21) and weekly streaming on HBO Max, fulfilling release‑only criteria.",
-      "last_ranked_at": "2026-12-11T22:12:39.119396+06:00",
-      "learning_pattern": ""
-    },
-    "tamil.filmibeat.com/ott/list-of-movies-releasing-on-ott-tomorrow-december-11-188239.html": {
-      "title": "OTT Release: மிஸ் பண்ணிடாதீங்க.. நாளை ஒரே நாளில் ஓடிடியில் இத்தனை படங்களா?  | List of Movies Releasing on OTT Tomorrow, December 11 - Tamil Filmibeat",
-      "url": "https://tamil.filmibeat.com/ott/list-of-movies-releasing-on-ott-tomorrow-december-11-188239.html",
-      "canonical": "tamil.filmibeat.com/ott/list-of-movies-releasing-on-ott-tomorrow-december-11-188239.html",
-      "published_dt": "2026-12-10T13:40:53+06:00",
-      "published_date": "2026-12-10T13:40:53+06:00",
-      "source": "tamil.filmibeat.com",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://images.filmibeat.com/ta/img/2026/12/13-59911796888429.jpg",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-11T01:29:22.290546+06:00",
-      "last_seen": "2026-12-11T01:29:22.290565+06:00",
-      "importance_score": 60,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "Indian",
-      "rank_reason": "Lists a batch of regional films releasing on OTT platforms on a specific date, confirming their availability.",
-      "last_ranked_at": "2026-12-11T01:29:38.811708+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434": {
-      "title": "'The Spot': Claire Danes, Ewan McGregor Are Suspected of Hit and Run",
-      "url": "https://variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434/",
-      "canonical": "variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434",
-      "published_dt": "2026-12-10T23:30:00+06:00",
-      "published_date": "2026-12-10T23:30:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://variety.com/wp-content/uploads/2026/12/The-Spot-hulu.jpg?w=1000&h=563&crop=1",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "posted",
-      "first_seen": "2026-12-11T01:29:24.021947+06:00",
-      "last_seen": "2026-12-11T01:29:24.021965+06:00",
-      "importance_score": 82,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Official trailer and schedule announce ‘The Spot’ debuting Jan 13, 2027 on Hulu with weekly episodes thereafter.",
-      "last_ranked_at": "2026-12-11T01:29:38.812218+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-11T01:43:53.283359+06:00"
-    },
-    "variety.com/2026/film/news/fathom-big-screen-classics-godfather-poltergeist-1236970701": {
-      "title": "Fathom Big Screen Classics Releases: 'The Godfather,' 'Poltergeist'",
-      "url": "https://variety.com/2026/film/news/fathom-big-screen-classics-godfather-poltergeist-1236970701/",
-      "canonical": "variety.com/2026/film/news/fathom-big-screen-classics-godfather-poltergeist-1236970701",
-      "published_dt": "2026-12-10T21:00:00+06:00",
-      "published_date": "2026-12-10T21:00:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "N o n e",
-      "image": "https://variety.com/wp-content/uploads/2022/03/godfather-1.png?w=1000&h=563&crop=1",
-      "discovery": "exa",
-      "source_pool": "primary",
-      "status": "pending",
-      "first_seen": "2026-12-11T01:29:26.339312+06:00",
-      "last_seen": "2026-12-11T01:29:26.339331+06:00",
-      "importance_score": 82,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Announces specific theatrical dates and venues for classic films, confirming release windows for 2027.",
-      "last_ranked_at": "2026-12-11T01:29:38.812430+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102": {
       "title": "BBC Chart Show Refuses To Play “Tasteless” AI Song Protesting Against “Netflix Tax”",
       "url": "https://deadline.com/2026/12/bbc-chart-show-refuses-to-play-touched-by-the-bbc-1237248102/",
@@ -1065,34 +606,195 @@
       "rank_reason": "The story only reveals a behind‑the‑scenes music swap; it does not announce a release date, platform window or language version, so it is not a publishable release update.",
       "last_ranked_at": "2026-12-14T11:29:07.779325+06:00",
       "learning_pattern": ""
+    },
+    "deadline.com/2026/12/star-trek-series-hbo-development-1237248859": {
+      "title": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
+      "url": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/",
+      "canonical": "deadline.com/2026/12/star-trek-series-hbo-development-1237248859",
+      "published_dt": "2026-12-15T05:00:00+06:00",
+      "published_date": "2026-12-15T05:00:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Star Trek is boldly going where few sci-fi franchises have gone before — prestige television. Since the HBO/HBO Max creative team, led by Casey Bloys, took over programming for Paramount+ following Paramount’s $110B acquisition of Warner Bros. Discovery, they have made reinventing the venerable Paramount IP a priority. The process is now underway — […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Startrek-Enterprise.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-15T06:56:10.267504+06:00",
+      "last_seen": "2026-12-15T06:56:10.267524+06:00",
+      "importance_score": 39,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Article discusses development of a new Star Trek series but provides no release date or platform window, so score stays below publishable threshold.",
+      "last_ranked_at": "2026-12-15T06:56:37.982959+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987": {
+      "title": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
+      "url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/",
+      "canonical": "deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
+      "published_dt": "2026-12-15T04:30:00+06:00",
+      "published_date": "2026-12-15T04:30:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Peacock’s Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/10/NUP_207978_01144_264d6a.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-15T06:56:10.322837+06:00",
+      "last_seen": "2026-12-15T06:56:10.322854+06:00",
+      "importance_score": 39,
+      "priority_type": "Season Renewals / New Season Updates",
+      "priority_tier": 2,
+      "priority_rank": 7,
+      "sector": "Hollywood",
+      "rank_reason": "Renewal announced without a confirmed release date or window, limiting its publishable score.",
+      "last_ranked_at": "2026-12-15T06:56:37.983273+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/the-gilded-age-kelley-curran-paradigm-agency-1237249899": {
+      "title": "‘The Gilded Age’s Kelley Curran Signs With Paradigm",
+      "url": "https://deadline.com/2026/12/the-gilded-age-kelley-curran-paradigm-agency-1237249899/",
+      "canonical": "deadline.com/2026/12/the-gilded-age-kelley-curran-paradigm-agency-1237249899",
+      "published_dt": "2026-12-15T03:50:55+06:00",
+      "published_date": "2026-12-15T03:50:55+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Kelley Curran has signed with Paradigm for representation. She gained recognition for her portrayal of Enid Turner, later Mrs. Winterton, and now Enid van Rhijn on the hit HBO period drama The Gilded Age, currently airing its fourth season on Sunday nights. She made her debut as Turner, the ambitious lady’s maid to Bertha […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Kelley-Curran.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-15T06:56:10.551304+06:00",
+      "last_seen": "2026-12-15T06:56:10.551324+06:00",
+      "importance_score": 39,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Talent representation news lacks any release information, keeping total score below 80.",
+      "last_ranked_at": "2026-12-15T06:56:37.983056+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355": {
+      "title": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
+      "url": "https://deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355/",
+      "canonical": "deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355",
+      "published_dt": "2026-12-15T03:02:57+06:00",
+      "published_date": "2026-12-15T03:02:57+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Tammy-Golihew.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-15T06:56:10.767364+06:00",
+      "last_seen": "2026-12-15T06:56:10.767384+06:00",
+      "importance_score": 39,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Executive departure news does not announce any entertainment release, resulting in a low publishable score.",
+      "last_ranked_at": "2026-12-15T06:56:37.983146+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673": {
+      "title": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
+      "url": "https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/",
+      "canonical": "deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673",
+      "published_dt": "2026-12-15T03:00:00+06:00",
+      "published_date": "2026-12-15T03:00:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys. The duo have acquired the book by The Princess Diaries author Meg Cabot for a TV series adaptation, which has been set up for development at Hulu. Search is […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Kissing-Cowboys-k.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-15T06:56:11.027094+06:00",
+      "last_seen": "2026-12-15T06:56:11.027113+06:00",
+      "importance_score": 39,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Series adaptation announced but without a release window or platform date, so it remains below the publishable threshold.",
+      "last_ranked_at": "2026-12-15T06:56:37.982740+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352": {
+      "title": "‘Crystal Lake’ Renewed for Season 2 at Peacock",
+      "url": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/",
+      "canonical": "variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352",
+      "published_dt": "2026-12-15T04:30:00+06:00",
+      "published_date": "2026-12-15T04:30:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "The “Friday the 13th” prequel series “Crystal Lake” has been renewed for Season 2 at Peacock, Variety has learned. The horror series starring Linda Cardellini as Pam Voorhees originally debuted on the streamer in October. The show proved to be an immediate hit for Peacock, with “Crystal Lake” amassing 1.3 billion minutes viewed in its […]",
+      "image": "https://variety.com/wp-content/uploads/2026/10/NUP_211121_00008.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-15T06:56:11.620576+06:00",
+      "last_seen": "2026-12-15T06:56:11.620595+06:00"
+    },
+    "variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213": {
+      "title": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
+      "canonical": "variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213",
+      "published_dt": "2026-12-15T03:30:00+06:00",
+      "published_date": "2026-12-15T03:30:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Idris Elba’s latest directorial effort, the psychological thriller “Bola,” is coming to theaters next February courtesy of Apple Original Films. “Bola” will make its global launch on Feb. 26, 2027, debuting in select U.K. theaters and on Apple TV, following a limited U.S. theatrical release on Feb. 19. Variety has an exclusive first look at […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Bola_Feature_01277F.jpeg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-15T06:56:12.076138+06:00",
+      "last_seen": "2026-12-15T06:56:12.076157+06:00",
+      "importance_score": 85,
+      "priority_type": "Theatrical Releases / Re-releases",
+      "priority_tier": 1,
+      "priority_rank": 5,
+      "sector": "Hollywood",
+      "rank_reason": "Official confirmation of theatrical and Apple TV release dates in Feb 2027 provides clear release information, strong audience anticipation and high platform/IP value.",
+      "last_ranked_at": "2026-12-15T06:56:37.982842+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-15T06:57:45.990963+06:00"
+    },
+    "aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video": {
+      "title": "How to watch the ROSALÍA LUX TOUR concert film, coming to Amazon Music and Prime Video December 24",
+      "url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video?utm_source=rss",
+      "canonical": "aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video",
+      "published_dt": "2026-12-14T17:55:29+06:00",
+      "published_date": "2026-12-14T17:55:29+06:00",
+      "source": "Prime Video / Amazon News",
+      "region": "Entertainment",
+      "excerpt": "The concert film, captured at her sold-out Miami show, arrives this holiday season on Amazon Music, Prime Video, and Twitch.",
+      "image": "https://assets.aboutamazon.com/dims4/default/304a044/2147483647/strip/true/crop/1920x1080+0+0/resize/767x431!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F27%2Fcb%2F0286e49a49d991f6b15e361b3d02%2Frosalia-key-art-press.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-15T06:56:27.682659+06:00",
+      "last_seen": "2026-12-15T06:56:27.682677+06:00",
+      "importance_score": 83,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "International",
+      "rank_reason": "Official Amazon announcement of concert‑film release on Dec 24 2026 across Amazon Music, Prime Video and Twitch gives a concrete release window and strong platform strength.",
+      "last_ranked_at": "2026-12-15T06:56:37.982470+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-15T06:57:40.065493+06:00"
     }
   },
   "events": {
-    "the_good_daughter_release": {
-      "event_id": "the_good_daughter_release",
-      "canonical_url": "variety.com/2026/tv/news/the-good-daughter-spoilers-rose-byrne-meghann-fahy-season-finale-1236945641",
-      "original_url": "https://variety.com/2026/tv/news/the-good-daughter-spoilers-rose-byrne-meghann-fahy-season-finale-1236945641/",
-      "source": "Variety",
-      "region": "Entertainment",
-      "topic": "Release Dates",
-      "institution": "Peacock",
-      "event_cluster_id": "evt_1b620c1be9",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "The Good Daughter",
-      "summary": "Peacock’s six‑episode series follows estranged sisters Sam and Charlie Quinn as they confront a decades‑old family tragedy in rural Georgia.",
-      "highlights": [
-        "Now streaming on Peacock",
-        "Six episodes explore Southern Gothic family secrets",
-        "Stars Rose Byrne and Meghann Fahy as the Quinn sisters"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-11-15T01:00:00+06:00",
-      "selected_at": "2026-11-15T01:53:08.653505+06:00",
-      "status": "published",
-      "message_id": 1316
-    },
     "snl_dec5_2026": {
       "event_id": "snl_dec5_2026",
       "canonical_url": "deadline.com/2026/11/amanda-seyfried-host-saturday-night-live-1237224388",
@@ -2464,6 +2166,55 @@
       "selected_at": "2026-12-13T20:21:07.050030+06:00",
       "status": "published",
       "message_id": 1371
+    },
+    "rosalia_lux_tour_film_dec24_2026": {
+      "event_id": "rosalia_lux_tour_film_dec24_2026",
+      "canonical_url": "aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video",
+      "original_url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video?utm_source=rss",
+      "source": "Prime Video / Amazon News",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Amazon Music / Prime Video",
+      "event_cluster_id": "evt_e431b65064",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "ROSALÍA - The LUX TOUR - Live from Miami",
+      "summary": "ROSALÍA’s LUX TOUR concert film streams worldwide on December 24.",
+      "highlights": [
+        "Available on Amazon Music, Prime Video and Twitch from Dec 24 at 9 p.m. PST",
+        "Features the sold‑out September 16 show at Miami’s Kaseya Center"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-14T17:55:29+06:00",
+      "selected_at": "2026-12-15T06:57:40.065610+06:00",
+      "status": "published",
+      "message_id": 1372
+    },
+    "bola_feb2027_theatrical": {
+      "event_id": "bola_feb2027_theatrical",
+      "canonical_url": "variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213",
+      "original_url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
+      "source": "Variety",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Apple Original Films",
+      "event_cluster_id": "evt_658eab15ad",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Bola",
+      "summary": "Idris Elba’s psychological thriller “Bola” launches in theaters Feb.",
+      "highlights": [
+        "Global launch on Feb. 26, 2027 in select U.K. theaters and Apple TV",
+        "Limited U.S. theatrical release begins Feb. 19, 2027",
+        "Directed by and starring Idris Elba alongside Wunmi Mosaku and Charlie Cox"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-15T03:30:00+06:00",
+      "selected_at": "2026-12-15T06:57:45.990996+06:00",
+      "status": "published",
+      "message_id": 1373
     }
   },
   "event_clusters": {
@@ -22434,11 +22185,33 @@
       "confidence": 0.6,
       "last_seen": "2026-12-13T20:21:03.123433+06:00",
       "headline": "JonBenét Ramsey’s Family Reacts To Netflix Series, Says She “Deserves Justice, Not Another Made-For-TV Movie”"
+    },
+    "evt_e431b65064": {
+      "event_id": "evt_e431b65064",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Prime Video / Amazon News"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-15T06:56:37.990723+06:00",
+      "headline": "How to watch the ROSALÍA LUX TOUR concert film, coming to Amazon Music and Prime Video December 24"
+    },
+    "evt_658eab15ad": {
+      "event_id": "evt_658eab15ad",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-15T06:56:37.990732+06:00",
+      "headline": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)"
     }
   },
   "posted_event_ids": [
-    "evt_fdacaaceab",
-    "evt_e46b79b558",
     "evt_758c3f1826",
     "evt_4a3e92374e",
     "evt_45fe498be9",
@@ -22936,7 +22709,9 @@
     "evt_69a9350c4d",
     "evt_b6e0e15bb2",
     "evt_db2a592225",
-    "evt_94d294d995"
+    "evt_94d294d995",
+    "evt_e431b65064",
+    "evt_658eab15ad"
   ],
   "recent_titles": [
     "quentin tarantino s tenth film",
@@ -23338,7 +23113,9 @@
     "ramayana part one",
     "jean michel basquiat",
     "percy jackson and the olympians season 3",
-    "the murder of jonben t ramsey"
+    "the murder of jonben t ramsey",
+    "rosal a the lux tour live from miami",
+    "bola"
   ],
   "work_memory": {
     "you can see everything": {
@@ -23624,195 +23401,6 @@
         "New Movie / Series Announcements": "2026-10-14T03:24:31.040846+06:00"
       },
       "last_published_at": "2026-10-14T03:24:31.040843+06:00"
-    },
-    "widow s bay": {
-      "title": "Widow’s Bay",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-15T12:04:32.349935+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T12:04:32.349942+06:00"
-      },
-      "last_published_at": "2026-09-15T12:04:32.349939+06:00"
-    },
-    "house guerrero": {
-      "title": "House of Guerrero",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-15T12:04:37.778855+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T12:04:37.778864+06:00"
-      },
-      "last_published_at": "2026-09-15T12:04:37.778860+06:00"
-    },
-    "mformedia": {
-      "title": "MForMedia",
-      "sector": "International",
-      "first_published_at": "2026-09-15T12:04:42.691248+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T12:04:42.691257+06:00"
-      },
-      "last_published_at": "2026-09-15T12:04:42.691253+06:00"
-    },
-    "four seasons java": {
-      "title": "Four Seasons In Java",
-      "sector": "International",
-      "first_published_at": "2026-09-15T12:04:48.050158+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T12:04:48.050167+06:00"
-      },
-      "last_published_at": "2026-09-15T12:04:48.050164+06:00"
-    },
-    "access and choice alliance": {
-      "title": "Streaming Access and Choice Alliance",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-15T12:04:52.816747+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T12:04:52.816754+06:00"
-      },
-      "last_published_at": "2026-09-15T12:04:52.816751+06:00"
-    },
-    "a subconscious dive": {
-      "title": "A Subconscious Dive",
-      "sector": "International",
-      "first_published_at": "2026-09-15T17:37:17.212275+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T17:37:17.212282+06:00"
-      },
-      "last_published_at": "2026-09-15T17:37:17.212279+06:00"
-    },
-    "saints": {
-      "title": "Saints",
-      "sector": "International",
-      "first_published_at": "2026-09-15T17:37:22.893430+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T17:37:22.893441+06:00"
-      },
-      "last_published_at": "2026-09-15T17:37:22.893438+06:00"
-    },
-    "the place eternal summer": {
-      "title": "The Place of Eternal Summer",
-      "sector": "International",
-      "first_published_at": "2026-09-15T17:37:28.267505+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T17:37:28.267512+06:00"
-      },
-      "last_published_at": "2026-09-15T17:37:28.267509+06:00"
-    },
-    "collateral romance": {
-      "title": "Collateral Romance",
-      "sector": "International",
-      "first_published_at": "2026-09-15T17:37:34.124837+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T17:37:34.124844+06:00"
-      },
-      "last_published_at": "2026-09-15T17:37:34.124841+06:00"
-    },
-    "up against it": {
-      "title": "Up Against It",
-      "sector": "International",
-      "first_published_at": "2026-09-15T17:37:39.359678+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T17:37:39.359685+06:00"
-      },
-      "last_published_at": "2026-09-15T17:37:39.359682+06:00"
-    },
-    "justwatch tv": {
-      "title": "JustWatch TV",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-15T22:35:59.952397+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T22:35:59.952402+06:00"
-      },
-      "last_published_at": "2026-09-15T22:35:59.952400+06:00"
-    },
-    "pluribus": {
-      "title": "Pluribus",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-15T22:36:05.786511+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T22:36:05.786516+06:00"
-      },
-      "last_published_at": "2026-09-15T22:36:05.786514+06:00"
-    },
-    "the night driver": {
-      "title": "The Night Driver",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-15T22:36:11.327124+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T22:36:11.327129+06:00"
-      },
-      "last_published_at": "2026-09-15T22:36:11.327127+06:00"
-    },
-    "morro": {
-      "title": "Morro",
-      "sector": "International",
-      "first_published_at": "2026-09-15T22:36:16.776150+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-15T22:36:16.776155+06:00"
-      },
-      "last_published_at": "2026-09-15T22:36:16.776153+06:00"
-    },
-    "amazon prime video bundle": {
-      "title": "Amazon Prime Video Bundle",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-16T02:19:58.011401+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-16T02:19:58.011409+06:00"
-      },
-      "last_published_at": "2026-09-16T02:19:58.011406+06:00"
-    },
-    "pride and prejudice": {
-      "title": "Pride and Prejudice",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-16T02:20:03.549803+06:00",
-      "published_events": {
-        "Release Date Confirmations": "2026-09-16T02:20:03.549811+06:00"
-      },
-      "last_published_at": "2026-09-16T02:20:03.549808+06:00"
-    },
-    "78th primetime emmy awards": {
-      "title": "78th Primetime Emmy Awards",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-16T02:20:08.954971+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-16T02:20:08.954978+06:00"
-      },
-      "last_published_at": "2026-09-16T02:20:08.954975+06:00"
-    },
-    "emmy winners": {
-      "title": "2026 Emmy Winners",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-16T02:20:14.971925+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-16T02:20:14.971933+06:00"
-      },
-      "last_published_at": "2026-09-16T02:20:14.971930+06:00"
-    },
-    "catherine o hara": {
-      "title": "Catherine O’Hara",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-16T02:20:20.064107+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-16T02:20:20.064114+06:00"
-      },
-      "last_published_at": "2026-09-16T02:20:20.064111+06:00"
-    },
-    "charlie s angels": {
-      "title": "Charlie’s Angels",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-16T02:20:25.834768+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-16T02:20:25.834777+06:00"
-      },
-      "last_published_at": "2026-09-16T02:20:25.834773+06:00"
-    },
-    "emmys memoriam": {
-      "title": "Emmys In Memoriam",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-16T02:20:30.889423+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-16T02:20:30.889432+06:00"
-      },
-      "last_published_at": "2026-09-16T02:20:30.889428+06:00"
     },
     "the murder jonben t ramsey": {
       "title": "The Murder of JonBenét Ramsey",
@@ -30955,31 +30543,27 @@
         "OTT / Streaming Availability": "2026-12-11T22:27:48.051795+06:00"
       },
       "last_published_at": "2026-12-11T22:27:48.051791+06:00"
+    },
+    "rosal a the lux tour live miami": {
+      "title": "ROSALÍA - The LUX TOUR - Live from Miami",
+      "sector": "International",
+      "first_published_at": "2026-12-15T06:57:40.065664+06:00",
+      "published_events": {
+        "OTT / Streaming Availability": "2026-12-15T06:57:40.065670+06:00"
+      },
+      "last_published_at": "2026-12-15T06:57:40.065668+06:00"
+    },
+    "bola": {
+      "title": "Bola",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-15T06:57:45.991031+06:00",
+      "published_events": {
+        "Theatrical Releases / Re-releases": "2026-12-15T06:57:45.991037+06:00"
+      },
+      "last_published_at": "2026-12-15T06:57:45.991035+06:00"
     }
   },
   "publication_fingerprints": [
-    {
-      "fingerprint": "termite|New Movie / Series Announcements|india gubbara entertainment launching distribution arm timed the world its short the toronto festival and chapter its kashmir feature anthology muhabbat the inaugural international festival jammu and kashmir the distribution push marks the next phase for gubbara entertainment which shaunak sen short will debut the toronto international festival world tiff produced kiterabbit films and azim premji foundation gubbara launches its own distribution arm",
-      "work_key": "termite",
-      "priority_type": "New Movie / Series Announcements",
-      "headline": "Termite",
-      "event_text": "Termite India’s Gubbara Entertainment is launching a distribution arm, timed to the world premiere of its short film “Termite” at the Toronto Film Festival and a chapter of its Kashmir feature anthology “Muhabbat Se” at the inaugural International Film Festival of Jammu and Kashmir. The distribution push marks the next phase for Gubbara Entertainment, which is […] Shaunak Sen’s short film “Termite” will debut at the Toronto International Film Festival. World premiere at TIFF Co‑produced by Kiterabbit Films and Azim Premji Foundation Gubbara launches its own distribution arm",
-      "core": "india gubbara entertainment launching distribution arm timed the world its short the toronto festival and chapter its kashmir feature anthology muhabbat the inaugural international festival jammu and kashmir the distribution push marks the next phase for gubbara entertainment which shaunak sen short will debut the toronto international festival world tiff produced kiterabbit films and azim premji foundation gubbara launches its own distribution arm",
-      "event_key": "distribution_arm_launch",
-      "canonical": "variety.com/2026/film/news/termite-toronto-gubbara-distribution-arm-1236854764",
-      "published_at": "2026-09-08T21:14:34.654902+06:00"
-    },
-    {
-      "fingerprint": "motion picture association|New Movie / Series Announcements|the signed two declarations the lumi summit aimed deepening international collaboration and investment audiovisual sector protecting intellectual property and strengthening the creative economy the mpa joined government and private sector partners signing the lumiere declaration the future and the moving image and the declaration strengthened international cooperation the mpa signed two declarations the lumi summit boost global collaboration and fight piracy signed the lumi declaration the futur",
-      "work_key": "motion picture association",
-      "priority_type": "New Movie / Series Announcements",
-      "headline": "Motion Picture Association",
-      "event_text": "Motion Picture Association The Motion Picture Association signed two declarations at the Lumière Summit, aimed at deepening international collaboration and investment in audiovisual sector, protecting intellectual property and strengthening the creative economy. The MPA joined government and private sector partners in signing the Lumiere Declaration on the Future of Cinema and the Moving Image and the Declaration on Strengthened International Cooperation […] The MPA signed two declarations at the Lumière Summit to boost global collaboration and fight piracy. Signed the Lumière Declaration on the Future of Cinema and the Moving Image Signed a declaration on strengthened international cooperation against film piracy Held roundtables with French President Emmanuel Macron and South Korean President Lee Jae Myung",
-      "core": "the signed two declarations the lumi summit aimed deepening international collaboration and investment audiovisual sector protecting intellectual property and strengthening the creative economy the mpa joined government and private sector partners signing the lumiere declaration the future and the moving image and the declaration strengthened international cooperation the mpa signed two declarations the lumi summit boost global collaboration and fight piracy signed the lumi declaration the futur",
-      "event_key": "Lumière Summit Declarations",
-      "canonical": "deadline.com/2026/09/mpa-signs-declarations-lumiere-summit-1237070415",
-      "published_at": "2026-09-08T21:14:40.130883+06:00"
-    },
     {
       "fingerprint": "small prophets|Season Renewals / New Season Updates|the homunculi spirits are set commune once more the bbc has renewed for second after the comedy became breakout hit for the british broadcaster drawing million viewers apple worldwide last month created mackenzie crook star the version bbc has renewed the comedy for second after strong ratings and apple deal will launch 2027 moves from bbc one bbc two apple secured worldwide",
       "work_key": "small prophets",
@@ -41957,6 +41541,28 @@
       "event_key": "The Murder of JonBenét Ramsey",
       "canonical": "deadline.com/2026/12/jonbenet-ramsey-family-reacts-netflix-series-1237249008",
       "published_at": "2026-12-13T20:21:07.050623+06:00"
+    },
+    {
+      "fingerprint": "rosal a the lux tour live miami|OTT / Streaming Availability|from key takeaways concert arrives december amazon music prime video and twitch captures sold out september kaseya center brought her album arena dates countries amazon music has amazon music presents from concert that brings grammy winning singer songwriter and producer landmark into fans homes for time this holiday captured sold out september kaseya center brings viewers into world she created for where ballet opera pop and electronic music intermingle one arena stage her largest headlining da",
+      "work_key": "rosal a the lux tour live miami",
+      "priority_type": "OTT / Streaming Availability",
+      "headline": "ROSALÍA - The LUX TOUR - Live from Miami",
+      "event_text": "ROSALÍA - The LUX TOUR - Live from Miami Key takeaways\n- ROSALÍA’s LUX TOUR concert film arrives December 24 on Amazon Music, Prime Video, and Twitch.\n- The film captures ROSALÍA’s sold-out September 16 show at Miami’s Kaseya Center.\n- The LUX TOUR brought her album LUX to 57 arena dates in 17 countries.\nAmazon Music has announced Amazon Music presents: ROSALÍA - The LUX TOUR - Live from Miami, a new concert film that brings the Grammy-winning singer, songwriter, and producer’s landmark LUX TOUR into fans’ homes for the first time this holiday season.\nCaptured at ROSALÍA’s sold-out September 16 show at Miami’s Kaseya Center, the film brings viewers into the theatrical world she created for LUX, where ballet, opera, pop, and electronic music intermingle on one arena stage.\nROSALÍA’s LUX TOUR, her largest headlining tour to date, brought her critically acclaimed album LUX to life across 57 arena dates in 17 countries. On the album, ROSALÍA sings in 14 languages, learning the lyrics in each in pursuit of what she calls a “truly borderless sound.”\nThe concert film marks the culmination of the Amazon Music’s Women Shaping Music campaign, a yearlong celebration of the women whose artistry, innovation, and cultural influence con ROSALÍA’s LUX TOUR concert film streams worldwide on December 24. Available on Amazon Music, Prime Video and Twitch from Dec 24 at 9 p.m. PST Features the sol",
+      "core": "from key takeaways concert arrives december amazon music prime video and twitch captures sold out september kaseya center brought her album arena dates countries amazon music has amazon music presents from concert that brings grammy winning singer songwriter and producer landmark into fans homes for time this holiday captured sold out september kaseya center brings viewers into world she created for where ballet opera pop and electronic music intermingle one arena stage her largest headlining da",
+      "event_key": "ROSALIA_LUX_TOUR_Film_Dec24_2026",
+      "canonical": "aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video",
+      "published_at": "2026-12-15T06:57:40.066397+06:00"
+    },
+    {
+      "fingerprint": "bola|Theatrical Releases / Re-releases|idris elba latest directorial effort the psychological thriller coming theaters next february courtesy apple original films will make its global launch feb 2027 debuting select theaters and apple following limited feb variety has exclusive idris elba psychological thriller launches theaters feb global launch feb 2027 select theaters and apple limited begins feb 2027 directed and starring idris elba alongside wunmi mosaku and charlie cox apple 2027",
+      "work_key": "bola",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "headline": "Bola",
+      "event_text": "Bola Idris Elba’s latest directorial effort, the psychological thriller “Bola,” is coming to theaters next February courtesy of Apple Original Films. “Bola” will make its global launch on Feb. 26, 2027, debuting in select U.K. theaters and on Apple TV, following a limited U.S. theatrical release on Feb. 19. Variety has an exclusive first look at […] Idris Elba’s psychological thriller “Bola” launches in theaters Feb. Global launch on Feb. 26, 2027 in select U.K. theaters and Apple TV Limited U.S. theatrical release begins Feb. 19, 2027 Directed by and starring Idris Elba alongside Wunmi Mosaku and Charlie Cox Apple TV 2027-02-26",
+      "core": "idris elba latest directorial effort the psychological thriller coming theaters next february courtesy apple original films will make its global launch feb 2027 debuting select theaters and apple following limited feb variety has exclusive idris elba psychological thriller launches theaters feb global launch feb 2027 select theaters and apple limited begins feb 2027 directed and starring idris elba alongside wunmi mosaku and charlie cox apple 2027",
+      "event_key": "Bola_Feb2027_Theatrical",
+      "canonical": "variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213",
+      "published_at": "2026-12-15T06:57:45.991294+06:00"
     }
   ],
   "fresh_start_at": "2026-09-07T13:58:06.173598+06:00",
@@ -42122,70 +41728,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "Kelly Rowland Joins Hulu’s ‘Reasonable Doubt’ For Season 5",
-      "score": 49,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-11-25T15:40:06.859310+06:00"
-    },
-    {
-      "title": "Kevin Kline Joins Meryl Streep In Netflix’s ‘The Corrections’",
-      "score": 38,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-11-25T15:40:06.859403+06:00"
-    },
-    {
-      "title": "Kevin Kline Reunites With Meryl Streep in ‘The Corrections’ Series at Netflix",
-      "score": 38,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-11-25T15:40:06.859505+06:00"
-    },
-    {
-      "title": "Netflix’s Hit French Action Thriller ‘Elite Force’ Starring Tomer Sisley Starts Production on Season 2",
-      "score": 38,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-11-25T15:40:06.859609+06:00"
-    },
-    {
-      "title": "Netflix Closes $380 Million Acquisition of Radford Studio Center",
-      "score": 48,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Variety",
-      "seen_at": "2026-11-25T15:40:06.859700+06:00"
-    },
-    {
-      "title": "Done Deal! Netflix Buys Radford Studios For Almost $400M; Streamer Calls Purchase “A Meaningful New Investment In California’s Film Industry",
-      "score": 48,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-11-25T15:40:06.859815+06:00"
-    },
-    {
-      "title": "Actor Awards Predictions: Andrew Garfield, Inde Navarrette and ‘The Odyssey’ Lead an Unsettled Film Race as ‘Widow’s Bay’ and HBO Max Could ",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-11-26T01:48:51.365827+06:00"
-    },
-    {
-      "title": "Done Deal! Netflix Buys Radford Studios For Almost $400M; Streamer Calls Purchase “A Meaningful New Investment In California’s Film Industry",
-      "score": 48,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-11-26T01:48:51.365932+06:00"
-    },
     {
       "title": "Royally Scandalous K-Drama The Remarried Empress Is Now Streaming - Disney Plus",
       "score": 86,
@@ -46121,18 +45663,82 @@
       "priority_type": "New Movie / Series Announcements",
       "source": "Deadline",
       "seen_at": "2026-12-14T11:29:07.779788+06:00"
+    },
+    {
+      "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It W",
+      "score": 44,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-15T06:56:09.827506+06:00"
+    },
+    {
+      "title": "How to watch the ROSALÍA LUX TOUR concert film, coming to Amazon Music and Prime Video December 24",
+      "score": 83,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Prime Video / Amazon News",
+      "seen_at": "2026-12-15T06:56:37.983600+06:00"
+    },
+    {
+      "title": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
+      "score": 39,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-15T06:56:37.983702+06:00"
+    },
+    {
+      "title": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EX",
+      "score": 85,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Variety",
+      "seen_at": "2026-12-15T06:56:37.983820+06:00"
+    },
+    {
+      "title": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
+      "score": 39,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-15T06:56:37.983910+06:00"
+    },
+    {
+      "title": "‘The Gilded Age’s Kelley Curran Signs With Paradigm",
+      "score": 39,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-15T06:56:37.983994+06:00"
+    },
+    {
+      "title": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
+      "score": 39,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-15T06:56:37.984085+06:00"
+    },
+    {
+      "title": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
+      "score": 39,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2026-12-15T06:56:37.984168+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 38,
-    "pre_cerebras_rejected": 32497,
-    "hard_rejected": 11599,
+    "raw_discovered": 27,
+    "pre_cerebras_rejected": 32612,
+    "hard_rejected": 11641,
     "duplicate_rejected": 242,
-    "learned_rejected": 20656,
-    "passed_to_cerebras": 4972,
-    "cerebras_ranked": 11474,
-    "published": 1032,
-    "estimated_candidates_avoided": 32497
+    "learned_rejected": 20729,
+    "passed_to_cerebras": 4980,
+    "cerebras_ranked": 11481,
+    "published": 1034,
+    "estimated_candidates_avoided": 32612
   },
   "source_quality": {
     "collider.com": {
@@ -46164,11 +45770,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5276,
-      "low_score_count": 4271,
-      "total_score": 266467,
+      "observations": 5281,
+      "low_score_count": 4276,
+      "total_score": 266662,
       "avg_score": 50.5,
-      "last_seen": "2026-12-14T11:29:07.779833+06:00"
+      "last_seen": "2026-12-15T06:56:37.984254+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -46185,11 +45791,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5506,
+      "observations": 5507,
       "low_score_count": 4547,
-      "total_score": 261995,
+      "total_score": 262080,
       "avg_score": 47.6,
-      "last_seen": "2026-12-13T20:21:03.118865+06:00"
+      "last_seen": "2026-12-15T06:56:37.984232+06:00"
     },
     "indiewire.com": {
       "observations": 10,
@@ -46227,11 +45833,11 @@
       "last_seen": "2026-09-27T01:36:45.714238+06:00"
     },
     "aboutamazon.com": {
-      "observations": 74,
+      "observations": 75,
       "low_score_count": 43,
-      "total_score": 5040,
-      "avg_score": 68.1,
-      "last_seen": "2026-12-01T23:08:21.319863+06:00"
+      "total_score": 5123,
+      "avg_score": 68.3,
+      "last_seen": "2026-12-15T06:56:37.984194+06:00"
     },
     "marvel.com": {
       "observations": 6,
@@ -46313,7 +45919,7 @@
   },
   "category_coverage": {
     "Major Film Announcements": "2026-11-06T22:18:20.099531+06:00",
-    "Release Dates": "2026-12-13T20:21:07.050645+06:00",
+    "Release Dates": "2026-12-15T06:57:45.991313+06:00",
     "Studio Business": "2026-10-24T20:35:57.113797+06:00",
     "Streaming Platform News": "2026-11-06T22:17:44.559012+06:00",
     "Franchises and IP": "2026-11-06T22:17:34.555229+06:00",
