@@ -25,6 +25,7 @@ Update-only entertainment newsroom with editorial scoring and clean presentation
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Entertainment Newsroom phone screenshot" width="300" /> |
 
+
 </div>
 
 ## Required secrets
@@ -234,12 +235,11 @@ After a deliberate clean-state reset, `fresh_start_at` prevents the normal rolli
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -249,14 +249,13 @@ After a deliberate clean-state reset, `fresh_start_at` prevents the normal rolli
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh entertainment newsroom stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh entertainment newsroom stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
