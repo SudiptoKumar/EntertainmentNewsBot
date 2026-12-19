@@ -1,338 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"83d96e791afd7521235a2fe0a04132dd\"",
-      "last_modified": "Fri, 18 Dec 2026 18:39:18 GMT",
-      "last_checked": "2026-12-19T00:41:08.017155+06:00",
+      "etag": "W/\"d928d6b2025ea5d39781f7bc331a2802\"",
+      "last_modified": "Sat, 19 Dec 2026 05:31:43 GMT",
+      "last_checked": "2026-12-19T11:58:16.334616+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"ae402ff345aebf2f7c35fb96cfffb6ae\"",
-      "last_modified": "Fri, 18 Dec 2026 18:35:06 GMT",
-      "last_checked": "2026-12-19T00:41:09.022246+06:00",
+      "etag": "W/\"6d415c685439872a9b8daa7193ebfa82\"",
+      "last_modified": "Sat, 19 Dec 2026 03:00:12 GMT",
+      "last_checked": "2026-12-19T11:58:18.146234+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"20bab14f80085c2a8239608083e2cbf8\"",
-      "last_modified": "Fri, 18 Dec 2026 18:34:30 GMT",
-      "last_checked": "2026-12-19T00:41:12.523126+06:00",
+      "etag": "W/\"5c2b1846454b8b37e96e54975cb27cdf\"",
+      "last_modified": "Sat, 19 Dec 2026 04:03:38 GMT",
+      "last_checked": "2026-12-19T11:58:19.297380+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"486a4eb3bfe484caa927af11c9e6cb4f\"",
-      "last_modified": "Fri, 18 Dec 2026 18:34:03 GMT",
-      "last_checked": "2026-12-19T00:41:13.505680+06:00",
+      "etag": "\"13d53a6633d4ff71f4060771a6899a4b\"",
+      "last_modified": "Sat, 19 Dec 2026 05:57:29 GMT",
+      "last_checked": "2026-12-19T11:58:20.087172+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"d8bbe7569149071e9549fe3051ef478c\"",
-      "last_modified": "Fri, 18 Dec 2026 17:31:57 GMT",
-      "last_checked": "2026-12-19T00:41:14.502691+06:00",
+      "etag": "W/\"1e32e10aff45b1c549e3d5c593f8699e\"",
+      "last_modified": "Fri, 18 Dec 2026 22:49:49 GMT",
+      "last_checked": "2026-12-19T11:58:21.196378+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-19T00:41:15.599927+06:00",
+      "last_checked": "2026-12-19T11:58:21.927413+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"cbcd0601da766bc7bc086e5493f9e05c\"",
-      "last_modified": "Fri, 18 Dec 2026 13:12:00 GMT",
-      "last_checked": "2026-12-19T00:41:16.509702+06:00",
+      "etag": "\"86e2f017c530b4858725b606cdeaec9e\"",
+      "last_modified": "Fri, 18 Dec 2026 23:00:00 GMT",
+      "last_checked": "2026-12-19T11:58:23.217671+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-19T00:41:19.220196+06:00",
+      "last_checked": "2026-12-19T11:58:26.052530+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Fri, 18 Dec 2026 18:41:17 GMT",
-      "last_checked": "2026-12-19T00:41:19.607372+06:00",
+      "last_modified": "Sat, 19 Dec 2026 05:52:20 GMT",
+      "last_checked": "2026-12-19T11:58:26.379918+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-19T00:41:20.281551+06:00",
+      "last_checked": "2026-12-19T11:58:27.022162+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"98310cf45b3ed339a008021f548b2d2f\"",
-      "last_modified": "Fri, 18 Dec 2026 18:01:10 GMT",
-      "last_checked": "2026-12-19T00:41:20.475675+06:00",
+      "etag": "\"85d71446fd92d21c354582056a8aad77\"",
+      "last_modified": "Sat, 19 Dec 2026 05:49:45 GMT",
+      "last_checked": "2026-12-19T11:58:27.266602+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-19T00:41:22.068139+06:00",
-      "fail_count": 297,
+      "last_checked": "2026-12-19T11:58:29.182757+06:00",
+      "fail_count": 298,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"1be6d9bfa261e24d2550922630aeba59\"",
-      "last_modified": "Fri, 18 Dec 2026 17:56:12 GMT",
-      "last_checked": "2026-12-19T00:41:22.300427+06:00",
+      "etag": "W/\"c6af04cb258cf6cc71030e1246028ed6\"",
+      "last_modified": "Sat, 19 Dec 2026 04:28:14 GMT",
+      "last_checked": "2026-12-19T11:58:29.401770+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
-      "last_modified": "Fri, 18 Dec 2026 18:05:03 GMT",
-      "last_checked": "2026-12-19T00:41:24.480219+06:00",
+      "last_modified": "Fri, 18 Dec 2026 19:54:29 GMT",
+      "last_checked": "2026-12-19T11:58:31.423872+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-19T00:41:26.405675+06:00",
-      "fail_count": 297,
+      "last_checked": "2026-12-19T11:58:33.387072+06:00",
+      "fail_count": 298,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-19T00:41:26.894739+06:00",
-      "fail_count": 297,
+      "last_checked": "2026-12-19T11:58:33.720726+06:00",
+      "fail_count": 298,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-19T00:41:27.392067+06:00",
-      "fail_count": 297,
+      "last_checked": "2026-12-19T11:58:34.443006+06:00",
+      "fail_count": 298,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-19T00:41:27.650895+06:00",
+      "last_checked": "2026-12-19T11:58:34.649485+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-19T00:41:28.157070+06:00",
-      "fail_count": 297,
+      "last_checked": "2026-12-19T11:58:34.757240+06:00",
+      "fail_count": 298,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-19T00:41:28.329942+06:00",
-      "fail_count": 5,
+      "last_checked": "2026-12-19T11:58:34.913620+06:00",
+      "fail_count": 6,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-19T00:41:28.745964+06:00",
-      "fail_count": 297,
+      "last_checked": "2026-12-19T11:58:35.282156+06:00",
+      "fail_count": 298,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-19T00:41:28.839022+06:00",
-      "fail_count": 297,
+      "last_checked": "2026-12-19T11:58:35.372746+06:00",
+      "fail_count": 298,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-19T00:41:29.131259+06:00",
-      "fail_count": 297,
+      "last_checked": "2026-12-19T11:58:35.828475+06:00",
+      "fail_count": 298,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/star-trek-series-hbo-development-1237248859": {
-      "title": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
-      "url": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/",
-      "canonical": "deadline.com/2026/12/star-trek-series-hbo-development-1237248859",
-      "published_dt": "2026-12-15T05:00:00+06:00",
-      "published_date": "2026-12-15T05:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Star Trek is boldly going where few sci-fi franchises have gone before — prestige television. Since the HBO/HBO Max creative team, led by Casey Bloys, took over programming for Paramount+ following Paramount’s $110B acquisition of Warner Bros. Discovery, they have made reinventing the venerable Paramount IP a priority. The process is now underway — […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Startrek-Enterprise.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-15T06:56:10.267504+06:00",
-      "last_seen": "2026-12-15T06:56:10.267524+06:00",
-      "importance_score": 35,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Development news lacking a release date; kept below 80.",
-      "last_ranked_at": "2026-12-16T02:08:24.371311+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987": {
-      "title": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
-      "url": "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/",
-      "canonical": "deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987",
-      "published_dt": "2026-12-15T04:30:00+06:00",
-      "published_date": "2026-12-15T04:30:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Peacock’s Friday the 13th prequel series Crystal Lake has been renewed for a second season. The slasher series, from Brad Caleb Kane and A24, is set 7 years before the original film. At the center of the story is single mother Pam Voorhees (Linda Cardellini), who has been unable to shake her grief after her […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/10/NUP_207978_01144_264d6a.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-15T06:56:10.322837+06:00",
-      "last_seen": "2026-12-15T06:56:10.322854+06:00",
-      "importance_score": 38,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "Hollywood",
-      "rank_reason": "Renewal announced without a premiere window; low total score.",
-      "last_ranked_at": "2026-12-16T02:08:24.371679+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/the-gilded-age-kelley-curran-paradigm-agency-1237249899": {
-      "title": "‘The Gilded Age’s Kelley Curran Signs With Paradigm",
-      "url": "https://deadline.com/2026/12/the-gilded-age-kelley-curran-paradigm-agency-1237249899/",
-      "canonical": "deadline.com/2026/12/the-gilded-age-kelley-curran-paradigm-agency-1237249899",
-      "published_dt": "2026-12-15T03:50:55+06:00",
-      "published_date": "2026-12-15T03:50:55+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Kelley Curran has signed with Paradigm for representation. She gained recognition for her portrayal of Enid Turner, later Mrs. Winterton, and now Enid van Rhijn on the hit HBO period drama The Gilded Age, currently airing its fourth season on Sunday nights. She made her debut as Turner, the ambitious lady’s maid to Bertha […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Kelley-Curran.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-15T06:56:10.551304+06:00",
-      "last_seen": "2026-12-15T06:56:10.551324+06:00",
-      "importance_score": 32,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "Hollywood",
-      "rank_reason": "Talent signing, not a release; scores remain under 80.",
-      "last_ranked_at": "2026-12-16T02:08:24.370955+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355": {
-      "title": "Tammy Golihew Leaving Amazon MGM Studios As Head Of Series Corporate Communications",
-      "url": "https://deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355/",
-      "canonical": "deadline.com/2026/12/tammy-golihew-leaving-amazon-mgm-studios-communications-1237249355",
-      "published_dt": "2026-12-15T03:02:57+06:00",
-      "published_date": "2026-12-15T03:02:57+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Tammy Golihew is departing Amazon MGM Studios where she served as a top PR executive for eight years, most recently Head of Corporate Communications, Series, AI studios and Prime Video U.S. brand. Golihew had been on leave since May and opted not to return to the streamer. The news was shared internally by Dan Berger, […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Tammy-Golihew.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-15T06:56:10.767364+06:00",
-      "last_seen": "2026-12-15T06:56:10.767384+06:00",
-      "importance_score": 29,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "Hollywood",
-      "rank_reason": "Executive departure, no release component; low score.",
-      "last_ranked_at": "2026-12-16T02:08:24.371045+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673": {
-      "title": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
-      "url": "https://deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673/",
-      "canonical": "deadline.com/2026/12/kissing-cowboys-ya-series-adaptation-hulu-erin-sara-foster-1237249673",
-      "published_dt": "2026-12-15T03:00:00+06:00",
-      "published_date": "2026-12-15T03:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Nobody Wants This creator/executive producer Erin Foster and executive producer Sara Foster are expanding their romantic comedy brand into the YA arena with Kissing Cowboys. The duo have acquired the book by The Princess Diaries author Meg Cabot for a TV series adaptation, which has been set up for development at Hulu. Search is […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Kissing-Cowboys-k.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-15T06:56:11.027094+06:00",
-      "last_seen": "2026-12-15T06:56:11.027113+06:00",
-      "importance_score": 32,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Series in development without a confirmed release window; total stays below 80.",
-      "last_ranked_at": "2026-12-16T02:08:24.371493+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352": {
-      "title": "‘Crystal Lake’ Renewed for Season 2 at Peacock",
-      "url": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/",
-      "canonical": "variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352",
-      "published_dt": "2026-12-15T04:30:00+06:00",
-      "published_date": "2026-12-15T04:30:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "The “Friday the 13th” prequel series “Crystal Lake” has been renewed for Season 2 at Peacock, Variety has learned. The horror series starring Linda Cardellini as Pam Voorhees originally debuted on the streamer in October. The show proved to be an immediate hit for Peacock, with “Crystal Lake” amassing 1.3 billion minutes viewed in its […]",
-      "image": "https://variety.com/wp-content/uploads/2026/10/NUP_211121_00008.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-15T06:56:11.620576+06:00",
-      "last_seen": "2026-12-15T06:56:11.620595+06:00"
-    },
-    "variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213": {
-      "title": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
-      "canonical": "variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213",
-      "published_dt": "2026-12-15T03:30:00+06:00",
-      "published_date": "2026-12-15T03:30:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Idris Elba’s latest directorial effort, the psychological thriller “Bola,” is coming to theaters next February courtesy of Apple Original Films. “Bola” will make its global launch on Feb. 26, 2027, debuting in select U.K. theaters and on Apple TV, following a limited U.S. theatrical release on Feb. 19. Variety has an exclusive first look at […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Bola_Feature_01277F.jpeg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-15T06:56:12.076138+06:00",
-      "last_seen": "2026-12-15T06:56:12.076157+06:00",
-      "importance_score": 85,
-      "priority_type": "Theatrical Releases / Re-releases",
-      "priority_tier": 1,
-      "priority_rank": 5,
-      "sector": "Hollywood",
-      "rank_reason": "Official confirmation of theatrical and Apple TV release dates in Feb 2027 provides clear release information, strong audience anticipation and high platform/IP value.",
-      "last_ranked_at": "2026-12-15T06:56:37.982842+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-15T06:57:45.990963+06:00"
-    },
-    "aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video": {
-      "title": "How to watch the ROSALÍA LUX TOUR concert film, coming to Amazon Music and Prime Video December 24",
-      "url": "https://www.aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video?utm_source=rss",
-      "canonical": "aboutamazon.com/news/entertainment/rosalia-lux-tour-film-amazon-music-prime-video",
-      "published_dt": "2026-12-14T17:55:29+06:00",
-      "published_date": "2026-12-14T17:55:29+06:00",
-      "source": "Prime Video / Amazon News",
-      "region": "Entertainment",
-      "excerpt": "The concert film, captured at her sold-out Miami show, arrives this holiday season on Amazon Music, Prime Video, and Twitch.",
-      "image": "https://assets.aboutamazon.com/dims4/default/304a044/2147483647/strip/true/crop/1920x1080+0+0/resize/767x431!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F27%2Fcb%2F0286e49a49d991f6b15e361b3d02%2Frosalia-key-art-press.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-15T06:56:27.682659+06:00",
-      "last_seen": "2026-12-15T06:56:27.682677+06:00",
-      "importance_score": 83,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "International",
-      "rank_reason": "Official Amazon announcement of concert‑film release on Dec 24 2026 across Amazon Music, Prime Video and Twitch gives a concrete release window and strong platform strength.",
-      "last_ranked_at": "2026-12-15T06:56:37.982470+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-15T06:57:40.065493+06:00"
-    },
     "deadline.com/2026/12/million-dollar-nannies-renewed-season-2-freeform-hulu-1237250953": {
       "title": "‘Million Dollar Nannies’ Renewed For Season 2 At Freeform & Hulu",
       "url": "https://deadline.com/2026/12/million-dollar-nannies-renewed-season-2-freeform-hulu-1237250953/",
@@ -1170,13 +984,13 @@
       "status": "pending",
       "first_seen": "2026-12-18T19:41:35.368255+06:00",
       "last_seen": "2026-12-18T19:41:35.368272+06:00",
-      "importance_score": 15,
+      "importance_score": 72,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "International",
-      "rank_reason": "General newsletter recap, no release info; lowest score.",
-      "last_ranked_at": "2026-12-19T00:43:33.687058+06:00",
+      "rank_reason": "The newsletter contains no concrete release announcement; it is a summary of industry items, so the score stays below the publishable threshold.",
+      "last_ranked_at": "2026-12-19T11:58:48.738451+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/shiver-vertical-sharknado-the-asylum-1237254180": {
@@ -1194,13 +1008,13 @@
       "status": "pending",
       "first_seen": "2026-12-18T19:41:35.503624+06:00",
       "last_seen": "2026-12-18T19:41:35.503643+06:00",
-      "importance_score": 29,
+      "importance_score": 72,
       "priority_type": "OTT Platform Acquisition / Streaming Rights",
       "priority_tier": 2,
       "priority_rank": 8,
       "sector": "International",
-      "rank_reason": "Licensing agreement, no specific release date; kept below 80.",
-      "last_ranked_at": "2026-12-19T00:43:33.687338+06:00",
+      "rank_reason": "Announces a vertical‑streaming licensing agreement but no specific title release date or platform window, keeping the total score below 80.",
+      "last_ranked_at": "2026-12-19T11:58:48.740285+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/global/cassian-bilton-directorial-debut-the-missing-piece-1236978693": {
@@ -1218,13 +1032,13 @@
       "status": "pending",
       "first_seen": "2026-12-18T19:41:36.211351+06:00",
       "last_seen": "2026-12-18T19:41:36.211371+06:00",
-      "importance_score": 27,
+      "importance_score": 72,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Announcement of a project without confirmed release window; low score.",
-      "last_ranked_at": "2026-12-19T00:43:33.686552+06:00",
+      "sector": "International",
+      "rank_reason": "Announces a new film project without a confirmed release window, so the score remains under the publishable threshold.",
+      "last_ranked_at": "2026-12-19T11:58:48.738569+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/global/imelda-staunton-james-norton-hugh-bonneville-dog-person-1236978312": {
@@ -1242,13 +1056,13 @@
       "status": "pending",
       "first_seen": "2026-12-18T19:41:36.391610+06:00",
       "last_seen": "2026-12-18T19:41:36.391626+06:00",
-      "importance_score": 27,
+      "importance_score": 72,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Casting news, no release date; score stays under 80.",
-      "last_ranked_at": "2026-12-19T00:43:33.686659+06:00",
+      "sector": "International",
+      "rank_reason": "Provides casting news for an upcoming film but lacks a release date or platform detail, keeping the total below 80.",
+      "last_ranked_at": "2026-12-19T11:58:48.738710+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663": {
@@ -1266,13 +1080,13 @@
       "status": "pending",
       "first_seen": "2026-12-18T19:41:36.777041+06:00",
       "last_seen": "2026-12-18T19:41:36.777060+06:00",
-      "importance_score": 25,
+      "importance_score": 72,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "International",
-      "rank_reason": "Business data piece, not a release announcement; low total score.",
-      "last_ranked_at": "2026-12-19T00:43:33.686858+06:00",
+      "rank_reason": "Reports financial figures for anime on Netflix without any specific release information, thus the score stays under the publishable limit.",
+      "last_ranked_at": "2026-12-19T11:58:48.738840+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/news/asian-streamer-viu-2000-hours-microdramas-2027-1236978658": {
@@ -1290,13 +1104,13 @@
       "status": "pending",
       "first_seen": "2026-12-18T19:41:36.855426+06:00",
       "last_seen": "2026-12-18T19:41:36.855444+06:00",
-      "importance_score": 23,
+      "importance_score": 0,
       "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
       "priority_rank": 3,
-      "sector": "Indian",
-      "rank_reason": "Content slate announcement without specific release dates; kept below 80.",
-      "last_ranked_at": "2026-12-19T00:43:33.685271+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-19T11:58:48.738058+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/mark-anthony-green-directing-saraghina-orion-pictures-1237253388": {
@@ -1314,13 +1128,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T00:41:08.453408+06:00",
       "last_seen": "2026-12-19T00:41:08.453428+06:00",
-      "importance_score": 40,
+      "importance_score": 52,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "Development news without confirmed release date; low overall score.",
-      "last_ranked_at": "2026-12-19T00:43:33.685832+06:00",
+      "rank_reason": "Development news without a confirmed release window; score remains below 80.",
+      "last_ranked_at": "2026-12-19T11:58:48.739663+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/docn-roll-film-festival-la-event-mac-demarco-jason-molina-1237254411": {
@@ -1338,13 +1152,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T00:41:08.703284+06:00",
       "last_seen": "2026-12-19T00:41:08.703304+06:00",
-      "importance_score": 36,
+      "importance_score": 52,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Festival launch announcement, not a specific title release; low total score.",
-      "last_ranked_at": "2026-12-19T00:43:33.685931+06:00",
+      "sector": "Hollywood",
+      "rank_reason": "Announces festival event, not a media release; score stays below threshold.",
+      "last_ranked_at": "2026-12-19T11:58:48.739789+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/mickeys-home-alone-holiday-special-abc-1237254348": {
@@ -1359,17 +1173,18 @@
       "image": "https://deadline.com/wp-content/uploads/2026/12/Mickeys-Home-alone1-copy.jpg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-19T00:41:08.787117+06:00",
       "last_seen": "2026-12-19T00:41:08.787135+06:00",
-      "importance_score": 63,
+      "importance_score": 86,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
       "sector": "Hollywood",
-      "rank_reason": "Confirms broadcast date and network for a holiday special; qualifies as a release but limited to broadcast, so score stays below 80.",
-      "last_ranked_at": "2026-12-19T00:43:33.685405+06:00",
-      "learning_pattern": ""
+      "rank_reason": "Confirms TV broadcast premiere on ABC on Dec 24 2026 with additional airings, providing a clear release date and platform.",
+      "last_ranked_at": "2026-12-19T11:58:48.738307+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-19T12:06:54.772202+06:00"
     },
     "deadline.com/2026/12/mike-flanagan-horror-rot-adds-moises-arias-gil-bellows-1237254177": {
       "title": "Mike Flanagan-Produced Horror ‘Rot’ Adds Moisés Arias, Gil Bellows, Madeleine Arthur & Cassandra Naud",
@@ -1386,13 +1201,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T00:41:08.925453+06:00",
       "last_seen": "2026-12-19T00:41:08.925473+06:00",
-      "importance_score": 30,
+      "importance_score": 52,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "Casting news for an upcoming film, lacking release schedule; low total.",
-      "last_ranked_at": "2026-12-19T00:43:33.686360+06:00",
+      "rank_reason": "Casting news without a confirmed release window; low score.",
+      "last_ranked_at": "2026-12-19T11:58:48.740041+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/news/the-gilded-age-1880s-tv-shows-east-of-eden-1236972920": {
@@ -1410,13 +1225,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T00:41:09.169654+06:00",
       "last_seen": "2026-12-19T00:41:09.169672+06:00",
-      "importance_score": 43,
+      "importance_score": 52,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "Article discusses cultural relevance, not a new release; scores keep total under 80.",
-      "last_ranked_at": "2026-12-19T00:43:33.685731+06:00",
+      "rank_reason": "Discusses cultural impact without a new release announcement; low score.",
+      "last_ranked_at": "2026-12-19T11:58:48.739530+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/news/the-masked-singer-season-15-reveals-baywatch-night-costumes-1236978169": {
@@ -1434,13 +1249,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T00:41:09.594131+06:00",
       "last_seen": "2026-12-19T00:41:09.594150+06:00",
-      "importance_score": 36,
+      "importance_score": 52,
       "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
       "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Teaser and theme night announcement, no release window; score stays below 80.",
-      "last_ranked_at": "2026-12-19T00:43:33.685127+06:00",
+      "rank_reason": "Teaser for upcoming season but no release date; low publishable score.",
+      "last_ranked_at": "2026-12-19T11:58:48.737916+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/features/the-wire-reunion-corner-boys-interview-1236974060": {
@@ -1458,13 +1273,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T00:41:09.795627+06:00",
       "last_seen": "2026-12-19T00:41:09.795647+06:00",
-      "importance_score": 31,
+      "importance_score": 52,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "Feature article about past series, no new release; low score.",
-      "last_ranked_at": "2026-12-19T00:43:33.686036+06:00",
+      "rank_reason": "Reunion piece without a new release; low score.",
+      "last_ranked_at": "2026-12-19T11:58:48.739925+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/global/caa-sales-teorema-his-three-daughters-producers-diaz-jacobs-1236976044": {
@@ -1482,13 +1297,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T00:41:09.934387+06:00",
       "last_seen": "2026-12-19T00:41:09.934406+06:00",
-      "importance_score": 32,
+      "importance_score": 52,
       "priority_type": "OTT Platform Acquisition / Streaming Rights",
       "priority_tier": 2,
       "priority_rank": 8,
-      "sector": "International",
-      "rank_reason": "Rights acquisition news, no release date; score remains under 80.",
-      "last_ranked_at": "2026-12-19T00:43:33.687226+06:00",
+      "sector": "Hollywood",
+      "rank_reason": "Sales‑rights acquisition news, no release date; score remains below publishable threshold.",
+      "last_ranked_at": "2026-12-19T11:58:48.740401+06:00",
       "learning_pattern": ""
     },
     "aboutamazon.com/news/entertainment/blame-it-on-rome-prime-video": {
@@ -1515,6 +1330,175 @@
       "last_ranked_at": "2026-12-19T00:43:33.685499+06:00",
       "learning_pattern": "",
       "posted_at": "2026-12-19T00:54:31.603618+06:00"
+    },
+    "deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770": {
+      "title": "‘The Circle’ Season 8 Crowns Winner On Hulu",
+      "url": "https://deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770/",
+      "canonical": "deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770",
+      "published_dt": "2026-12-19T08:15:48+06:00",
+      "published_date": "2026-12-19T08:15:48+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "SPOILER ALERT: This post contains details on The Circle Season 8 finale, which streamed on Friday, December 18. Hulu’s first season of The Circle (Season 8 overall) has ended, and a winner has been crowned. The competition hosted by Tinx had 15 contestants, a mix of celebrities and civilians, vying for the cash prize of […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/the-circle-season-8-finalists-hulu.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-19T11:58:16.449260+06:00",
+      "last_seen": "2026-12-19T11:58:16.449275+06:00",
+      "importance_score": 86,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
+      "sector": "Hollywood",
+      "rank_reason": "Specifies that the Season 8 finale streamed on Dec 18 2026, giving a concrete release date and platform.",
+      "last_ranked_at": "2026-12-19T11:58:48.738193+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839": {
+      "title": "Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show",
+      "url": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
+      "canonical": "deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839",
+      "published_dt": "2026-12-19T07:55:08+06:00",
+      "published_date": "2026-12-19T07:55:08+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Skydance and Xbox have struck a deal for screen adaptations of top game franchises Halo and Warcraft. The Warcraft series will be executive produced by Kilter Films’ Jonathan Nolan, Lisa Joy and Athena Wickham, executive producers on another video game-based series, Prime Video’s Fallout. Halo, previously turned into a TV series by Showtime/Paramount+, will now […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Halo-Warcraft-2-shot.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-19T11:58:16.812002+06:00",
+      "last_seen": "2026-12-19T11:58:16.812018+06:00",
+      "importance_score": 52,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Reports a development deal but does not announce a release date or window, so score stays below publishable threshold.",
+      "last_ranked_at": "2026-12-19T11:58:48.738974+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739": {
+      "title": "Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?”",
+      "url": "https://deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739/",
+      "canonical": "deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739",
+      "published_dt": "2026-12-19T04:40:46+06:00",
+      "published_date": "2026-12-19T04:40:46+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Samuel L. Jackson is questioning Marvel for not including Nick Fury in the Avengers movies. With Avengers: Doomsday finally in theaters, the Frisco King star doesn’t understand why his character didn’t appear in Endgame. “S***, I wasn’t in the last one,” the actor told Entertainment Weekly while promoting his Paramount+ series. “Endgame, how the f*** […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/samuel-l-jackson-nick-fury-avengers.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-19T11:58:17.595580+06:00",
+      "last_seen": "2026-12-19T11:58:17.595597+06:00",
+      "importance_score": 52,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Press interview lacking a concrete release date; score remains below 80.",
+      "last_ranked_at": "2026-12-19T11:58:48.739255+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723": {
+      "title": "‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day",
+      "url": "https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/",
+      "canonical": "deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723",
+      "published_dt": "2026-12-19T04:07:57+06:00",
+      "published_date": "2026-12-19T04:07:57+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "EXCLUSIVE: Buddy and the gang are planning a big New Year’s party with an exclusive Shudder release, and you’re invited! The Roadside Attractions/Saban Films indie horror from co-writer/director Casper Kelly will make its streaming debut Jan. 1, 2027 on the platform, which has acquired the exclusive streaming rights following its Sundance 2026 premiere and a […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/MCDBUDD_RT001.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-19T11:58:17.707045+06:00",
+      "last_seen": "2026-12-19T11:58:17.707063+06:00",
+      "importance_score": 86,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "Announces exclusive streaming debut on Shudder on Jan. 1 2027, fulfilling a release date, platform and window.",
+      "last_ranked_at": "2026-12-19T11:58:48.737753+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-19T12:06:49.649515+06:00"
+    },
+    "deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862": {
+      "title": "‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes",
+      "url": "https://deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862/",
+      "canonical": "deadline.com/2026/12/the-debut-script-read-the-screenplay-jesse-eisenberg-1237253862",
+      "published_dt": "2026-12-19T03:15:00+06:00",
+      "published_date": "2026-12-19T03:15:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Deadline’s Read the Screenplay series spotlighting the year’s most talked-about scripts continues with The Debut, A24’s musical comedy from writer-director-actor Jesse Eisenberg starring Julianne Moore and Paul Giamatti. The film, which world premiered at the Telluride Film Festival, has been nominated for Best Screenplay and Best Picture – Musical or Comedy at the Golden Globes […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Debut.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-19T11:58:17.875690+06:00",
+      "last_seen": "2026-12-19T11:58:17.875706+06:00",
+      "importance_score": 52,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Highlights a screenplay but no release date; score stays below publishable threshold.",
+      "last_ranked_at": "2026-12-19T11:58:48.739386+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425": {
+      "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
+      "url": "https://variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425/",
+      "canonical": "variety.com/2026/film/news/samuel-l-jackson-marvel-avengers-doomsday-endgame-missing-nick-fury-1236979425",
+      "published_dt": "2026-12-19T05:11:35+06:00",
+      "published_date": "2026-12-19T05:11:35+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Samuel L. Jackson gave rise to the birth of the Avengers on the big screen when he made his Marvel debut as S.H.I.E.L.D. director Nick Fury in the credits scene of 2008’s “Iron Man,” where his character approaches Robert Downey Jr.’s Tony Stark to discuss the “Avengers Initiative.” But for as pivotal of a role […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDMARV_WD016.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-19T11:58:18.715261+06:00",
+      "last_seen": "2026-12-19T11:58:18.715280+06:00",
+      "importance_score": 52,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Interview content without a release announcement; therefore low publishable score.",
+      "last_ranked_at": "2026-12-19T11:58:48.739106+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925": {
+      "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+      "url": "https://variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925/",
+      "canonical": "variety.com/2026/tv/columns/beef-season-3-lee-sun-jin-x-men-script-1236978925",
+      "published_dt": "2026-12-19T04:24:35+06:00",
+      "published_date": "2026-12-19T04:24:35+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "“Beef” creator Lee Sung Jin says plans for Season 3 are underway. While Season 2 of the Netflix series heads into the Golden Globes with five nominations — the most of any TV show — expect news regarding a third season sooner rather than later. “There are some rumblings about Season 3 casting that will […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Golden-Eve-The-Golden-Globes-Honor-Melissa-McCarthy-Sylvester-Stallone-1000_d6bfe7.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-19T11:58:18.945941+06:00",
+      "last_seen": "2026-12-19T11:58:18.945958+06:00",
+      "importance_score": 52,
+      "priority_type": "Season Renewals / New Season Updates",
+      "priority_tier": 2,
+      "priority_rank": 7,
+      "sector": "International",
+      "rank_reason": "Mentions casting rumors without a confirmed release window; thus low score.",
+      "last_ranked_at": "2026-12-19T11:58:48.740169+06:00",
+      "learning_pattern": ""
     }
   },
   "events": {
@@ -2938,6 +2922,56 @@
       "selected_at": "2026-12-19T00:54:36.934858+06:00",
       "status": "published",
       "message_id": 1380
+    },
+    "exclusive_streaming_release": {
+      "event_id": "exclusive_streaming_release",
+      "canonical_url": "deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723",
+      "original_url": "https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Shudder",
+      "event_cluster_id": "evt_b80850e4f1",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Buddy",
+      "summary": "Indie horror ‘Buddy’ streams exclusively on Shudder starting Jan.",
+      "highlights": [
+        "Shudder acquired exclusive streaming rights after Sundance 2026 premiere",
+        "The film had a $27M theatrical run before streaming",
+        "Stars Keegan‑Michael Key as a murderous stuffed unicorn"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-19T04:07:57+06:00",
+      "selected_at": "2026-12-19T12:06:49.649636+06:00",
+      "status": "published",
+      "message_id": 1381
+    },
+    "network_broadcast_release": {
+      "event_id": "network_broadcast_release",
+      "canonical_url": "deadline.com/2026/12/mickeys-home-alone-holiday-special-abc-1237254348",
+      "original_url": "https://deadline.com/2026/12/mickeys-home-alone-holiday-special-abc-1237254348/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "ABC/Disney",
+      "event_cluster_id": "evt_2104c1a8b4",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Mickey’s Home Alone",
+      "summary": "Mickey’s Home Alone holiday special will debut on ABC on Christmas Eve.",
+      "highlights": [
+        "ABC primetime debut on Dec 24 at 8 p.m.",
+        "Also airing on Disney Jr., Disney Channel and Freeform",
+        "Top kids’ holiday special with 10.1 million viewers"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-18T23:10:02+06:00",
+      "selected_at": "2026-12-19T12:06:54.772236+06:00",
+      "status": "published",
+      "message_id": 1382
     }
   },
   "event_clusters": {
@@ -23053,11 +23087,45 @@
       "confidence": 0.6,
       "last_seen": "2026-12-19T00:43:33.781020+06:00",
       "headline": "Watch the teaser trailer for romantic comedy 'Blame it on Rome,' coming to Prime Video February 26"
+    },
+    "evt_b80850e4f1": {
+      "event_id": "evt_b80850e4f1",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-19T11:58:48.836152+06:00",
+      "headline": "‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day"
+    },
+    "evt_b5e11d1a75": {
+      "event_id": "evt_b5e11d1a75",
+      "topic": "New Season Releases",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-19T11:58:48.836165+06:00",
+      "headline": "‘The Circle’ Season 8 Crowns Winner On Hulu"
+    },
+    "evt_2104c1a8b4": {
+      "event_id": "evt_2104c1a8b4",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-19T11:58:48.836169+06:00",
+      "headline": "‘Mickey’s Home Alone’ Holiday Special To Air On ABC"
     }
   },
   "posted_event_ids": [
-    "evt_96d1cdf3f3",
-    "evt_703c8bfd17",
     "evt_f2cde5270a",
     "evt_093ea65036",
     "evt_53dacdb510",
@@ -23555,11 +23623,11 @@
     "evt_5d507d83d3",
     "evt_3cecad2361",
     "evt_a3881620cc",
-    "evt_fe3337d765"
+    "evt_fe3337d765",
+    "evt_b80850e4f1",
+    "evt_2104c1a8b4"
   ],
   "recent_titles": [
-    "harry potter and the cursed child",
-    "snl u k",
     "downstate",
     "imperium",
     "el gouna film festival",
@@ -23959,7 +24027,9 @@
     "in waves",
     "drag race philippines all stars",
     "blame it on rome",
-    "paradise"
+    "paradise",
+    "buddy",
+    "mickey s home alone"
   ],
   "work_memory": {
     "you can see everything": {
@@ -24332,24 +24402,6 @@
         "New Movie / Series Announcements": "2026-11-02T13:35:02.230458+06:00"
       },
       "last_published_at": "2026-11-02T13:35:02.230454+06:00"
-    },
-    "paramount skydance merger": {
-      "title": "Paramount Skydance merger",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-20T11:54:05.881864+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-20T11:54:05.881869+06:00"
-      },
-      "last_published_at": "2026-09-20T11:54:05.881867+06:00"
-    },
-    "sett": {
-      "title": "SETT",
-      "sector": "International",
-      "first_published_at": "2026-09-20T11:54:11.163825+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-20T11:54:11.163829+06:00"
-      },
-      "last_published_at": "2026-09-20T11:54:11.163827+06:00"
     },
     "the other bennet sister": {
       "title": "The Other Bennet Sister",
@@ -30794,31 +30846,27 @@
         "Release Date Confirmations": "2026-12-19T00:54:36.934900+06:00"
       },
       "last_published_at": "2026-12-19T00:54:36.934897+06:00"
+    },
+    "buddy": {
+      "title": "Buddy",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-19T12:06:49.649672+06:00",
+      "published_events": {
+        "OTT / Streaming Availability": "2026-12-19T12:06:49.649678+06:00"
+      },
+      "last_published_at": "2026-12-19T12:06:49.649676+06:00"
+    },
+    "mickey s home alone": {
+      "title": "Mickey’s Home Alone",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-19T12:06:54.772289+06:00",
+      "published_events": {
+        "Release Date Confirmations": "2026-12-19T12:06:54.772297+06:00"
+      },
+      "last_published_at": "2026-12-19T12:06:54.772293+06:00"
     }
   },
   "publication_fingerprints": [
-    {
-      "fingerprint": "musk|Trailer Releases|bleecker street has for alex gibney highly anticipated documentary and not flattering portrait the spacex tesla starlink honcho and owner yes the begins with voices some people heaping praise elon one idolator roaring the greatest capitalist history but those encomiums alex gibney documentary teases harsh portrait elon bleecker street venice festival set for oct with hbo hbo max later hbo max",
-      "work_key": "musk",
-      "priority_type": "Trailer Releases",
-      "headline": "Musk",
-      "event_text": "Musk Bleecker Street has released a teaser-trailer for Alex Gibney’s highly anticipated documentary Musk, and it’s not a flattering portrait of the SpaceX, Tesla, Starlink honcho and X owner. Yes, the teaser begins with voices of some people heaping praise on Elon Musk – one idolator roaring he’s “the greatest capitalist in history!” But those encomiums […] Alex Gibney’s new documentary teases a harsh portrait of Elon Musk. Teaser trailer released by Bleecker Street Premieres at Venice Film Festival Theatrical release set for Oct 16 with HBO/HBO Max streaming later HBO Max",
-      "core": "bleecker street has for alex gibney highly anticipated documentary and not flattering portrait the spacex tesla starlink honcho and owner yes the begins with voices some people heaping praise elon one idolator roaring the greatest capitalist history but those encomiums alex gibney documentary teases harsh portrait elon bleecker street venice festival set for oct with hbo hbo max later hbo max",
-      "event_key": "Musk_Teaser_Trailer",
-      "canonical": "deadline.com/2026/09/musk-documentary-teaser-trailer-1237070036",
-      "published_at": "2026-09-09T00:40:43.178976+06:00"
-    },
-    {
-      "fingerprint": "dexter resurrection|Release Date Confirmations|making its bloody return friday oct paramount second showing between getting eye exam and sharpening weapons back and sharper than ever per the longline for caught between two killers one notorious and the other terrorizing york will october paramount shows between eye exam and sharpening weapons includes dan stevens the york ripper and brian cox the five borough killer debuted with million multiplatform viewers its week paramount oct 2026",
-      "work_key": "dexter resurrection",
-      "priority_type": "Release Date Confirmations",
-      "headline": "Dexter: Resurrection",
-      "event_text": "Dexter: Resurrection “Dexter: Resurrection” is making its bloody return on Friday, Oct. 30.  Paramount+ released a 40-second teaser showing Dexter in between getting an eye exam and sharpening weapons: “He’s back and sharper than ever.” Per the official longline for Season 2, Dexter is “caught between two killers – one notorious and the other terrorizing New York […] Season 2 of Dexter: Resurrection will premiere on October 30 on Paramount+. Teaser shows Dexter between an eye exam and sharpening weapons New cast includes Dan Stevens as the New York Ripper and Brian Cox as the Five Borough Killer Series debuted with 4.4 million multiplatform viewers in its first week Paramount+ Oct. 30, 2026",
-      "core": "making its bloody return friday oct paramount second showing between getting eye exam and sharpening weapons back and sharper than ever per the longline for caught between two killers one notorious and the other terrorizing york will october paramount shows between eye exam and sharpening weapons includes dan stevens the york ripper and brian cox the five borough killer debuted with million multiplatform viewers its week paramount oct 2026",
-      "event_key": "season_2_premiere_october_30",
-      "canonical": "variety.com/2026/tv/news/dexter-resurrection-season-2-release-date-1236851973",
-      "published_at": "2026-09-09T00:40:48.503586+06:00"
-    },
     {
       "fingerprint": "copperhead|Cast / Character Announcements|exclusive leila george the australian american known for turns the likes disclaimer and love story set for lead role opposite miles teller the thriller from black label media that shoots this month details the part are being kept under though sources said the character name leah george stacked leila george miles teller the black label thriller george lead opposite teller supporting includes jason momoa tenoch huerta adria arjona kiefer sutherland directed john swab sales tiff",
       "work_key": "copperhead",
@@ -41796,6 +41844,28 @@
       "event_key": "Paradise_S3_Release",
       "canonical": "deadline.com/2026/12/paradise-release-date-final-season-3-1237253384",
       "published_at": "2026-12-19T00:54:36.935132+06:00"
+    },
+    {
+      "fingerprint": "buddy|OTT / Streaming Availability|exclusive and the gang are planning big year party with exclusive shudder and you invited the roadside attractions saban films indie horror from writer casper kelly will make its debut jan 2027 the platform which has the exclusive following its sundance 2026 and indie horror streams exclusively shudder starting jan shudder exclusive after sundance 2026 the had 27m run before stars keegan michael key murderous stuffed unicorn shudder january 2027",
+      "work_key": "buddy",
+      "priority_type": "OTT / Streaming Availability",
+      "headline": "Buddy",
+      "event_text": "Buddy EXCLUSIVE: Buddy and the gang are planning a big New Year’s party with an exclusive Shudder release, and you’re invited! The Roadside Attractions/Saban Films indie horror from co-writer/director Casper Kelly will make its streaming debut Jan. 1, 2027 on the platform, which has acquired the exclusive streaming rights following its Sundance 2026 premiere and a […] Indie horror ‘Buddy’ streams exclusively on Shudder starting Jan. Shudder acquired exclusive streaming rights after Sundance 2026 premiere The film had a $27M theatrical run before streaming Stars Keegan‑Michael Key as a murderous stuffed unicorn Shudder January 1, 2027",
+      "core": "exclusive and the gang are planning big year party with exclusive shudder and you invited the roadside attractions saban films indie horror from writer casper kelly will make its debut jan 2027 the platform which has the exclusive following its sundance 2026 and indie horror streams exclusively shudder starting jan shudder exclusive after sundance 2026 the had 27m run before stars keegan michael key murderous stuffed unicorn shudder january 2027",
+      "event_key": "exclusive_streaming_release",
+      "canonical": "deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723",
+      "published_at": "2026-12-19T12:06:49.649941+06:00"
+    },
+    {
+      "fingerprint": "mickey s home alone|Release Date Confirmations|holiday special currently disney will make its primetime network debut abc christmas eve thursday december will followed the wonderful world disney the special also will have additional airings disney disney channel and freeform holiday special will debut abc christmas eve abc primetime debut dec also airing disney disney channel and freeform top kids holiday special with million viewers abc december 2026",
+      "work_key": "mickey s home alone",
+      "priority_type": "Release Date Confirmations",
+      "headline": "Mickey’s Home Alone",
+      "event_text": "Mickey’s Home Alone Mickey’s Home Alone holiday special, currently streaming on Disney+, will make its primetime network debut on ABC, on Christmas Eve, Thursday, December 24 at 8 p.m. It will be followed by The Wonderful World of Disney: Home Alone. The special also will have additional airings on Disney Jr., Disney Channel and Freeform. Mickey’s Home Alone […] Mickey’s Home Alone holiday special will debut on ABC on Christmas Eve. ABC primetime debut on Dec 24 at 8 p.m. Also airing on Disney Jr., Disney Channel and Freeform Top kids’ holiday special with 10.1 million viewers ABC December 24, 2026",
+      "core": "holiday special currently disney will make its primetime network debut abc christmas eve thursday december will followed the wonderful world disney the special also will have additional airings disney disney channel and freeform holiday special will debut abc christmas eve abc primetime debut dec also airing disney disney channel and freeform top kids holiday special with million viewers abc december 2026",
+      "event_key": "network_broadcast_release",
+      "canonical": "deadline.com/2026/12/mickeys-home-alone-holiday-special-abc-1237254348",
+      "published_at": "2026-12-19T12:06:54.772760+06:00"
     }
   ],
   "fresh_start_at": "2026-09-07T13:58:06.173598+06:00",
@@ -41961,198 +42031,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "'TOO HOT TO HANDLE: Italia': Season 2 Premieres January 1, Only on Netflix Featuring Selvaggia Lucarelli -  About Netflix",
-      "score": 84,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "about.netflix.com",
-      "seen_at": "2026-12-01T23:08:21.318878+06:00"
-    },
-    {
-      "title": "'The Studio' Season 2 Gets Release Date, Teaser Confirms Emma Stone",
-      "score": 76,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-12-01T23:08:21.319100+06:00"
-    },
-    {
-      "title": "'The Studio' Gets Season 2 Release Date; Emma Stone Among Guest Stars",
-      "score": 76,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-01T23:08:21.319301+06:00"
-    },
-    {
-      "title": "‘Bad Monkey’ Renewed for Season 3 at Apple TV Ahead of Season 2 Premiere",
-      "score": 40,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-12-01T23:08:21.319392+06:00"
-    },
-    {
-      "title": "‘Percy Jackson And The Olympians’ Returns For Season 3 With 13M Hours Streamed In 10 Days",
-      "score": 39,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-01T23:08:21.319485+06:00"
-    },
-    {
-      "title": "‘Demon Slayer,’ ‘Cyberpunk: Edgerunners 2’ Top Netflix’s New Monthly Anime Chart as ‘Home of Anime’ Hub Launches",
-      "score": 41,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Variety",
-      "seen_at": "2026-12-01T23:08:21.319593+06:00"
-    },
-    {
-      "title": "Disney+ Launches Full Hulu Integration, Including Access to 100-Plus Live TV Channels",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Variety",
-      "seen_at": "2026-12-01T23:08:21.319683+06:00"
-    },
-    {
-      "title": "No Little Jokes About Michelangelo’s David: Italian Court Fines Netflix, Italian Producers Of Ryan Reynolds’ ‘6 Underground’ For Mocking Man",
-      "score": 25,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-12-01T23:08:21.319786+06:00"
-    },
-    {
-      "title": "‘Jumbo’ Studio Founder Angga Dwimas Sasongko Warns of ‘Very Bad Signal’ as Indonesian Film Stocks Trail 38% Market Slide: ‘There Is No Silve",
-      "score": 20,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-03T04:29:38.859313+06:00"
-    },
-    {
-      "title": "‘White Lotus’ Stars Aimee Lou Wood and Leslie Bibb Reunite for ‘Four Dogs and a Bone’ London Revival, Jonny Lee Miller Also Joins Cast (EXCL",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-03T04:29:38.859452+06:00"
-    },
-    {
-      "title": "‘Sunshine Girls’ Season 1 Part 1 Trailer Sees Alma Marian’s Olivia Adjust To Los Angeles Transplant Life, New School And Shenanigans With Fr",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Deadline",
-      "seen_at": "2026-12-03T04:29:38.859584+06:00"
-    },
-    {
-      "title": "No Little Jokes About Michelangelo’s David: Italian Court Fines Netflix, Italian Producers Of Ryan Reynolds’ ‘6 Underground’ For Mocking Man",
-      "score": 25,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-12-03T04:29:38.859709+06:00"
-    },
-    {
-      "title": "Jack Lowden on Playing ‘Sex Symbol’ Mr. Darcy in Netflix’s ‘Pride and Prejudice’ and the Email Colin Firth and Matthew Macfadyen Sent Him: T",
-      "score": 63,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-03T04:29:38.859855+06:00"
-    },
-    {
-      "title": "OTT Releases This Week: ఈ వారం ఓటీటీల్లో బోలెడంత వినోదం.. సూర్య 'సీన్' నుంచి నివేదా శ్రీమతి వరకు! | OTT Releases This Week: Suriya's Scene, ",
-      "score": 42,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "telugu.filmibeat.com",
-      "seen_at": "2026-12-03T04:29:38.859951+06:00"
-    },
-    {
-      "title": "Na Hong Jin's 'Hope' Heads to Netflix on December 9 - MyDramaList News",
-      "score": 64,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "news.mydramalist.com",
-      "seen_at": "2026-12-03T04:30:27.654169+06:00"
-    },
-    {
-      "title": "Rian Johnson Says Movie Theaters Are His ‘Priority’ After ‘Knives Out’ Netflix Deal: ‘Dumb’ Instagram Clips Have ‘Cheapened’ the Home-Viewin",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "",
-      "source": "Variety",
-      "seen_at": "2026-12-03T04:30:27.654323+06:00"
-    },
-    {
-      "title": "‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "",
-      "source": "Deadline",
-      "seen_at": "2026-12-03T04:30:27.654458+06:00"
-    },
-    {
-      "title": "Pijama, the TVOD Platform of the Larraín Brothers’ Fábula, Cuts Deal With FiGa Films (EXCLUSIVE)",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "",
-      "source": "Variety",
-      "seen_at": "2026-12-03T04:30:27.654593+06:00"
-    },
-    {
-      "title": "Michael De Luca and Pam Abdy Ride Again: How Netflix Brought Ousted Warner Bros. Chiefs Into the Algorithm",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "",
-      "source": "Variety",
-      "seen_at": "2026-12-03T04:30:27.654729+06:00"
-    },
-    {
-      "title": "Tinx Makes The Leap To TV — And Brings Her Online Audience With Her — As Host Of Hulu’s ‘The Circle’",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "",
-      "source": "Deadline",
-      "seen_at": "2026-12-03T04:30:27.654878+06:00"
-    },
-    {
-      "title": "Mookuthi Amman 2 OTT Release Date: Nayanthara’s Fantasy Film to Stream on JioHotstar on This Date | Entertainment News",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "",
-      "source": "Gadgets 360",
-      "seen_at": "2026-12-03T04:30:27.654951+06:00"
-    },
-    {
-      "title": "CJ ENM Eyes Mainstream North America, FAST Growth and Tving Hubs",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "",
-      "source": "Variety",
-      "seen_at": "2026-12-03T04:30:27.655255+06:00"
-    },
-    {
-      "title": "THE ONE PIECE Netflix Anime Series Release Date, Trailer, Voice Cast, Plot, Runtime - Netflix Tudum",
-      "score": 89,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Netflix Tudum",
-      "seen_at": "2026-12-03T04:30:27.655576+06:00"
-    },
-    {
-      "title": "'The One Piece' Netflix Anime Remake Sets Netflix Release Date; Trailer",
-      "score": 82,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-03T04:30:27.655910+06:00"
-    },
     {
       "title": "Sakamoto Days Season 2 Release Date, Trailer, Photos, Plot Revealed - Netflix Tudum",
       "score": 80,
@@ -45960,18 +45838,210 @@
       "priority_type": "OTT Platform Acquisition / Streaming Rights",
       "source": "Deadline",
       "seen_at": "2026-12-19T00:43:33.689557+06:00"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownershi",
+      "score": 66,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:16.241216+06:00"
+    },
+    {
+      "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State",
+      "score": 71,
+      "pattern": "",
+      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:16.241361+06:00"
+    },
+    {
+      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weapon",
+      "score": 31,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:16.241507+06:00"
+    },
+    {
+      "title": "‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day",
+      "score": 86,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.740665+06:00"
+    },
+    {
+      "title": "‘The Masked Singer’ Reveals ‘Baywatch’ Night, New Season 15 Costumes and First Celebrity Clue (EXCLUSIVE)",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.740797+06:00"
+    },
+    {
+      "title": "Asian Streamer Viu Lines Up 2,000-Plus Hours of Microdramas and Mid-Form Series for 2027",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.740925+06:00"
+    },
+    {
+      "title": "‘The Circle’ Season 8 Crowns Winner On Hulu",
+      "score": 86,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.741032+06:00"
+    },
+    {
+      "title": "‘Mickey’s Home Alone’ Holiday Special To Air On ABC",
+      "score": 86,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.741144+06:00"
+    },
+    {
+      "title": "International Insider: Potter Mania; Oscar Shortlists; BBC Funding Deal",
+      "score": 72,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.741253+06:00"
+    },
+    {
+      "title": "‘Foundation’ Star Cassian Bilton Sets Directorial Debut ‘The Missing Piece,’ Starring Honor Swinton Byrne and Mila Jankovic (EXCLUSIVE)",
+      "score": 72,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.741390+06:00"
+    },
+    {
+      "title": "Imelda Staunton Joins Tanya Reynolds, James Norton and Hugh Bonneville in ‘Dog Person’ (EXCLUSIVE)",
+      "score": 72,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.741528+06:00"
+    },
+    {
+      "title": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
+      "score": 72,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.741705+06:00"
+    },
+    {
+      "title": "Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.741840+06:00"
+    },
+    {
+      "title": "Samuel L. Jackson Grills Marvel After Nick Fury Misses Out on ‘Avengers: Doomsday,’ ‘Endgame’ and More: ‘How the F— Did I Miss That?’",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.741988+06:00"
+    },
+    {
+      "title": "Samuel L. Jackson Questions Nick Fury’s Absence From ‘Avengers’: “How The F*** Did I Miss That?”",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.742117+06:00"
+    },
+    {
+      "title": "‘The Debut’: Read The Screenplay By Jesse Eisenberg That Takes Method Acting To Comical Extremes",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.742245+06:00"
+    },
+    {
+      "title": "‘The Gilded Age’ Helped Open TV Viewers’ Minds to the 1880s. Now the Era Has Never Been More Popular",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.742374+06:00"
+    },
+    {
+      "title": "Mark Anthony Green To Write & Direct Climbing Drama ‘Saraghina’ For Amazon MGM’s Orion Pictures",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.742523+06:00"
+    },
+    {
+      "title": "Doc’n Roll Film Festival Launches Inaugural L.A. Event With Mac DeMarco, Jason Molina & Reagan Youth Premieres",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.742660+06:00"
+    },
+    {
+      "title": "Twenty Years Later, the Corner Boys of ‘The Wire’ Return Home",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.742775+06:00"
+    },
+    {
+      "title": "Mike Flanagan-Produced Horror ‘Rot’ Adds Moisés Arias, Gil Bellows, Madeleine Arthur & Cassandra Naud",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.742901+06:00"
+    },
+    {
+      "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.743015+06:00"
+    },
+    {
+      "title": "Shiver Vertical Locks Licensing Deal With ‘Sharknado’ Studio The Asylum",
+      "score": 72,
+      "pattern": "",
+      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "source": "Deadline",
+      "seen_at": "2026-12-19T11:58:48.743129+06:00"
+    },
+    {
+      "title": "CAA Nabs Sales Rights ‘Los Santos,’ From Michel Franco’s Teorema and ‘His Three Daughters’ Producers (EXCLUSIVE)",
+      "score": 52,
+      "pattern": "",
+      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "source": "Variety",
+      "seen_at": "2026-12-19T11:58:48.743262+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 57,
-    "pre_cerebras_rejected": 33661,
-    "hard_rejected": 12062,
-    "duplicate_rejected": 243,
-    "learned_rejected": 21356,
-    "passed_to_cerebras": 5029,
-    "cerebras_ranked": 11600,
-    "published": 1041,
-    "estimated_candidates_avoided": 33661
+    "raw_discovered": 56,
+    "pre_cerebras_rejected": 33774,
+    "hard_rejected": 12106,
+    "duplicate_rejected": 244,
+    "learned_rejected": 21424,
+    "passed_to_cerebras": 5036,
+    "cerebras_ranked": 11621,
+    "published": 1043,
+    "estimated_candidates_avoided": 33774
   },
   "source_quality": {
     "collider.com": {
@@ -46003,11 +46073,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5335,
-      "low_score_count": 4321,
-      "total_score": 269587,
-      "avg_score": 50.5,
-      "last_seen": "2026-12-19T00:43:33.689707+06:00"
+      "observations": 5346,
+      "low_score_count": 4329,
+      "total_score": 270301,
+      "avg_score": 50.6,
+      "last_seen": "2026-12-19T11:58:48.743442+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -46024,11 +46094,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5571,
-      "low_score_count": 4606,
-      "total_score": 265016,
+      "observations": 5581,
+      "low_score_count": 4616,
+      "total_score": 265544,
       "avg_score": 47.6,
-      "last_seen": "2026-12-19T00:43:33.689702+06:00"
+      "last_seen": "2026-12-19T11:58:48.743449+06:00"
     },
     "indiewire.com": {
       "observations": 10,
@@ -46152,7 +46222,7 @@
   },
   "category_coverage": {
     "Major Film Announcements": "2026-11-06T22:18:20.099531+06:00",
-    "Release Dates": "2026-12-19T00:54:36.935150+06:00",
+    "Release Dates": "2026-12-19T12:06:54.772783+06:00",
     "Studio Business": "2026-10-24T20:35:57.113797+06:00",
     "Streaming Platform News": "2026-11-06T22:17:44.559012+06:00",
     "Franchises and IP": "2026-11-06T22:17:34.555229+06:00",
