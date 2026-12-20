@@ -1,296 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"16e78b794fcc6785c3b37845f7162c7b\"",
-      "last_modified": "Sat, 19 Dec 2026 20:03:40 GMT",
-      "last_checked": "2026-12-20T02:04:56.160047+06:00",
+      "etag": "W/\"775e58d662653b170555063d2ceb2f05\"",
+      "last_modified": "Sun, 20 Dec 2026 05:36:52 GMT",
+      "last_checked": "2026-12-20T11:57:10.000058+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"f9345bd6955956a15b32c6cf7a795f0f\"",
-      "last_modified": "Sat, 19 Dec 2026 19:00:40 GMT",
-      "last_checked": "2026-12-20T02:04:57.594368+06:00",
+      "etag": "W/\"2ffc52473882308deb4695be9aaae5e8\"",
+      "last_modified": "Sun, 20 Dec 2026 05:54:29 GMT",
+      "last_checked": "2026-12-20T11:57:11.177521+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"98651f8972ff0e66d953fc1e6af85f64\"",
-      "last_modified": "Sat, 19 Dec 2026 19:28:28 GMT",
-      "last_checked": "2026-12-20T02:04:59.125917+06:00",
+      "etag": "W/\"7d150fc9637d23c50edb8091c17a2cce\"",
+      "last_modified": "Sun, 20 Dec 2026 05:53:46 GMT",
+      "last_checked": "2026-12-20T11:57:12.808134+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"738efa185aa529a65df8d7dc34d3c735\"",
-      "last_modified": "Sat, 19 Dec 2026 19:11:41 GMT",
-      "last_checked": "2026-12-20T02:05:00.228910+06:00",
+      "etag": "\"9a931d908564df4e71ce7536f322fff8\"",
+      "last_modified": "Sun, 20 Dec 2026 05:35:47 GMT",
+      "last_checked": "2026-12-20T11:57:14.149214+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"ff992945e60a3d439912d380022646c2\"",
-      "last_modified": "Sat, 19 Dec 2026 19:21:49 GMT",
-      "last_checked": "2026-12-20T02:05:01.106714+06:00",
+      "etag": "W/\"1e58b8721d7a0e388890bfef19915aea\"",
+      "last_modified": "Sun, 20 Dec 2026 00:32:23 GMT",
+      "last_checked": "2026-12-20T11:57:15.016783+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T02:05:01.236921+06:00",
+      "last_checked": "2026-12-20T11:57:15.219884+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"0441ca58fef86c5dce0aac67e382b837\"",
-      "last_modified": "Sat, 19 Dec 2026 14:52:00 GMT",
-      "last_checked": "2026-12-20T02:05:02.180996+06:00",
+      "etag": "\"901d6edd8fd16842139ea3a02e22cfca\"",
+      "last_modified": "Sat, 19 Dec 2026 21:12:00 GMT",
+      "last_checked": "2026-12-20T11:57:16.446115+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-20T02:05:04.758463+06:00",
+      "last_checked": "2026-12-20T11:57:17.990570+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 19:57:39 GMT",
-      "last_checked": "2026-12-20T02:05:05.122815+06:00",
+      "last_modified": "Sun, 20 Dec 2026 05:57:18 GMT",
+      "last_checked": "2026-12-20T11:57:18.390471+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T02:05:05.929762+06:00",
+      "last_checked": "2026-12-20T11:57:19.207747+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"84d0c3fd4368ea20aed767980165fe53\"",
-      "last_modified": "Sat, 19 Dec 2026 16:43:10 GMT",
-      "last_checked": "2026-12-20T02:05:06.193012+06:00",
+      "etag": "\"d4e30f2542eff491c1e6c59e1c7a2e1f\"",
+      "last_modified": "Sun, 20 Dec 2026 05:35:51 GMT",
+      "last_checked": "2026-12-20T11:57:22.483114+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-20T02:05:07.672357+06:00",
-      "fail_count": 301,
+      "last_checked": "2026-12-20T11:57:23.814464+06:00",
+      "fail_count": 302,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"018b8fdb563c4ea71d4ae3cdb08e8dd5\"",
-      "last_modified": "Sat, 19 Dec 2026 19:47:47 GMT",
-      "last_checked": "2026-12-20T02:05:07.898785+06:00",
+      "etag": "W/\"a137bbfbc4aefc5af21e28c4762405df\"",
+      "last_modified": "Sun, 20 Dec 2026 05:20:58 GMT",
+      "last_checked": "2026-12-20T11:57:24.086312+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 18:46:43 GMT",
-      "last_checked": "2026-12-20T02:05:09.081285+06:00",
+      "last_modified": "Sat, 19 Dec 2026 22:31:50 GMT",
+      "last_checked": "2026-12-20T11:57:25.634775+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-20T02:05:10.105098+06:00",
-      "fail_count": 301,
+      "last_checked": "2026-12-20T11:57:26.677196+06:00",
+      "fail_count": 302,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-20T02:05:10.470637+06:00",
-      "fail_count": 301,
+      "last_checked": "2026-12-20T11:57:27.050662+06:00",
+      "fail_count": 302,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-20T02:05:10.977819+06:00",
-      "fail_count": 301,
+      "last_checked": "2026-12-20T11:57:27.527068+06:00",
+      "fail_count": 302,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T02:05:11.120314+06:00",
+      "last_checked": "2026-12-20T11:57:27.694450+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-20T02:05:11.255177+06:00",
-      "fail_count": 301,
+      "last_checked": "2026-12-20T11:57:28.114535+06:00",
+      "fail_count": 302,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T02:05:12.459073+06:00",
-      "fail_count": 9,
+      "last_checked": "2026-12-20T11:57:28.582754+06:00",
+      "fail_count": 10,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-20T02:05:12.887585+06:00",
-      "fail_count": 301,
+      "last_checked": "2026-12-20T11:57:28.991051+06:00",
+      "fail_count": 302,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-20T02:05:13.011987+06:00",
-      "fail_count": 301,
+      "last_checked": "2026-12-20T11:57:29.151834+06:00",
+      "fail_count": 302,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-20T02:05:13.506496+06:00",
-      "fail_count": 301,
+      "last_checked": "2026-12-20T11:57:29.709196+06:00",
+      "fail_count": 302,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/million-dollar-nannies-renewed-season-2-freeform-hulu-1237250953": {
-      "title": "‘Million Dollar Nannies’ Renewed For Season 2 At Freeform & Hulu",
-      "url": "https://deadline.com/2026/12/million-dollar-nannies-renewed-season-2-freeform-hulu-1237250953/",
-      "canonical": "deadline.com/2026/12/million-dollar-nannies-renewed-season-2-freeform-hulu-1237250953",
-      "published_dt": "2026-12-16T02:00:00+06:00",
-      "published_date": "2026-12-16T02:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "The Million Dollar Nannies are back after Disney renewed the reality series for a second season. Freeform and Hulu renewed the show, which follows a young group of elite nannies. It comes as the conversation around parenting and the rich and famous crescendos following Nicky Hilton’s recent headline-making admission that she was embarrassed her nanny […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/179539_0059_R1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T02:06:59.199543+06:00",
-      "last_seen": "2026-12-16T02:06:59.199563+06:00",
-      "importance_score": 43,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "Hollywood",
-      "rank_reason": "Renewal announcement lacks a release window or date, limiting its release‑only relevance.",
-      "last_ranked_at": "2026-12-16T18:09:42.345509+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/stillwater-cast-recurring-roles-1237250946": {
-      "title": "‘Stillwater’ Casts Robert Bailey Jr., Jayson Warner Smith & Terrence Mann In Recurring Roles",
-      "url": "https://deadline.com/2026/12/stillwater-cast-recurring-roles-1237250946/",
-      "canonical": "deadline.com/2026/12/stillwater-cast-recurring-roles-1237250946",
-      "published_dt": "2026-12-16T02:00:00+06:00",
-      "published_date": "2026-12-16T02:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Prime Video’s Stillwater has added Robert Bailey Jr. (For All Mankind, Pluribus), Jayson Warner Smith (The Walking Dead, Tulsa King), and Terrence Mann (Foundation, Best Medicine) in major recurring roles. The series, from Berlanti Productions, Warner Bros. Television and Skybound Entertainment, is based on the Skybound graphic novel by Chip Zdarsky and Ramón K […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/stillwater.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T02:06:59.322790+06:00",
-      "last_seen": "2026-12-16T02:06:59.322817+06:00",
-      "importance_score": 42,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Casting news does not provide a release schedule, so it scores low for publishable release content.",
-      "last_ranked_at": "2026-12-16T18:09:42.345125+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/johnny-depp-docuseries-netflix-1237251011": {
-      "title": "Johnny Depp Docuseries Set At Netflix",
-      "url": "https://deadline.com/2026/12/johnny-depp-docuseries-netflix-1237251011/",
-      "canonical": "deadline.com/2026/12/johnny-depp-docuseries-netflix-1237251011",
-      "published_dt": "2026-12-16T01:41:46+06:00",
-      "published_date": "2026-12-16T01:41:46+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Johnny Depp is to open his personal archive for a four-part docuseries for Netflix. Allen Hughes, the Menace II Society filmmaker who has directed docs including The Defiant Ones and Dear Mama, will direct the series. Hughes and his brother Albert worked with Depp on the 2001 film From Hell. Depp will sit for interviews […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2304419252.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T02:06:59.494101+06:00",
-      "last_seen": "2026-12-16T02:06:59.494122+06:00",
-      "importance_score": 42,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Docuseries announced without a confirmed release date or platform window, keeping its score below the publishable threshold.",
-      "last_ranked_at": "2026-12-16T18:09:42.345227+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/harry-potter-premiere-hbo-urges-fans-to-stay-away-1237250918": {
-      "title": "‘Harry Potter’ Premiere: HBO Urges Fans To Stay Away From London Event",
-      "url": "https://deadline.com/2026/12/harry-potter-premiere-hbo-urges-fans-to-stay-away-1237250918/",
-      "canonical": "deadline.com/2026/12/harry-potter-premiere-hbo-urges-fans-to-stay-away-1237250918",
-      "published_dt": "2026-12-16T00:35:17+06:00",
-      "published_date": "2026-12-16T00:35:17+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Harry Potter fans will not be handed the keys to Hogwarts at the show’s London premiere. HBO has urged admirers of J.K. Rowling’s franchise to stay away from Leicester Square on Wednesday, as the network raises the curtain on the Harry Potter and the Philosopher’s Stone series. In a notice on Harry Potter‘s Instagram Stories, […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/11/textless-16x9-thumb-e1797358575484.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T02:06:59.777365+06:00",
-      "last_seen": "2026-12-16T02:06:59.777382+06:00",
-      "importance_score": 50,
-      "priority_type": "Theatrical Releases / Re-releases",
-      "priority_tier": 1,
-      "priority_rank": 5,
-      "sector": "Hollywood",
-      "rank_reason": "Similar to ID 1, this Deadline piece repeats the premiere warning without a release schedule, limiting its publishable score.",
-      "last_ranked_at": "2026-12-16T18:09:42.344817+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/shopping/news/ringconn-lord-of-the-rings-one-ring-smart-tracker-buy-1236975345": {
-      "title": "Health Tech Brand RingConn Unveils ‘Lord of the Rings’-Inspired Smart Ring",
-      "url": "https://variety.com/2026/shopping/news/ringconn-lord-of-the-rings-one-ring-smart-tracker-buy-1236975345/",
-      "canonical": "variety.com/2026/shopping/news/ringconn-lord-of-the-rings-one-ring-smart-tracker-buy-1236975345",
-      "published_dt": "2026-12-16T00:22:58+06:00",
-      "published_date": "2026-12-16T00:22:58+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Just call it, the Lord of the smart ring. Smart ring brand RingConn has unveiled a new collaboration with Warner Bros. Global Consumer Products, with the debut of RingConn The One Ring, a smart ring inspired by “The Lord of the Rings” film franchise. The new model features a laser-engraved pattern inspired by motifs from […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/pic_hd_with_LegalLine-e1797358923863.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T02:07:01.090468+06:00",
-      "last_seen": "2026-12-16T02:07:01.090487+06:00",
-      "importance_score": 38,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Product launch news, not a media title release, therefore it does not meet release‑only criteria.",
-      "last_ranked_at": "2026-12-16T18:09:42.345310+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/awards/focus/oscar-contenders-obsession-invite-los-angelesproduction-1236973047": {
-      "title": "How 2026 Oscar Contenders From ‘Obsession’ to ‘The Invite’ Put Los Angeles Back to Work",
-      "url": "https://variety.com/2026/awards/focus/oscar-contenders-obsession-invite-los-angelesproduction-1236973047/",
-      "canonical": "variety.com/2026/awards/focus/oscar-contenders-obsession-invite-los-angelesproduction-1236973047",
-      "published_dt": "2026-12-16T00:15:00+06:00",
-      "published_date": "2026-12-16T00:15:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Few films released theatrically in 2026 dared to go against the grain and shoot in the movie capital of the world — or, at least, what was once widely considered the movie capital of the world. The headlines declaring that L.A. production is struggling have become all too familiar in the aftermath of the pandemic, […]",
-      "image": "https://variety.com/wp-content/uploads/2026/01/The_Invite-Still_1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T02:07:01.208159+06:00",
-      "last_seen": "2026-12-16T02:07:01.208180+06:00",
-      "importance_score": 38,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Analytical piece about Oscar contenders lacks any new release announcement, so it remains below the publishable score threshold.",
-      "last_ranked_at": "2026-12-16T18:09:42.345410+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/2026/12/sag-aftra-ratify-new-netflix-contract-1237251894": {
       "title": "SAG-AFTRA Members Ratify New Netflix Contract",
       "url": "https://deadline.com/2026/12/sag-aftra-ratify-new-netflix-contract-1237251894/",
@@ -1516,12 +1372,12 @@
       "first_seen": "2026-12-19T17:51:13.771803+06:00",
       "last_seen": "2026-12-20T02:04:57.156975+06:00",
       "importance_score": 100,
-      "priority_type": "Release Date Confirmations",
+      "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "International",
-      "rank_reason": "Announces a new Netflix documentary film with a confirmed release date (Boxing Day), providing clear release information and strong audience interest.",
-      "last_ranked_at": "2026-12-20T02:05:23.644089+06:00",
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Netflix announced a Boxing Day (Dec 26) release for the new feature documentary, giving a concrete date and platform.",
+      "last_ranked_at": "2026-12-20T11:57:39.149216+06:00",
       "learning_pattern": "sports"
     },
     "variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746": {
@@ -1539,13 +1395,13 @@
       "status": "pending",
       "first_seen": "2026-12-19T17:51:14.880622+06:00",
       "last_seen": "2026-12-20T02:04:58.625635+06:00",
-      "importance_score": 30,
+      "importance_score": 60,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "International",
-      "rank_reason": "Announces a new theatrical movie but without a release date or platform details, limiting its publishable score.",
-      "last_ranked_at": "2026-12-20T02:05:23.644236+06:00",
+      "rank_reason": "The announcement reveals a new movie but provides no release date or platform, keeping the score below the publishable threshold.",
+      "last_ranked_at": "2026-12-20T11:57:39.149468+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910": {
@@ -1560,16 +1416,65 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2075760480.jpg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-20T02:04:57.805485+06:00",
-      "last_seen": "2026-12-20T02:04:57.805505+06:00",
-      "importance_score": 30,
+      "last_seen": "2026-12-20T11:57:12.717340+06:00",
+      "importance_score": 100,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "Apple TV+ docuseries \"Timberlake\" has been released earlier this month, providing clear platform, release window and audience interest.",
+      "last_ranked_at": "2026-12-20T11:57:39.149068+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-20T11:58:43.034246+06:00"
+    },
+    "variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437": {
+      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+      "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
+      "canonical": "variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437",
+      "published_dt": "2026-12-20T10:53:38+06:00",
+      "published_date": "2026-12-20T10:53:38+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Pete Davidson has returned to Studio 8H. During the cold open of the Dec. 19 episode of “Saturday Night Live,” Davidson played United States Secretary of Commerce Howard Lutnick during Dec. 17’s Senate Banking Committee hearing discussing Jensen Huang and Nvidia. “I am Howard Lutnick, secretary of commerce, former CEO of Cantor Fitzgerald and the […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Saturday-Night-Live-Pete-Davidson.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-20T11:57:11.680710+06:00",
+      "last_seen": "2026-12-20T11:57:11.680732+06:00",
+      "importance_score": 100,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
+      "sector": "Hollywood",
+      "rank_reason": "The Dec 19 episode of SNL featuring Pete Davidson as Howard Lutnick is scheduled to air, providing a clear release date and platform.",
+      "last_ranked_at": "2026-12-20T11:57:39.149247+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202": {
+      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things!’",
+      "url": "https://variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202/",
+      "canonical": "variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202",
+      "published_dt": "2026-12-20T06:32:47+06:00",
+      "published_date": "2026-12-20T06:32:47+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Today, Zendaya is one of Gen Z’s definitive leading ladies. But when it came time to audition for Denis Villeneuve’s first “Dune” film, the actress was still largely seen as a Disney star who hadn’t yet broken out into a more grown-up role. Luckily for her, HBO’s “Euphoria,” which would go on to become a […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308727445.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-20T11:57:12.152665+06:00",
+      "last_seen": "2026-12-20T11:57:12.152683+06:00",
+      "importance_score": 60,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "Mentions the docuseries has already been released; no new release date or platform announcement, so score stays below publishable threshold.",
-      "last_ranked_at": "2026-12-20T02:05:23.644119+06:00",
+      "rank_reason": "The article discusses Zendaya's audition process but does not announce a release date or platform, so it scores below the publishable threshold.",
+      "last_ranked_at": "2026-12-20T11:57:39.149356+06:00",
       "learning_pattern": ""
     }
   },
@@ -2994,6 +2899,31 @@
       "selected_at": "2026-12-19T12:06:54.772236+06:00",
       "status": "published",
       "message_id": 1382
+    },
+    "timberlake_docuseries_release": {
+      "event_id": "timberlake_docuseries_release",
+      "canonical_url": "variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910",
+      "original_url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
+      "source": "Variety",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Apple TV+",
+      "event_cluster_id": "evt_c5a44f68ed",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Timberlake",
+      "summary": "A four‑part Apple TV+ docuseries chronicling Justin Timberlake’s life and career.",
+      "highlights": [
+        "Director Fisher Stevens says Timberlake didn’t have final cut and was unsettled by the finished edit",
+        "Third episode reveals Timberlake’s childhood sexual abuse",
+        "Final episode premieres on Apple TV+ this Wednesday"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-20T01:00:30+06:00",
+      "selected_at": "2026-12-20T11:58:43.034362+06:00",
+      "status": "published",
+      "message_id": 1383
     }
   },
   "event_clusters": {
@@ -23155,12 +23085,35 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-20T02:05:23.655852+06:00",
+      "last_seen": "2026-12-20T11:57:39.154931+06:00",
       "headline": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film"
+    },
+    "evt_c5a44f68ed": {
+      "event_id": "evt_c5a44f68ed",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T11:57:39.154922+06:00",
+      "headline": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’"
+    },
+    "evt_fc349cbe34": {
+      "event_id": "evt_fc349cbe34",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-20T11:57:39.154936+06:00",
+      "headline": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’"
     }
   },
   "posted_event_ids": [
-    "evt_f2cde5270a",
     "evt_093ea65036",
     "evt_53dacdb510",
     "evt_95be626b42",
@@ -23659,7 +23612,8 @@
     "evt_a3881620cc",
     "evt_fe3337d765",
     "evt_b80850e4f1",
-    "evt_2104c1a8b4"
+    "evt_2104c1a8b4",
+    "evt_c5a44f68ed"
   ],
   "recent_titles": [
     "el gouna film festival",
@@ -24061,7 +24015,8 @@
     "blame it on rome",
     "paradise",
     "buddy",
-    "mickey s home alone"
+    "mickey s home alone",
+    "timberlake"
   ],
   "work_memory": {
     "you can see everything": {
@@ -30833,20 +30788,18 @@
         "Release Date Confirmations": "2026-12-19T12:06:54.772297+06:00"
       },
       "last_published_at": "2026-12-19T12:06:54.772293+06:00"
+    },
+    "timberlake": {
+      "title": "Timberlake",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-20T11:58:43.034396+06:00",
+      "published_events": {
+        "OTT / Streaming Availability": "2026-12-20T11:58:43.034402+06:00"
+      },
+      "last_published_at": "2026-12-20T11:58:43.034399+06:00"
     }
   },
   "publication_fingerprints": [
-    {
-      "fingerprint": "copperhead|Cast / Character Announcements|exclusive leila george the australian american known for turns the likes disclaimer and love story set for lead role opposite miles teller the thriller from black label media that shoots this month details the part are being kept under though sources said the character name leah george stacked leila george miles teller the black label thriller george lead opposite teller supporting includes jason momoa tenoch huerta adria arjona kiefer sutherland directed john swab sales tiff",
-      "work_key": "copperhead",
-      "priority_type": "Cast / Character Announcements",
-      "headline": "Copperhead",
-      "event_text": "Copperhead EXCLUSIVE: Leila George, the Australian-American actress known for turns in the likes of Disclaimer and Love Story, is set for a lead role opposite Miles Teller in Copperhead, the thriller from Black Label Media that shoots this month. Details as to the part are being kept under wraps, though sources said the character name is Leah. George joins a stacked […] Leila George joins Miles Teller in the Black Label thriller Copperhead. George cast as lead opposite Teller Supporting cast includes Jason Momoa, Tenoch Huerta, Adria Arjona, Kiefer Sutherland Directed by John Swab, film in sales at TIFF",
-      "core": "exclusive leila george the australian american known for turns the likes disclaimer and love story set for lead role opposite miles teller the thriller from black label media that shoots this month details the part are being kept under though sources said the character name leah george stacked leila george miles teller the black label thriller george lead opposite teller supporting includes jason momoa tenoch huerta adria arjona kiefer sutherland directed john swab sales tiff",
-      "event_key": "Copperhead lead role announced",
-      "canonical": "deadline.com/2026/09/leila-george-joins-copperhead-movie-miles-teller-1237071197",
-      "published_at": "2026-09-09T00:40:53.727327+06:00"
-    },
     {
       "fingerprint": "heat|Cast / Character Announcements|stephen graham has officially joined the michael mann long awaited sequel variety can confirm other reported deals close the emmy winning adolescence star and british acting icon would the amazon mgm studios feature alongside leonardo dicaprio christian bale adam driver jason clarke and odessa young while roles haven been graham stephen graham has officially been added the michael mann sequel graham the ensemble alongside leonardo dicaprio christian bale adam driver and others rumored portray yo",
       "work_key": "heat",
@@ -41835,16 +41788,27 @@
       "event_key": "network_broadcast_release",
       "canonical": "deadline.com/2026/12/mickeys-home-alone-holiday-special-abc-1237254348",
       "published_at": "2026-12-19T12:06:54.772760+06:00"
+    },
+    {
+      "fingerprint": "timberlake|OTT / Streaming Availability|from confessions about britney spears abortion retreading his super bowl incident with janet jackson justin buzzy apple docuseries has been making waves since its earlier this month but according the doc fisher stevens the former nsync member might not thrilled with everything that made into four part apple docuseries chronicling justin life and career fisher stevens didn have final cut and was unsettled the finished edit third childhood sexual abuse final apple this wednesday apple",
+      "work_key": "timberlake",
+      "priority_type": "OTT / Streaming Availability",
+      "headline": "Timberlake",
+      "event_text": "Timberlake From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier this month. But according to the doc’s director, Fisher Stevens, the former NSYNC member might not be thrilled with everything that made it into […] A four‑part Apple TV+ docuseries chronicling Justin Timberlake’s life and career. Director Fisher Stevens says Timberlake didn’t have final cut and was unsettled by the finished edit Third episode reveals Timberlake’s childhood sexual abuse Final episode premieres on Apple TV+ this Wednesday Apple TV+",
+      "core": "from confessions about britney spears abortion retreading his super bowl incident with janet jackson justin buzzy apple docuseries has been making waves since its earlier this month but according the doc fisher stevens the former nsync member might not thrilled with everything that made into four part apple docuseries chronicling justin life and career fisher stevens didn have final cut and was unsettled the finished edit third childhood sexual abuse final apple this wednesday apple",
+      "event_key": "Timberlake Docuseries Release",
+      "canonical": "variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910",
+      "published_at": "2026-12-20T11:58:43.034616+06:00"
     }
   ],
   "fresh_start_at": "2026-09-07T13:58:06.173598+06:00",
   "learned_rejections": {
     "sports": {
-      "observations": 248,
+      "observations": 249,
       "low_score_count": 202,
-      "total_score": 12068,
-      "avg_score": 48.7,
-      "last_seen": "2026-12-20T02:05:23.644960+06:00",
+      "total_score": 12168,
+      "avg_score": 48.9,
+      "last_seen": "2026-12-20T11:57:39.149758+06:00",
       "examples": [
         {
           "title": "Ray McKinnon Joins AMC NASCAR Drama Series ‘Thunder Road’",
@@ -42000,78 +41964,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "‘The Violinist’ & ‘Raahk’ Win At Asian Academy Creative Awards",
-      "score": 32,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T03:53:07.319371+06:00"
-    },
-    {
-      "title": "‘Behemoth!’, ‘The Gallerist’ Join Sundance Top Doc ‘Nuisance Bear’, Tehran-Set ‘The Friend’s House Is Here’– Specialty Preview",
-      "score": 30,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T03:53:07.319551+06:00"
-    },
-    {
-      "title": "John Turturro: The Indie Legend On What It Takes To Be ‘The Only Living Pickpocket in New York’",
-      "score": 29,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T03:53:07.319714+06:00"
-    },
-    {
-      "title": "Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.",
-      "score": 24,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-05T03:53:07.319859+06:00"
-    },
-    {
-      "title": "Trump Administration “Concerned” By UK Plan To Force Netflix Subscribers To Fund BBC",
-      "score": 24,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T03:53:07.319994+06:00"
-    },
-    {
-      "title": "‘Backrooms’ Director Kane Parsons Signs A24 Deal, Reportedly Worth $20 Million",
-      "score": 32,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Variety",
-      "seen_at": "2026-12-05T03:53:07.320148+06:00"
-    },
-    {
-      "title": "‘Sunshine Girls’ Season 1 Part 1 Trailer Sees Alma Marian’s Olivia Adjust To Los Angeles Transplant Life, New School And Shenanigans With Fr",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T14:51:40.521680+06:00"
-    },
-    {
-      "title": "No Little Jokes About Michelangelo’s David: Italian Court Fines Netflix, Italian Producers Of Ryan Reynolds’ ‘6 Underground’ For Mocking Man",
-      "score": 25,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T14:51:40.521824+06:00"
-    },
-    {
-      "title": "Jack Lowden on Playing ‘Sex Symbol’ Mr. Darcy in Netflix’s ‘Pride and Prejudice’ and the Email Colin Firth and Matthew Macfadyen Sent Him: T",
-      "score": 63,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-05T14:51:40.521952+06:00"
-    },
     {
       "title": "OTT Releases This Week: ఈ వారం ఓటీటీల్లో బోలెడంత వినోదం.. సూర్య 'సీన్' నుంచి నివేదా శ్రీమతి వరకు! | OTT Releases This Week: Suriya's Scene, ",
       "score": 42,
@@ -45999,18 +45891,90 @@
       "priority_type": "Season Renewals / New Season Updates",
       "source": "Variety",
       "seen_at": "2026-12-20T02:05:23.645525+06:00"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownershi",
+      "score": 66,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Variety",
+      "seen_at": "2026-12-20T11:57:09.930650+06:00"
+    },
+    {
+      "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State",
+      "score": 71,
+      "pattern": "",
+      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "source": "Deadline",
+      "seen_at": "2026-12-20T11:57:09.930870+06:00"
+    },
+    {
+      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weapon",
+      "score": 31,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-20T11:57:09.931056+06:00"
+    },
+    {
+      "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Want",
+      "score": 30,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-20T11:57:09.931245+06:00"
+    },
+    {
+      "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Want",
+      "score": 100,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-20T11:57:39.149710+06:00"
+    },
+    {
+      "title": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
+      "score": 100,
+      "pattern": "sports",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-20T11:57:39.149760+06:00"
+    },
+    {
+      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+      "score": 100,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-20T11:57:39.149883+06:00"
+    },
+    {
+      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
+      "score": 60,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-20T11:57:39.149992+06:00"
+    },
+    {
+      "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
+      "score": 60,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-20T11:57:39.150085+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 59,
-    "pre_cerebras_rejected": 34033,
-    "hard_rejected": 12221,
+    "raw_discovered": 55,
+    "pre_cerebras_rejected": 34127,
+    "hard_rejected": 12262,
     "duplicate_rejected": 246,
-    "learned_rejected": 21566,
-    "passed_to_cerebras": 5054,
-    "cerebras_ranked": 11662,
-    "published": 1043,
-    "estimated_candidates_avoided": 34033
+    "learned_rejected": 21619,
+    "passed_to_cerebras": 5057,
+    "cerebras_ranked": 11667,
+    "published": 1044,
+    "estimated_candidates_avoided": 34127
   },
   "source_quality": {
     "collider.com": {
@@ -46042,11 +46006,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5369,
+      "observations": 5370,
       "low_score_count": 4348,
-      "total_score": 271439,
+      "total_score": 271539,
       "avg_score": 50.6,
-      "last_seen": "2026-12-20T02:05:23.645593+06:00"
+      "last_seen": "2026-12-20T11:57:39.150114+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -46063,11 +46027,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5599,
-      "low_score_count": 4634,
-      "total_score": 266187,
-      "avg_score": 47.5,
-      "last_seen": "2026-12-20T02:05:23.645598+06:00"
+      "observations": 5603,
+      "low_score_count": 4636,
+      "total_score": 266507,
+      "avg_score": 47.6,
+      "last_seen": "2026-12-20T11:57:39.150133+06:00"
     },
     "indiewire.com": {
       "observations": 10,
@@ -46191,7 +46155,7 @@
   },
   "category_coverage": {
     "Major Film Announcements": "2026-11-06T22:18:20.099531+06:00",
-    "Release Dates": "2026-12-19T12:06:49.649636+06:00",
+    "Release Dates": "2026-12-20T11:58:43.034634+06:00",
     "Studio Business": "2026-10-24T20:35:57.113797+06:00",
     "Streaming Platform News": "2026-11-06T22:17:44.559012+06:00",
     "Franchises and IP": "2026-11-06T22:17:34.555229+06:00",
