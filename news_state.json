@@ -1,273 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"d0546b44d930e0646f7a6e020c360ad2\"",
-      "last_modified": "Sun, 20 Dec 2026 08:34:53 GMT",
-      "last_checked": "2026-12-20T17:56:00.435650+06:00",
+      "etag": "W/\"ca2a748c472ea86dfefec492571e22fa\"",
+      "last_modified": "Sun, 20 Dec 2026 16:48:36 GMT",
+      "last_checked": "2026-12-20T23:02:40.538170+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"8b632d5b4511383545100fc1e228dd5a\"",
-      "last_modified": "Sun, 20 Dec 2026 06:27:22 GMT",
-      "last_checked": "2026-12-20T17:56:01.546403+06:00",
+      "etag": "W/\"3a2cb7e4c443a7e56225eb95ef7ffbf4\"",
+      "last_modified": "Sun, 20 Dec 2026 17:00:10 GMT",
+      "last_checked": "2026-12-20T23:02:41.969041+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"6379875524f310ad884d39d709d4a79a\"",
-      "last_modified": "Sun, 20 Dec 2026 06:27:44 GMT",
-      "last_checked": "2026-12-20T17:56:03.181621+06:00",
+      "etag": "W/\"c2cdb007e1b7187177e43faadf2e76be\"",
+      "last_modified": "Sun, 20 Dec 2026 17:01:10 GMT",
+      "last_checked": "2026-12-20T23:02:43.999999+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"08f19efc90a33b5afe37243fdb0fa426\"",
-      "last_modified": "Sun, 20 Dec 2026 06:25:18 GMT",
-      "last_checked": "2026-12-20T17:56:04.500255+06:00",
+      "etag": "\"401c4b4cbff9d99cd9fcc1c4325ded8b\"",
+      "last_modified": "Sun, 20 Dec 2026 17:00:00 GMT",
+      "last_checked": "2026-12-20T23:02:45.706841+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"3c806760009a435c5dd51046cba8b1c9\"",
-      "last_modified": "Sun, 20 Dec 2026 09:19:16 GMT",
-      "last_checked": "2026-12-20T17:56:05.538062+06:00",
+      "etag": "W/\"fc949e5b164a1892a2796881d37b4df0\"",
+      "last_modified": "Sun, 20 Dec 2026 16:50:42 GMT",
+      "last_checked": "2026-12-20T23:02:46.610527+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T17:56:05.670721+06:00",
+      "last_checked": "2026-12-20T23:02:46.938977+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"ec1ebd6bbfece7cead8afaf744cc1a7d\"",
-      "last_modified": "Sun, 20 Dec 2026 06:12:00 GMT",
-      "last_checked": "2026-12-20T17:56:06.746743+06:00",
+      "etag": "\"8545b1f4cd62bc1d5536da3b23265df8\"",
+      "last_modified": "Sun, 20 Dec 2026 11:12:00 GMT",
+      "last_checked": "2026-12-20T23:02:47.911729+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-20T17:56:08.077932+06:00",
+      "last_checked": "2026-12-20T23:02:50.091906+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Sun, 20 Dec 2026 11:52:03 GMT",
-      "last_checked": "2026-12-20T17:56:08.424526+06:00",
+      "last_modified": "Sun, 20 Dec 2026 16:57:17 GMT",
+      "last_checked": "2026-12-20T23:02:50.439351+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T17:56:09.288861+06:00",
+      "last_checked": "2026-12-20T23:02:51.276769+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"8ddb59f1698f5761916383d8b78de997\"",
-      "last_modified": "Sun, 20 Dec 2026 11:12:50 GMT",
-      "last_checked": "2026-12-20T17:56:09.561973+06:00",
+      "etag": "\"68864f6fec015a9023e11402ea24679e\"",
+      "last_modified": "Sun, 20 Dec 2026 16:30:49 GMT",
+      "last_checked": "2026-12-20T23:02:51.882682+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-20T17:56:11.097248+06:00",
-      "fail_count": 303,
+      "last_checked": "2026-12-20T23:02:53.691609+06:00",
+      "fail_count": 304,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"cea4ffae15f4a7055447a35f15127183\"",
-      "last_modified": "Sun, 20 Dec 2026 11:40:29 GMT",
-      "last_checked": "2026-12-20T17:56:11.356487+06:00",
+      "etag": "W/\"f9546377e78b9b982c2c89381b472dc5\"",
+      "last_modified": "Sun, 20 Dec 2026 16:46:38 GMT",
+      "last_checked": "2026-12-20T23:02:53.888743+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
-      "last_modified": "Sun, 20 Dec 2026 10:53:55 GMT",
-      "last_checked": "2026-12-20T17:56:13.072437+06:00",
+      "last_modified": "Sun, 20 Dec 2026 16:54:30 GMT",
+      "last_checked": "2026-12-20T23:02:56.231762+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-20T17:56:13.979325+06:00",
-      "fail_count": 303,
+      "last_checked": "2026-12-20T23:02:57.247031+06:00",
+      "fail_count": 304,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-20T17:56:14.257452+06:00",
-      "fail_count": 303,
+      "last_checked": "2026-12-20T23:02:57.527228+06:00",
+      "fail_count": 304,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-20T17:56:14.957213+06:00",
-      "fail_count": 303,
+      "last_checked": "2026-12-20T23:02:58.412377+06:00",
+      "fail_count": 304,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T17:56:15.146237+06:00",
+      "last_checked": "2026-12-20T23:02:58.466734+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-20T17:56:15.492723+06:00",
-      "fail_count": 303,
+      "last_checked": "2026-12-20T23:02:59.099221+06:00",
+      "fail_count": 304,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-20T17:56:15.638993+06:00",
-      "fail_count": 11,
+      "last_checked": "2026-12-20T23:02:59.805332+06:00",
+      "fail_count": 12,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-20T17:56:16.027417+06:00",
-      "fail_count": 303,
+      "last_checked": "2026-12-20T23:03:00.188574+06:00",
+      "fail_count": 304,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-20T17:56:16.228099+06:00",
-      "fail_count": 303,
+      "last_checked": "2026-12-20T23:03:00.261805+06:00",
+      "fail_count": 304,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-20T17:56:16.652251+06:00",
-      "fail_count": 303,
+      "last_checked": "2026-12-20T23:03:00.480767+06:00",
+      "fail_count": 304,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/sag-aftra-ratify-new-netflix-contract-1237251894": {
-      "title": "SAG-AFTRA Members Ratify New Netflix Contract",
-      "url": "https://deadline.com/2026/12/sag-aftra-ratify-new-netflix-contract-1237251894/",
-      "canonical": "deadline.com/2026/12/sag-aftra-ratify-new-netflix-contract-1237251894",
-      "published_dt": "2026-12-16T15:54:16+06:00",
-      "published_date": "2026-12-16T15:54:16+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "SAG-AFTRA members have approved the guild’s latest agreement with Netflix. Per the union, the contract was ratified Tuesday by a vote of 96.11% to 3.89%. The agreements deliver an estimated $33 million in increased residuals, improvements to the Netflix Albuquerque Background Zone and other gains. Netflix has also agreed to meet with SAG-AFTRA on a […]",
-      "image": "https://deadline.com/wp-content/uploads/2022/06/SAG-AFTRA-Netflix-logos.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T18:08:16.646651+06:00",
-      "last_seen": "2026-12-16T18:08:16.646659+06:00",
-      "importance_score": 42,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "Hollywood",
-      "rank_reason": "Contract ratification news; not a release announcement, thus low priority for release‑only channel.",
-      "last_ranked_at": "2026-12-17T12:57:15.084412+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/harry-potter-philosophers-stone-british-sign-language-1237251857": {
-      "title": "‘Harry Potter And The Philosopher’s Stone’ To Be Streamed In British Sign Language In Franchise & HBO Max First",
-      "url": "https://deadline.com/2026/12/harry-potter-philosophers-stone-british-sign-language-1237251857/",
-      "canonical": "deadline.com/2026/12/harry-potter-philosophers-stone-british-sign-language-1237251857",
-      "published_dt": "2026-12-16T15:00:16+06:00",
-      "published_date": "2026-12-16T15:00:16+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "EXCLUSIVE: Harry Potter and the Philsopher’s Stone will be the first-ever HBO Max show to be streamed with in-vision British Sign Language (BSL). The BSL and American Sign Language (ASL) versions will stream day-and-date once the highly-anticipated show launches at Christmas. It also marks the first time any Harry Potter movie or series has been […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/harry-potter.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T18:08:17.113103+06:00",
-      "last_seen": "2026-12-16T18:08:17.113112+06:00",
-      "importance_score": 70,
-      "priority_type": "Hindi Dub / Language Availability",
-      "priority_tier": 1,
-      "priority_rank": 2,
-      "sector": "International",
-      "rank_reason": "First‑ever BSL/ASL streaming of ‘Harry Potter and the Philosopher’s Stone’ on HBO Max at Christmas, a clear platform and language availability announcement.",
-      "last_ranked_at": "2026-12-17T12:57:15.083676+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/global/harry-potter-fans-urged-to-stay-away-from-london-premiere-1236976393": {
-      "title": "‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere",
-      "url": "https://variety.com/2026/tv/global/harry-potter-fans-urged-to-stay-away-from-london-premiere-1236976393/",
-      "canonical": "variety.com/2026/tv/global/harry-potter-fans-urged-to-stay-away-from-london-premiere-1236976393",
-      "published_dt": "2026-12-16T16:27:08+06:00",
-      "published_date": "2026-12-16T16:27:08+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "“Harry Potter” fans — and detractors — will not be able to greet the new residents of Hogwarts at the show’s world premiere in London. HBO has gone against the grain of usual premieres in Leicester Square and is urging those without tickets to stay away on Wednesday for its grand unveiling of “Harry Potter and the […]",
-      "image": "https://variety.com/wp-content/uploads/2026/03/dominic-mclaughlin.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T18:08:18.027909+06:00",
-      "last_seen": "2026-12-16T18:08:18.027918+06:00",
-      "importance_score": 71,
-      "priority_type": "Theatrical Releases / Re-releases",
-      "priority_tier": 1,
-      "priority_rank": 5,
-      "sector": "International",
-      "rank_reason": "HBO announced a world premiere in London on Wednesday (Dec 18, 2026). The event is confirmed but lacks full distribution details.",
-      "last_ranked_at": "2026-12-17T12:57:15.084712+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/global/rotterdam-film-festival-tiger-competition-2-1236975246": {
-      "title": "Rotterdam Film Festival Unveils Tiger, Big Screen and Tiger Short Competitions, as Well as Bright Future Strand",
-      "url": "https://variety.com/2026/film/global/rotterdam-film-festival-tiger-competition-2-1236975246/",
-      "canonical": "variety.com/2026/film/global/rotterdam-film-festival-tiger-competition-2-1236975246",
-      "published_dt": "2026-12-16T16:00:00+06:00",
-      "published_date": "2026-12-16T16:00:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Vanja Kaludjercic, festival director at International Film Festival Rotterdam, has unveiled the lineup of films selected across the Tiger, Big Screen and Tiger Short competitions for the 56th edition, running from Jan. 28 to Feb. 7, as well as its Bright Future strand. The Tiger Competition, which has 12 world premieres, showcases emerging voices. Kaludjercic […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/I-Dont-Want-to-Go-Home.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-16T18:08:18.270195+06:00",
-      "last_seen": "2026-12-16T18:08:18.270207+06:00",
-      "importance_score": 48,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "International",
-      "rank_reason": "Festival lineup announcement; no specific release dates for individual titles.",
-      "last_ranked_at": "2026-12-17T12:57:15.084299+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/global/hbo-harry-potter-american-british-sign-language-1236976384": {
-      "title": "HBO’s ‘Harry Potter’ Release Will Include American and British Sign Language Versions",
-      "url": "https://variety.com/2026/tv/global/hbo-harry-potter-american-british-sign-language-1236976384/",
-      "canonical": "variety.com/2026/tv/global/hbo-harry-potter-american-british-sign-language-1236976384",
-      "published_dt": "2026-12-16T15:40:31+06:00",
-      "published_date": "2026-12-16T15:40:31+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "The new “Harry Potter” series will be released with American and British Sign Language versions, HBO has confirmed. The first two episodes of “Harry Potter and the Philosopher’s Stone,” the first season of the network’s expansive adaptation of J.K. Rowling’s wizarding books, is set to be released worldwide on Dec. 25 on HBO and HBO […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-DominicMcLaughin-wand.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-16T18:08:18.376703+06:00",
-      "last_seen": "2026-12-16T18:08:18.376711+06:00",
-      "importance_score": 87,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Official HBO announcement confirms worldwide release on Dec 25 2026 on HBO/HBO Max with ASL and BSL versions – a clear release‑date confirmation.",
-      "last_ranked_at": "2026-12-16T18:09:42.344457+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-16T18:12:44.207341+06:00"
-    },
     "deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521": {
       "title": "Isa Briones, Chris Perfetti, Susannah Flood & Tré Scott Set For Broadway’s ‘Gloria’",
       "url": "https://deadline.com/2026/12/broadway-gloria-isa-briones-susannah-flood-chris-perfetti-1237252521/",
@@ -1443,14 +1322,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-20T11:57:11.680710+06:00",
-      "last_seen": "2026-12-20T17:56:02.208053+06:00",
+      "last_seen": "2026-12-20T23:02:43.091376+06:00",
       "importance_score": 35,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "The story reports a sketch appearance on SNL but does not announce any new release (no title, date, or platform). Scores remain well below the publishable threshold.",
-      "last_ranked_at": "2026-12-20T17:56:24.044101+06:00",
+      "rank_reason": "The story reports a sketch airing on Dec. 19, but does not announce a new release of a film or series, so it scores low on release‑centric criteria.",
+      "last_ranked_at": "2026-12-20T23:03:09.846075+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202": {
@@ -1467,14 +1346,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-20T11:57:12.152665+06:00",
-      "last_seen": "2026-12-20T17:56:02.681212+06:00",
-      "importance_score": 35,
+      "last_seen": "2026-12-20T23:02:43.697350+06:00",
+      "importance_score": 31,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "The piece shares a behind‑the‑scenes anecdote about Zendaya’s audition for Dune; it contains no release date, platform, or title confirmation, so it cannot be treated as a release story and receives a low overall score.",
-      "last_ranked_at": "2026-12-20T17:56:24.044242+06:00",
+      "rank_reason": "The piece recounts a past audition anecdote and contains no concrete release date or platform information, resulting in a low release relevance score.",
+      "last_ranked_at": "2026-12-20T23:03:09.846276+06:00",
       "learning_pattern": ""
     }
   },
@@ -24389,15 +24268,6 @@
       },
       "last_published_at": "2026-11-02T13:35:02.230454+06:00"
     },
-    "untitled r aw film": {
-      "title": "Untitled R&AW film",
-      "sector": "Indian",
-      "first_published_at": "2026-09-21T18:43:54.492004+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-21T18:43:54.492012+06:00"
-      },
-      "last_published_at": "2026-09-21T18:43:54.492009+06:00"
-    },
     "spain crece fund": {
       "title": "Spain Crece Fund",
       "sector": "International",
@@ -41946,54 +41816,6 @@
   },
   "score_history": [
     {
-      "title": "Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who G",
-      "score": 52,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-05T14:54:23.542098+06:00"
-    },
-    {
-      "title": "29 Best Movies New to Streaming in December: ‘Cliff Booth,’ ‘La Bola Negra,’ ‘Practical Magic 2’ and Does ‘Spider-Man: Brand New Day’ Finall",
-      "score": 47,
-      "pattern": "low_value_editorial",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-05T14:54:23.542171+06:00"
-    },
-    {
-      "title": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
-      "score": 47,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-05T14:54:23.542286+06:00"
-    },
-    {
-      "title": "Courteney Cox To Star In & Exec Produce Limited Series ‘Dorothea’ In The Works At Netflix From Jenny Bicks, Susan Rovner & Rachel Kaplan",
-      "score": 47,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T14:54:23.542437+06:00"
-    },
-    {
-      "title": "‘Behemoth!’, ‘The Gallerist’ Join Sundance Top Doc ‘Nuisance Bear’, Tehran-Set ‘The Friend’s House Is Here’– Specialty Preview",
-      "score": 44,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T14:54:23.542579+06:00"
-    },
-    {
-      "title": "John Turturro: The Indie Legend On What It Takes To Be ‘The Only Living Pickpocket in New York’",
-      "score": 42,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-12-05T14:54:23.542699+06:00"
-    },
-    {
       "title": "Ex-Sony, Amazon Production Exec Glenn Gainor’s Producers365 Forges U.K. Alliance With Manchester’s House of Dogstar (EXCLUSIVE)",
       "score": 39,
       "pattern": "",
@@ -45944,18 +45766,66 @@
       "priority_type": "New Movie / Series Announcements",
       "source": "Variety",
       "seen_at": "2026-12-20T17:56:24.044583+06:00"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownershi",
+      "score": 66,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Variety",
+      "seen_at": "2026-12-20T23:02:40.486916+06:00"
+    },
+    {
+      "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State",
+      "score": 71,
+      "pattern": "",
+      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "source": "Deadline",
+      "seen_at": "2026-12-20T23:02:40.487060+06:00"
+    },
+    {
+      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weapon",
+      "score": 31,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-20T23:02:40.487206+06:00"
+    },
+    {
+      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-20T23:02:40.487334+06:00"
+    },
+    {
+      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-20T23:03:09.846563+06:00"
+    },
+    {
+      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
+      "score": 31,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-20T23:03:09.846706+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 55,
-    "pre_cerebras_rejected": 34225,
-    "hard_rejected": 12305,
+    "raw_discovered": 50,
+    "pre_cerebras_rejected": 34328,
+    "hard_rejected": 12358,
     "duplicate_rejected": 246,
-    "learned_rejected": 21674,
-    "passed_to_cerebras": 5059,
-    "cerebras_ranked": 11669,
+    "learned_rejected": 21724,
+    "passed_to_cerebras": 5061,
+    "cerebras_ranked": 11671,
     "published": 1044,
-    "estimated_candidates_avoided": 34225
+    "estimated_candidates_avoided": 34328
   },
   "source_quality": {
     "collider.com": {
@@ -46008,11 +45878,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5605,
-      "low_score_count": 4638,
-      "total_score": 266577,
+      "observations": 5607,
+      "low_score_count": 4640,
+      "total_score": 266643,
       "avg_score": 47.6,
-      "last_seen": "2026-12-20T17:56:24.044615+06:00"
+      "last_seen": "2026-12-20T23:03:09.846743+06:00"
     },
     "indiewire.com": {
       "observations": 10,
