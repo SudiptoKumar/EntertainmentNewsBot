@@ -1,177 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"03a0ae07c8081b834bb7c3e176068439\"",
-      "last_modified": "Wed, 23 Dec 2026 20:15:44 GMT",
-      "last_checked": "2026-12-24T02:28:40.940541+06:00",
+      "etag": "W/\"44f8a560b6fe18f7a8bf020107aa3671\"",
+      "last_modified": "Thu, 24 Dec 2026 04:35:29 GMT",
+      "last_checked": "2026-12-24T13:08:43.340486+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"c7998271d92be8d62380b9b0b7e4cf05\"",
-      "last_modified": "Wed, 23 Dec 2026 20:27:12 GMT",
-      "last_checked": "2026-12-24T02:28:41.823700+06:00",
+      "etag": "W/\"699a8a0f1373eb27d8a5ed496ea08bc0\"",
+      "last_modified": "Thu, 24 Dec 2026 05:19:26 GMT",
+      "last_checked": "2026-12-24T13:08:44.487154+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"ca2cc19136f41fb506b03f35f2bbea71\"",
-      "last_modified": "Wed, 23 Dec 2026 20:27:06 GMT",
-      "last_checked": "2026-12-24T02:28:44.695454+06:00",
+      "etag": "W/\"ac7eab446c61bf9489857b7d9c525d5a\"",
+      "last_modified": "Thu, 24 Dec 2026 05:19:16 GMT",
+      "last_checked": "2026-12-24T13:08:46.152958+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"9a842ce20922b9a85167be7e04a04ef5\"",
-      "last_modified": "Wed, 23 Dec 2026 20:27:11 GMT",
-      "last_checked": "2026-12-24T02:28:45.575478+06:00",
+      "etag": "\"b52f80f671534516d7a07e2ba929ee84\"",
+      "last_modified": "Thu, 24 Dec 2026 01:40:59 GMT",
+      "last_checked": "2026-12-24T13:08:47.352829+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"0dc504274558d57c2dca6bfc914985fa\"",
-      "last_modified": "Wed, 23 Dec 2026 20:14:08 GMT",
-      "last_checked": "2026-12-24T02:28:46.229394+06:00",
+      "etag": "W/\"95bea4878b12d4e38da3927c35a10a22\"",
+      "last_modified": "Thu, 24 Dec 2026 05:12:00 GMT",
+      "last_checked": "2026-12-24T13:08:48.458760+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T02:28:47.159256+06:00",
+      "last_checked": "2026-12-24T13:08:50.192938+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"706960b34cbed6c02d1d94789e620ec3\"",
-      "last_modified": "Wed, 23 Dec 2026 14:58:16 GMT",
-      "last_checked": "2026-12-24T02:28:47.842608+06:00",
+      "etag": "\"a28a8caca5e40e6b6bba58d986d774e5\"",
+      "last_modified": "Wed, 23 Dec 2026 17:45:43 GMT",
+      "last_checked": "2026-12-24T13:08:51.571063+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-24T02:28:49.850734+06:00",
+      "last_checked": "2026-12-24T13:08:53.439056+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 20:22:37 GMT",
-      "last_checked": "2026-12-24T02:28:50.244008+06:00",
+      "last_modified": "Thu, 24 Dec 2026 07:08:53 GMT",
+      "last_checked": "2026-12-24T13:08:53.857013+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T02:28:51.199907+06:00",
+      "last_checked": "2026-12-24T13:08:54.497041+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"a8981b3f2e3bda9147b84a5e24c1d4a8\"",
-      "last_modified": "Wed, 23 Dec 2026 17:26:59 GMT",
-      "last_checked": "2026-12-24T02:28:51.504244+06:00",
+      "etag": "\"3fa42f98bb5facf132cf54eaff8c95df\"",
+      "last_modified": "Thu, 24 Dec 2026 07:06:36 GMT",
+      "last_checked": "2026-12-24T13:08:54.640222+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-24T02:28:52.404135+06:00",
-      "fail_count": 313,
+      "last_checked": "2026-12-24T13:08:55.970464+06:00",
+      "fail_count": 314,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"f1f8416ca15a2951ad598dbab8e89af9\"",
-      "last_modified": "Wed, 23 Dec 2026 20:24:31 GMT",
-      "last_checked": "2026-12-24T02:28:52.656760+06:00",
+      "etag": "W/\"2c64e8264f6706bc70d08c28c2a5c905\"",
+      "last_modified": "Thu, 24 Dec 2026 07:03:39 GMT",
+      "last_checked": "2026-12-24T13:08:56.308804+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
       "last_modified": "Wed, 23 Dec 2026 19:25:11 GMT",
-      "last_checked": "2026-12-24T02:28:55.037475+06:00",
+      "last_checked": "2026-12-24T13:08:59.161745+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-24T02:28:56.458949+06:00",
-      "fail_count": 313,
+      "last_checked": "2026-12-24T13:08:59.815985+06:00",
+      "fail_count": 314,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-24T02:28:56.924842+06:00",
-      "fail_count": 313,
+      "last_checked": "2026-12-24T13:09:00.253632+06:00",
+      "fail_count": 314,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-24T02:28:57.585690+06:00",
-      "fail_count": 313,
+      "last_checked": "2026-12-24T13:09:00.931288+06:00",
+      "fail_count": 314,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T02:28:57.725690+06:00",
+      "last_checked": "2026-12-24T13:09:01.097798+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-24T02:28:58.068234+06:00",
-      "fail_count": 313,
+      "last_checked": "2026-12-24T13:09:01.495977+06:00",
+      "fail_count": 314,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-24T02:28:58.256180+06:00",
-      "fail_count": 21,
+      "last_checked": "2026-12-24T13:09:02.544710+06:00",
+      "fail_count": 22,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-24T02:28:58.711167+06:00",
-      "fail_count": 313,
+      "last_checked": "2026-12-24T13:09:02.919002+06:00",
+      "fail_count": 314,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-24T02:28:58.802732+06:00",
-      "fail_count": 313,
+      "last_checked": "2026-12-24T13:09:03.170777+06:00",
+      "fail_count": 314,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-24T02:28:59.238924+06:00",
-      "fail_count": 313,
+      "last_checked": "2026-12-24T13:09:03.679723+06:00",
+      "fail_count": 314,
       "alerted": true
     }
   },
   "queue": {
-    "variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910": {
-      "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
-      "url": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
-      "canonical": "variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910",
-      "published_dt": "2026-12-20T01:00:30+06:00",
-      "published_date": "2026-12-20T01:00:30+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making waves since its release earlier this month. But according to the doc’s director, Fisher Stevens, the former NSYNC member might not be thrilled with everything that made it into […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2075760480.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "posted",
-      "first_seen": "2026-12-20T02:04:57.805485+06:00",
-      "last_seen": "2026-12-20T11:57:12.717340+06:00",
-      "importance_score": 100,
-      "priority_type": "OTT / Streaming Availability",
-      "priority_tier": 1,
-      "priority_rank": 1,
-      "sector": "Hollywood",
-      "rank_reason": "Apple TV+ docuseries \"Timberlake\" has been released earlier this month, providing clear platform, release window and audience interest.",
-      "last_ranked_at": "2026-12-20T11:57:39.149068+06:00",
-      "learning_pattern": "",
-      "posted_at": "2026-12-20T11:58:43.034246+06:00"
-    },
     "variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437": {
       "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
       "url": "https://variety.com/2026/tv/news/pete-davidson-snl-howard-lutnick-mocks-trump-1236980437/",
@@ -1391,13 +1366,13 @@
       "status": "pending",
       "first_seen": "2026-12-23T20:44:22.475690+06:00",
       "last_seen": "2026-12-23T20:44:22.475705+06:00",
-      "importance_score": 20,
+      "importance_score": 54,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "International",
-      "rank_reason": "Only mentions planning of a future film; no confirmed release date or platform.",
-      "last_ranked_at": "2026-12-24T02:31:04.848090+06:00",
+      "rank_reason": "The article announces that Alex Schulman is planning his next film, but provides no release date, platform, or window, resulting in a sub‑publishable score.",
+      "last_ranked_at": "2026-12-24T13:09:15.938022+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/netflix-germanys-got-talent-heidi-klum-agt-fremantle-1237257208": {
@@ -1415,13 +1390,13 @@
       "status": "pending",
       "first_seen": "2026-12-23T20:44:22.596547+06:00",
       "last_seen": "2026-12-23T20:44:22.596556+06:00",
-      "importance_score": 23,
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "importance_score": 64,
+      "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
-      "priority_rank": 8,
+      "priority_rank": 6,
       "sector": "International",
-      "rank_reason": "Recruitment announcement without a release schedule; low relevance for release‑only channel.",
-      "last_ranked_at": "2026-12-24T02:31:04.848497+06:00",
+      "rank_reason": "Netflix confirmed Heidi Klum as a judge for the German Got Talent series, but no specific release date or window was provided, so the story scores below the publishable threshold.",
+      "last_ranked_at": "2026-12-24T13:09:15.937902+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/global/british-royal-family-is-stealing-harry-and-meghan-tv-crown-1236983276": {
@@ -1439,13 +1414,13 @@
       "status": "pending",
       "first_seen": "2026-12-23T20:44:25.516192+06:00",
       "last_seen": "2026-12-23T20:44:25.516205+06:00",
-      "importance_score": 23,
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "priority_tier": 2,
-      "priority_rank": 8,
+      "importance_score": 25,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
       "sector": "International",
-      "rank_reason": "Discusses strategic push, not a specific new release date; limited relevance for release‑only channel.",
-      "last_ranked_at": "2026-12-24T02:31:04.848425+06:00",
+      "rank_reason": "Analysis of streaming strategy, not a specific release; low publishable score.",
+      "last_ranked_at": "2026-12-24T13:09:15.937268+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/new-m-night-shyamalan-release-date-animal-friends-news-1237257537": {
@@ -1462,14 +1437,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-24T02:28:41.040668+06:00",
-      "last_seen": "2026-12-24T02:28:41.040685+06:00",
-      "importance_score": 100,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "last_seen": "2026-12-24T13:08:44.405390+06:00",
+      "importance_score": 56,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
       "sector": "Hollywood",
-      "rank_reason": "Studio announced a fall‑2028 release window for Shyamalan’s next film, providing a release timeframe and platform context.",
-      "last_ranked_at": "2026-12-24T02:31:04.848018+06:00",
+      "rank_reason": "Future release window announced but far beyond the near‑term horizon; score remains low for immediate news.",
+      "last_ranked_at": "2026-12-24T13:09:15.937400+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/club-kid-jordan-firstman-interview-1237234877": {
@@ -1487,13 +1462,13 @@
       "status": "pending",
       "first_seen": "2026-12-24T02:28:41.295081+06:00",
       "last_seen": "2026-12-24T02:28:41.295102+06:00",
-      "importance_score": 18,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Discusses festival premiere, not a release date or platform; low relevance for release‑only channel.",
-      "last_ranked_at": "2026-12-24T02:31:04.848162+06:00",
+      "importance_score": 41,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "International",
+      "rank_reason": "Feature article without a release announcement; low score.",
+      "last_ranked_at": "2026-12-24T13:09:15.936844+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/francis-ford-coppola-megalopolis-alamo-drafthouse-new-years-1237257450": {
@@ -1536,13 +1511,13 @@
       "status": "pending",
       "first_seen": "2026-12-24T02:28:41.477019+06:00",
       "last_seen": "2026-12-24T02:28:41.477038+06:00",
-      "importance_score": 18,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
+      "importance_score": 41,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
       "sector": "Hollywood",
-      "rank_reason": "Provides viewership numbers and teaser comments, but no concrete release information.",
-      "last_ranked_at": "2026-12-24T02:31:04.848287+06:00",
+      "rank_reason": "Viewership data, no new release info; below publishable threshold.",
+      "last_ranked_at": "2026-12-24T13:09:15.937003+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412": {
@@ -1557,17 +1532,18 @@
       "image": "https://deadline.com/wp-content/uploads/2025/02/Zac-Efron-and-Will-Ferrell.jpg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-24T02:28:41.546185+06:00",
       "last_seen": "2026-12-24T02:28:41.546203+06:00",
       "importance_score": 100,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "Prime Video release date (March 12 2027) is officially announced, fulfilling the release‑only requirement.",
-      "last_ranked_at": "2026-12-24T02:31:04.847788+06:00",
-      "learning_pattern": ""
+      "rank_reason": "Official release date and platform announced for the comedy film, providing clear audience‑facing information.",
+      "last_ranked_at": "2026-12-24T13:09:15.937785+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-24T13:12:28.508561+06:00"
     },
     "deadline.com/2026/12/clint-eastwood-remembered-sergio-leone-don-siegel-1237257124": {
       "title": "Clint Eastwood Remembered: TV’s ‘Rawhide’ Star On The Directors Who Made Him A Hollywood Legend",
@@ -1584,13 +1560,13 @@
       "status": "pending",
       "first_seen": "2026-12-24T02:28:41.631245+06:00",
       "last_seen": "2026-12-24T02:28:41.631265+06:00",
-      "importance_score": 18,
+      "importance_score": 34,
       "priority_type": "OTT / Streaming Availability",
       "priority_tier": 1,
       "priority_rank": 1,
       "sector": "Hollywood",
-      "rank_reason": "Retrospective piece without a new release announcement.",
-      "last_ranked_at": "2026-12-24T02:31:04.847512+06:00",
+      "rank_reason": "Retrospective piece, not a release announcement.",
+      "last_ranked_at": "2026-12-24T13:09:15.937147+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774": {
@@ -1608,13 +1584,13 @@
       "status": "pending",
       "first_seen": "2026-12-24T02:28:41.702423+06:00",
       "last_seen": "2026-12-24T02:28:41.702440+06:00",
-      "importance_score": 18,
+      "importance_score": 24,
       "priority_type": "Season Renewals / New Season Updates",
       "priority_tier": 2,
       "priority_rank": 7,
       "sector": "Hollywood",
-      "rank_reason": "Mentions renewal but no release date or platform details; low score for release‑only criteria.",
-      "last_ranked_at": "2026-12-24T02:31:04.848357+06:00",
+      "rank_reason": "Cast departures reported; no confirmed release date, thus low score.",
+      "last_ranked_at": "2026-12-24T13:09:15.938424+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/news/the-revenge-of-la-llorona-release-date-m-night-shyamalan-1236983961": {
@@ -1654,17 +1630,18 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/ortega.jpg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-24T02:28:42.115381+06:00",
       "last_seen": "2026-12-24T02:28:42.115398+06:00",
       "importance_score": 100,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "Variety reports a September 2026 theatrical release for Jenna Ortega’s film, meeting all release‑only criteria.",
-      "last_ranked_at": "2026-12-24T02:31:04.847716+06:00",
-      "learning_pattern": ""
+      "rank_reason": "Confirmed September release date for the Jenna Ortega film, giving full release details.",
+      "last_ranked_at": "2026-12-24T13:09:15.937658+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-24T13:12:23.040605+06:00"
     },
     "variety.com/2026/film/news/where-to-stream-clint-eastwood-movies-1236983821": {
       "title": "Where to Stream Clint Eastwood’s Biggest Movies",
@@ -1681,13 +1658,159 @@
       "status": "pending",
       "first_seen": "2026-12-24T02:28:42.479425+06:00",
       "last_seen": "2026-12-24T02:28:42.479443+06:00",
-      "importance_score": 18,
+      "importance_score": 44,
       "priority_type": "OTT / Streaming Availability",
       "priority_tier": 1,
       "priority_rank": 1,
       "sector": "Hollywood",
-      "rank_reason": "Article lists existing streaming options; no new release announced, so score remains low.",
-      "last_ranked_at": "2026-12-24T02:31:04.847447+06:00",
+      "rank_reason": "Curated guide, not a new release; does not meet release‑only criteria.",
+      "last_ranked_at": "2026-12-24T13:09:15.936735+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817": {
+      "title": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
+      "url": "https://deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817/",
+      "canonical": "deadline.com/2026/12/emily-in-paris-stars-tease-always-potential-more-1237257817",
+      "published_dt": "2026-12-24T09:22:15+06:00",
+      "published_date": "2026-12-24T09:22:15+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "While the final season of Emily in Paris is upon us, it’s not necessarily au revoir for the stars of the Netflix series. Ahead of Season 6, which debuts Christmas Eve on the streamer, Lily Collins and Ashley Park teased “there’s always potential for more” of the Darren Star series, but they’re treating the season […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/EIP_510_Unit_01375R.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T13:08:43.528740+06:00",
+      "last_seen": "2026-12-24T13:08:43.528759+06:00",
+      "importance_score": 90,
+      "priority_type": "Season Renewals / New Season Updates",
+      "priority_tier": 2,
+      "priority_rank": 7,
+      "sector": "Hollywood",
+      "rank_reason": "Confirms the same Christmas Eve launch for Season 6, reinforcing the release information.",
+      "last_ranked_at": "2026-12-24T13:09:15.938295+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810": {
+      "title": "All Five ‘Twilight Saga’ Films Starring New Bond Robert Pattinson Set For China Release; ‘Dune 3’ Tickets Still On Sale",
+      "url": "https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/",
+      "canonical": "deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810",
+      "published_dt": "2026-12-24T09:21:07+06:00",
+      "published_date": "2026-12-24T09:21:07+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "While there are no signs so far of Dune: Part Three being withdrawn from release in China, local cinema-goers are in for an extra treat in the New Year as all five films in the Twilight Saga franchise, starring Kristen Stewart and Robert Pattinson, have been scheduled for theatrical release. As part of celebrations for […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/11/twilight.jpeg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T13:08:43.699614+06:00",
+      "last_seen": "2026-12-24T13:08:43.699634+06:00",
+      "importance_score": 100,
+      "priority_type": "Theatrical Releases / Re-releases",
+      "priority_tier": 1,
+      "priority_rank": 5,
+      "sector": "Hollywood",
+      "rank_reason": "All five Twilight films scheduled for theatrical release in China, a major market event with confirmed dates.",
+      "last_ranked_at": "2026-12-24T13:09:15.937529+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-24T13:12:17.457708+06:00"
+    },
+    "deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735": {
+      "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
+      "url": "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/",
+      "canonical": "deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735",
+      "published_dt": "2026-12-24T06:14:17+06:00",
+      "published_date": "2026-12-24T06:14:17+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Frisco King is off to a strong start on Paramount+ with 4.8 million viewers through its first three days globally, per Skydance. The company says that the latest expansion of the Taylor Sheridan creative universe, which stars Samuel L. Jackson, ranks as the No. 2 Paramount+ U.S. original series launch ever, behind only Dutton Ranch, […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T13:08:44.082887+06:00",
+      "last_seen": "2026-12-24T13:08:44.082908+06:00",
+      "importance_score": 65,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "Reports strong early viewership but no new release date; scores below publishable threshold.",
+      "last_ranked_at": "2026-12-24T13:09:15.936309+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156": {
+      "title": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+      "url": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
+      "canonical": "variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156",
+      "published_dt": "2026-12-24T11:18:54+06:00",
+      "published_date": "2026-12-24T11:18:54+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Netflix’s “Emily in Paris” might be coming to a close with the looming premiere of its sixth and final season, but according to star Ashley Park, that might not mean audiences are saying goodbye to the characters forever. “I don’t want to give anything away, but it doesn’t feel like the end,” Park, who plays […]",
+      "image": "https://variety.com/wp-content/uploads/2026/08/EIP_Unit_01072RX-e1792756992715.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-24T13:08:44.660364+06:00",
+      "last_seen": "2026-12-24T13:08:44.660384+06:00",
+      "importance_score": 90,
+      "priority_type": "Season Renewals / New Season Updates",
+      "priority_tier": 2,
+      "priority_rank": 7,
+      "sector": "Hollywood",
+      "rank_reason": "Season 6 of the Netflix series has a confirmed premiere date (Christmas Eve), making it a release‑date confirmation.",
+      "last_ranked_at": "2026-12-24T13:09:15.938158+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-24T13:12:34.813856+06:00"
+    },
+    "variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096": {
+      "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/",
+      "canonical": "variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096",
+      "published_dt": "2026-12-24T05:00:00+06:00",
+      "published_date": "2026-12-24T05:00:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "“Frisco King,” Taylor Sheridan’s new drama series starring Samuel L. Jackson, reached 4.8 million viewers across the globe in its first three days of streaming on Paramount+. Measured by Skydance, that total makes the “Tulsa King” spinoff the No. 4 most-watched original series of all time on Paramount+. Skydance didn’t provide a total number of […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/FriscoKing_102_EM_0429_00038_RT-1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T13:08:45.347560+06:00",
+      "last_seen": "2026-12-24T13:08:45.347577+06:00",
+      "importance_score": 65,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "Viewership data without a new release announcement; low publishable score.",
+      "last_ranked_at": "2026-12-24T13:09:15.936464+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721": {
+      "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
+      "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
+      "canonical": "variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "published_dt": "2026-12-24T04:15:00+06:00",
+      "published_date": "2026-12-24T04:15:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Critical Role star Matthew Mercer has had a considerable amount of work going on away from the D&D table this year. From his roles in the recently released “The Legend of Zelda: Ocarina of Time” remake and “Warframe” game update “Tau” to the announcements that he’s joining the upcoming “Kingdom Hearts 4″ and developing a […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Matthew-Mercer.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-24T13:08:45.545189+06:00",
+      "last_seen": "2026-12-24T13:08:45.545206+06:00",
+      "importance_score": 53,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "International",
+      "rank_reason": "Interview content, no concrete release details; below publishable threshold.",
+      "last_ranked_at": "2026-12-24T13:09:15.936596+06:00",
       "learning_pattern": ""
     }
   },
@@ -3236,6 +3359,106 @@
       "selected_at": "2026-12-24T02:39:12.242215+06:00",
       "status": "published",
       "message_id": 1389
+    },
+    "twilight_china_theatrical_2027_new_year": {
+      "event_id": "twilight_china_theatrical_2027_new_year",
+      "canonical_url": "deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810",
+      "original_url": "https://deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Various distributors",
+      "event_cluster_id": "evt_2a73ec9515",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Twilight Saga",
+      "summary": "All five Twilight films will hit Chinese theaters in January 2027 as part of the franchise’s 20th‑anniversary celebration.",
+      "highlights": [
+        "First theatrical run of New Moon, Eclipse and Breaking Dawn Part 2 in China",
+        "Release dates span Jan 13‑22, 2027 across major Chinese cinemas",
+        "Distributed by Zhijiang Pictures Media for China Film Group"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-24T09:21:07+06:00",
+      "selected_at": "2026-12-24T13:12:17.457837+06:00",
+      "status": "published",
+      "message_id": 1390
+    },
+    "nasty_september_2027_release": {
+      "event_id": "nasty_september_2027_release",
+      "canonical_url": "variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975",
+      "original_url": "https://variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975/",
+      "source": "Variety",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Universal Pictures",
+      "event_cluster_id": "evt_92faad3852",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Nasty",
+      "summary": "Jenna Ortega’s film “Nasty” is slated for a wide theatrical release on September 17, 2027.",
+      "highlights": [
+        "Set for wide release on September 17, 2027",
+        "Distributed by Warner Bros.’ Clockwork label",
+        "Title dispute with Universal’s “Naughty” resolved by moving to September"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-24T01:55:00+06:00",
+      "selected_at": "2026-12-24T13:12:23.040641+06:00",
+      "status": "published",
+      "message_id": 1391
+    },
+    "judgment_day_prime_release_2027_03_12": {
+      "event_id": "judgment_day_prime_release_2027_03_12",
+      "canonical_url": "deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412",
+      "original_url": "https://deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Amazon MGM Studios",
+      "event_cluster_id": "evt_bd9974d000",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Judgment Day",
+      "summary": "Amazon MGM Studios comedy starring Will Ferrell and Zac Efron will debut on Prime Video in March 2027.",
+      "highlights": [
+        "Stars Will Ferrell, Zac Efron, Priyanka Chopra Jonas",
+        "Directed by Nicholas Stoller",
+        "Release set for March 12, 2027 on Prime Video"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-23T23:07:25+06:00",
+      "selected_at": "2026-12-24T13:12:28.508594+06:00",
+      "status": "published",
+      "message_id": 1392
+    },
+    "emily_paris_s6_release_2026_12_24": {
+      "event_id": "emily_paris_s6_release_2026_12_24",
+      "canonical_url": "variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156",
+      "original_url": "https://variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156/",
+      "source": "Variety",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Netflix",
+      "event_cluster_id": "evt_666060f2f9",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Emily in Paris",
+      "summary": "Season 6, the series’ final season, arrives on Netflix this Thursday.",
+      "highlights": [
+        "Ashley Park says Season 6 doesn’t feel like the end",
+        "Lily Collins hints at possible spin‑offs",
+        "Final season premieres on Netflix Thursday"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-24T11:18:54+06:00",
+      "selected_at": "2026-12-24T13:12:34.813890+06:00",
+      "status": "published",
+      "message_id": 1393
     }
   },
   "event_clusters": {
@@ -23568,13 +23791,69 @@
       "confidence": 0.6,
       "last_seen": "2026-12-24T02:31:04.873863+06:00",
       "headline": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle"
+    },
+    "evt_2a73ec9515": {
+      "event_id": "evt_2a73ec9515",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-24T13:09:16.001004+06:00",
+      "headline": "All Five ‘Twilight Saga’ Films Starring New Bond Robert Pattinson Set For China Release; ‘Dune 3’ Tickets Still On Sale"
+    },
+    "evt_92faad3852": {
+      "event_id": "evt_92faad3852",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-24T13:09:16.001019+06:00",
+      "headline": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)"
+    },
+    "evt_bd9974d000": {
+      "event_id": "evt_bd9974d000",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-24T13:09:16.001023+06:00",
+      "headline": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date"
+    },
+    "evt_666060f2f9": {
+      "event_id": "evt_666060f2f9",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-24T13:09:16.001025+06:00",
+      "headline": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’"
+    },
+    "evt_e55013e1c9": {
+      "event_id": "evt_e55013e1c9",
+      "topic": "New Season Releases",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-24T13:09:16.001028+06:00",
+      "headline": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”"
     }
   },
   "posted_event_ids": [
-    "evt_303d72f6d9",
-    "evt_9877e8ac1e",
-    "evt_6396889d7b",
-    "evt_0cac10c578",
     "evt_4a9624b9e9",
     "evt_a3aa06ff45",
     "evt_aa9a923042",
@@ -24070,11 +24349,13 @@
     "evt_70af6b1017",
     "evt_5522f82db8",
     "evt_67e48040d7",
-    "evt_32d23f56ff"
+    "evt_32d23f56ff",
+    "evt_2a73ec9515",
+    "evt_92faad3852",
+    "evt_bd9974d000",
+    "evt_666060f2f9"
   ],
   "recent_titles": [
-    "philadelphia 76ers vs new york knicks",
-    "dancing with the stars",
     "gene schwam",
     "jengira s magnificent dream",
     "la bola negra",
@@ -24474,7 +24755,11 @@
     "baywatch",
     "memorial",
     "the revenge of la llorona",
-    "megalopolis"
+    "megalopolis",
+    "twilight saga",
+    "nasty",
+    "judgment day",
+    "emily in paris"
   ],
   "work_memory": {
     "you can see everything": {
@@ -24875,132 +25160,6 @@
         "New Movie / Series Announcements": "2026-10-23T17:22:15.451083+06:00"
       },
       "last_published_at": "2026-10-23T17:22:15.451080+06:00"
-    },
-    "the love hypothesis": {
-      "title": "The Love Hypothesis",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T02:41:33.589071+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T02:41:33.589079+06:00"
-      },
-      "last_published_at": "2026-09-25T02:41:33.589075+06:00"
-    },
-    "meta vr glasses": {
-      "title": "Meta VR Glasses",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T02:41:38.863424+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T02:41:38.863434+06:00"
-      },
-      "last_published_at": "2026-09-25T02:41:38.863430+06:00"
-    },
-    "tongue tied management": {
-      "title": "Tongue Tied Management",
-      "sector": "International",
-      "first_published_at": "2026-09-25T12:24:37.875640+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:24:37.875649+06:00"
-      },
-      "last_published_at": "2026-09-25T12:24:37.875646+06:00"
-    },
-    "aamir khan": {
-      "title": "Aamir Khan",
-      "sector": "Indian",
-      "first_published_at": "2026-09-25T12:24:43.255571+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:24:43.255579+06:00"
-      },
-      "last_published_at": "2026-09-25T12:24:43.255576+06:00"
-    },
-    "fake skating": {
-      "title": "Fake Skating",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:24:48.259259+06:00",
-      "published_events": {
-        "Cast / Character Announcements": "2026-09-25T12:24:48.259266+06:00"
-      },
-      "last_published_at": "2026-09-25T12:24:48.259264+06:00"
-    },
-    "american idol": {
-      "title": "American Idol",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:24:53.826419+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:24:53.826427+06:00"
-      },
-      "last_published_at": "2026-09-25T12:24:53.826424+06:00"
-    },
-    "big brother": {
-      "title": "Big Brother",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:24:58.713451+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:24:58.713459+06:00"
-      },
-      "last_published_at": "2026-09-25T12:24:58.713456+06:00"
-    },
-    "star trek strange new worlds": {
-      "title": "Star Trek: Strange New Worlds",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:25:03.841447+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:25:03.841454+06:00"
-      },
-      "last_published_at": "2026-09-25T12:25:03.841451+06:00"
-    },
-    "patient zero": {
-      "title": "Patient Zero",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:25:09.682723+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:25:09.682730+06:00"
-      },
-      "last_published_at": "2026-09-25T12:25:09.682727+06:00"
-    },
-    "the batman": {
-      "title": "The Batman",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:25:14.635723+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:25:14.635730+06:00"
-      },
-      "last_published_at": "2026-09-25T12:25:14.635727+06:00"
-    },
-    "david ellison": {
-      "title": "David Ellison",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:25:19.522340+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:25:19.522348+06:00"
-      },
-      "last_published_at": "2026-09-25T12:25:19.522344+06:00"
-    },
-    "the horror show": {
-      "title": "The Horror Show",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:25:26.242212+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:25:26.242220+06:00"
-      },
-      "last_published_at": "2026-09-25T12:25:26.242216+06:00"
-    },
-    "richard s reisberg": {
-      "title": "Richard S. Reisberg",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-25T12:25:31.115374+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:25:31.115383+06:00"
-      },
-      "last_published_at": "2026-09-25T12:25:31.115380+06:00"
-    },
-    "letterboxd": {
-      "title": "Letterboxd",
-      "sector": "International",
-      "first_published_at": "2026-09-25T12:25:35.799121+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-25T12:25:35.799130+06:00"
-      },
-      "last_published_at": "2026-09-25T12:25:35.799126+06:00"
     },
     "the drive": {
       "title": "The Drive-In",
@@ -30878,53 +31037,45 @@
         "Theatrical Releases / Re-releases": "2026-12-24T02:39:12.242253+06:00"
       },
       "last_published_at": "2026-12-24T02:39:12.242251+06:00"
+    },
+    "twilight saga": {
+      "title": "Twilight Saga",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-24T13:12:17.457879+06:00",
+      "published_events": {
+        "Theatrical Releases / Re-releases": "2026-12-24T13:12:17.457885+06:00"
+      },
+      "last_published_at": "2026-12-24T13:12:17.457883+06:00"
+    },
+    "nasty": {
+      "title": "Nasty",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-24T13:12:23.040681+06:00",
+      "published_events": {
+        "Release Date Confirmations": "2026-12-24T13:12:23.040689+06:00"
+      },
+      "last_published_at": "2026-12-24T13:12:23.040686+06:00"
+    },
+    "judgment": {
+      "title": "Judgment Day",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-24T13:12:28.508638+06:00",
+      "published_events": {
+        "Release Date Confirmations": "2026-12-24T13:12:28.508644+06:00"
+      },
+      "last_published_at": "2026-12-24T13:12:28.508641+06:00"
+    },
+    "emily paris": {
+      "title": "Emily in Paris",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-24T13:12:34.813935+06:00",
+      "published_events": {
+        "OTT / Streaming Availability": "2026-12-24T13:12:34.813940+06:00"
+      },
+      "last_published_at": "2026-12-24T13:12:34.813938+06:00"
     }
   },
   "publication_fingerprints": [
-    {
-      "fingerprint": "the bell jar|Production / Filming Updates|focus features has its adaptation classic sylvia plath novel starring billie eilish and carey mulligan confirming supporting which includes danielle deadwyler till dylan hawco ice cream man lili taylor daredevil born again ella beatty monster lizzie borden story maggie kuntz broadway john proctor villain focus features its sylvia plath novel adaptation starring billie eilish and carey mulligan billie eilish makes her feature acting debut esther greenwood supporting including danielle deadwyler e",
-      "work_key": "the bell jar",
-      "priority_type": "Production / Filming Updates",
-      "headline": "The Bell Jar",
-      "event_text": "The Bell Jar Focus Features has wrapped production on its adaptation of the classic Sylvia Plath novel The Bell Jar, starring Billie Eilish and Carey Mulligan, confirming the supporting cast, which includes Danielle Deadwyler (Till), Dylan Hawco (Ice Cream Man), Lili Taylor (Daredevil: Born Again), Ella Beatty (Monster: The Lizzie Borden Story), Maggie Kuntz (Broadway’s John Proctor Is the Villain), […] Focus Features wrapped production on its Sylvia Plath novel adaptation starring Billie Eilish and Carey Mulligan. Billie Eilish makes her feature‑acting debut as Esther Greenwood Supporting cast confirmed including Danielle Deadwyler, Ella Beatty, Ike Barinholtz Directed by Sarah Polley, her first feature since winning the Oscar for Women Talking",
-      "core": "focus features has its adaptation classic sylvia plath novel starring billie eilish and carey mulligan confirming supporting which includes danielle deadwyler till dylan hawco ice cream man lili taylor daredevil born again ella beatty monster lizzie borden story maggie kuntz broadway john proctor villain focus features its sylvia plath novel adaptation starring billie eilish and carey mulligan billie eilish makes her feature acting debut esther greenwood supporting including danielle deadwyler e",
-      "event_key": "BellJar_Cast_ProductionWrap_2026",
-      "canonical": "deadline.com/2026/09/the-bell-jar-movie-connor-storrie-danielle-deadwyler-cast-1237070956",
-      "published_at": "2026-09-09T12:06:11.254341+06:00"
-    },
-    {
-      "fingerprint": "bollywoof|Cast / Character Announcements|david jonsson recently unveiled marvel next black panther set lead voice animated family feature alongside oscar winner olivia colman and the big bang theory star kunal nayyar the three will joined rhys ifans notting hill sanjeev bhaskar unforgotten and ambika mod one day the from prime animated family announces its voice featuring david jonsson olivia colman and kunal nayyar david jonsson olivia colman and kunal nayyar lead the voice the story follows british dog lost kolkata teaming with stree",
-      "work_key": "bollywoof",
-      "priority_type": "Cast / Character Announcements",
-      "headline": "Bollywoof",
-      "event_text": "Bollywoof David Jonsson, recently unveiled as Marvel’s next Black Panther, is set to lead to voice cast of upcoming animated family feature “Bollywoof” alongside Oscar winner Olivia Colman and “The Big Bang Theory” star Kunal Nayyar. The three will be joined by Rhys Ifans (“Notting Hill”), Sanjeev Bhaskar (“Unforgotten”), and Ambika Mod (“One Day”) in the film, from Prime […] Animated family film ‘Bollywoof’ announces its voice cast featuring David Jonsson, Olivia Colman and Kunal Nayyar. David Jonsson, Olivia Colman and Kunal Nayyar lead the voice cast The story follows a British dog lost in Kolkata teaming up with a street dog Produced by Prime Focus Studios with global sales handled by Embankment Films",
-      "core": "david jonsson recently unveiled marvel next black panther set lead voice animated family feature alongside oscar winner olivia colman and the big bang theory star kunal nayyar the three will joined rhys ifans notting hill sanjeev bhaskar unforgotten and ambika mod one day the from prime animated family announces its voice featuring david jonsson olivia colman and kunal nayyar david jonsson olivia colman and kunal nayyar lead the voice the story follows british dog lost kolkata teaming with stree",
-      "event_key": "Bollywoof_VoiceCast_2026",
-      "canonical": "variety.com/2026/film/global/david-jonsson-olivia-colman-kunal-nayyar-bollywoof-1236854489",
-      "published_at": "2026-09-09T12:06:19.573301+06:00"
-    },
-    {
-      "fingerprint": "the good place|New Movie / Series Announcements|after plenty speculation got that leaving netflix all regions where carries netflix original branding september 25th just previously covered back here when united states saw depart full you logged onto formerly twitter reddit tiktok recently you probably seen outrage and confusion from subscribers prevailing question seeing our inboxes wait how can netflix remove netflix original only netflix leaving soon then where fuck watch pic twitter com iy49bl7hi3 sponge era sussedsponge september 2026 val",
-      "work_key": "the good place",
-      "priority_type": "New Movie / Series Announcements",
-      "headline": "The Good Place",
-      "event_text": "The Good Place After plenty of speculation, we’ve now got official confirmation that The Good Place is leaving Netflix in all regions where it carries the “Netflix Original” branding on September 25th, just as we previously covered back here when the United States saw the series depart in full.\nIf you’ve logged onto X (formerly Twitter), Reddit, or TikTok recently, you’ve probably seen the outrage and confusion from subscribers. The prevailing question we’re seeing in our inboxes is: “Wait, how can Netflix remove a Netflix Original?!”\n\"Only on Netflix\"\n\"Leaving soon\"\nThen where the fuck do I watch it? pic.twitter.com/IY49bL7HI3\n— Sponge ! ⛓️🪚👱 era (@SussedSponge) September 6, 2026\nIt’s a valid question. After all, the word “Original” implies that Netflix made it, owns it, and will keep it on its servers until the end of time. But the reality of streaming rights is a lot more complicated than a red ‘N’ logo on a thumbnail.\nHere’s the scoop on why Eleanor, Chidi, Tahani, and Jason are packing their bags, and why “Original” doesn’t always mean forever.\nThe “Netflix Original” Label Explained\nTo understand why The Good Place is leaving, we have to look back at how the show was distributed.\nThe Good Pl The series will leave Netflix internationally on September 25, 2026 as its licensing window ends. Netflix will remove the show from all regions on Sep 25 2026 International streaming r",
-      "core": "after plenty speculation got that leaving netflix all regions where carries netflix original branding september 25th just previously covered back here when united states saw depart full you logged onto formerly twitter reddit tiktok recently you probably seen outrage and confusion from subscribers prevailing question seeing our inboxes wait how can netflix remove netflix original only netflix leaving soon then where fuck watch pic twitter com iy49bl7hi3 sponge era sussedsponge september 2026 val",
-      "event_key": "The Good Place Leaving Netflix",
-      "canonical": "whats-on-netflix.com/leaving-soon/why-the-good-place-is-leaving-netflix-internationally-yes-even-though-its-a-netflix-original",
-      "published_at": "2026-09-09T17:10:03.217624+06:00"
-    },
-    {
-      "fingerprint": "babylon berlin|Release Date Confirmations|only took five weeks change everything following hitler appointment chancellor jan 1933 the fifth and final hit german neo noir blends history and fiction one last time its characters witness the rise the nazi party and its unhinged violence until hitler full ascension the german neo noir concludes with its fifth and final releasing september final drops ard mediathek all simultaneously after year run ard mediathek september 2026",
-      "work_key": "babylon berlin",
-      "priority_type": "Release Date Confirmations",
-      "headline": "Babylon Berlin",
-      "event_text": "Babylon Berlin It only took five weeks to change everything. Following Hitler’s appointment as Chancellor on Jan. 30, 1933, the fifth and final season of hit German neo-noir series “Babylon Berlin” blends history and fiction one last time as its characters witness the rise of the Nazi Party and its unhinged violence, until Hitler’s full ascension to […] The German neo‑noir series concludes with its fifth and final season releasing on September 10. Final season drops on ARD’s Mediathek All episodes release simultaneously Series wraps after a 13‑year run ARD Mediathek September 10, 2026",
-      "core": "only took five weeks change everything following hitler appointment chancellor jan 1933 the fifth and final hit german neo noir blends history and fiction one last time its characters witness the rise the nazi party and its unhinged violence until hitler full ascension the german neo noir concludes with its fifth and final releasing september final drops ard mediathek all simultaneously after year run ard mediathek september 2026",
-      "event_key": "final_season",
-      "canonical": "variety.com/2026/tv/global/babylon-berlin-final-season-tykwer-von-borries-ard-1236851585",
-      "published_at": "2026-09-09T17:10:08.529867+06:00"
-    },
     {
       "fingerprint": "bunker|First Look / First Glimpse / Posters|list couple pen lope cruz and javier bardem touched down the venice festival tuesday for the competition world oscar winning french florian zeller highly anticipated thriller bardem plays architect who takes ethically questionable project build survivalist for tech billionaire move that florian zeller thriller venice with real life couple pen lope cruz and javier bardem playing fictional married pair the venice festival competition bardem plays architect building survivalist for tech billionaire",
       "work_key": "bunker",
@@ -41880,6 +42031,50 @@
       "event_key": "theatrical_re_release",
       "canonical": "deadline.com/2026/12/francis-ford-coppola-megalopolis-alamo-drafthouse-new-years-1237257450",
       "published_at": "2026-12-24T02:39:12.242459+06:00"
+    },
+    {
+      "fingerprint": "twilight saga|Theatrical Releases / Re-releases|while there are signs far dune part three being withdrawn from china local goers are for extra treat the year all five films the franchise starring kristen stewart and robert pattinson have been scheduled for part celebrations for all five films will hit chinese theaters january 2027 part the franchise 20th anniversary celebration run moon eclipse and breaking dawn part china dates span jan 2027 across major chinese cinemas distributed zhijiang pictures media for china group chinese cinemas dist",
+      "work_key": "twilight saga",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "headline": "Twilight Saga",
+      "event_text": "Twilight Saga While there are no signs so far of Dune: Part Three being withdrawn from release in China, local cinema-goers are in for an extra treat in the New Year as all five films in the Twilight Saga franchise, starring Kristen Stewart and Robert Pattinson, have been scheduled for theatrical release. As part of celebrations for […] All five Twilight films will hit Chinese theaters in January 2027 as part of the franchise’s 20th‑anniversary celebration. First theatrical run of New Moon, Eclipse and Breaking Dawn Part 2 in China Release dates span Jan 13‑22, 2027 across major Chinese cinemas Distributed by Zhijiang Pictures Media for China Film Group Chinese cinemas (distributed by Zhijiang Pictures Media) January 13, 2027",
+      "core": "while there are signs far dune part three being withdrawn from china local goers are for extra treat the year all five films the franchise starring kristen stewart and robert pattinson have been scheduled for part celebrations for all five films will hit chinese theaters january 2027 part the franchise 20th anniversary celebration run moon eclipse and breaking dawn part china dates span jan 2027 across major chinese cinemas distributed zhijiang pictures media for china group chinese cinemas dist",
+      "event_key": "twilight_china_theatrical_2027_new_year",
+      "canonical": "deadline.com/2026/12/twilight-saga-dune-3-robert-pattinson-china-film-group-1237257810",
+      "published_at": "2026-12-24T13:12:17.458239+06:00"
+    },
+    {
+      "fingerprint": "nasty|Release Date Confirmations|christmas has come early for mary bronstein the latest will keep its title despite recent opposition from universal pictures and its forthcoming christmas comedy naughty variety told you month ago that bronstein next jenna ortega vehicle about olympic hopeful with nightmare coach rose byrne jenna ortega slated for wide september 2027 set for wide september 2027 distributed warner bros clockwork label title dispute with universal naughty resolved moving september warner bros september 2027",
+      "work_key": "nasty",
+      "priority_type": "Release Date Confirmations",
+      "headline": "Nasty",
+      "event_text": "Nasty Christmas has come early for Mary Bronstein. The director’s latest film “Nasty” will keep its title, despite recent opposition from Universal Pictures and its forthcoming Christmas comedy “Naughty.” Variety told you a month ago that Bronstein’s next movie – a Jenna Ortega vehicle about an Olympic hopeful with a nightmare coach in Rose Byrne – […] Jenna Ortega’s film “Nasty” is slated for a wide theatrical release on September 17, 2027. Set for wide release on September 17, 2027 Distributed by Warner Bros.’ Clockwork label Title dispute with Universal’s “Naughty” resolved by moving to September Warner Bros. September 17, 2027",
+      "core": "christmas has come early for mary bronstein the latest will keep its title despite recent opposition from universal pictures and its forthcoming christmas comedy naughty variety told you month ago that bronstein next jenna ortega vehicle about olympic hopeful with nightmare coach rose byrne jenna ortega slated for wide september 2027 set for wide september 2027 distributed warner bros clockwork label title dispute with universal naughty resolved moving september warner bros september 2027",
+      "event_key": "nasty_september_2027_release",
+      "canonical": "variety.com/2026/film/news/jenna-ortega-nasty-movie-wins-title-aniston-naughty-1236983975",
+      "published_at": "2026-12-24T13:12:23.040962+06:00"
+    },
+    {
+      "fingerprint": "judgment|Release Date Confirmations|day day the amazon mgm studios comedy starring will ferrell and zac efron will bow prime video march 2027 the also stars priyanka chopra jonas jimmy tatro michael bill camp billy eichner fortune feimster heidi gardner rachel hilson tyler lofton rory scovel bobby ray bobby cannavale and regina amazon mgm studios comedy starring will ferrell and zac efron will debut prime video march 2027 stars will ferrell zac efron priyanka chopra jonas directed nicholas stoller set for march 2027 prime video pr",
+      "work_key": "judgment",
+      "priority_type": "Release Date Confirmations",
+      "headline": "Judgment Day",
+      "event_text": "Judgment Day Judgment Day, the new Amazon MGM Studios comedy starring Will Ferrell and Zac Efron, will bow on Prime Video on March 12 , 2027. The film also stars Priyanka Chopra Jonas, Jimmy Tatro, Michael Peña, Bill Camp, Billy Eichner, Fortune Feimster, Heidi Gardner, Rachel Hilson, Tyler Lofton, Rory Scovel, Bobby Ray, Bobby Cannavale and Regina […] Amazon MGM Studios comedy starring Will Ferrell and Zac Efron will debut on Prime Video in March 2027. Stars Will Ferrell, Zac Efron, Priyanka Chopra Jonas Directed by Nicholas Stoller Release set for March 12, 2027 on Prime Video Prime Video March 12, 2027",
+      "core": "day day the amazon mgm studios comedy starring will ferrell and zac efron will bow prime video march 2027 the also stars priyanka chopra jonas jimmy tatro michael bill camp billy eichner fortune feimster heidi gardner rachel hilson tyler lofton rory scovel bobby ray bobby cannavale and regina amazon mgm studios comedy starring will ferrell and zac efron will debut prime video march 2027 stars will ferrell zac efron priyanka chopra jonas directed nicholas stoller set for march 2027 prime video pr",
+      "event_key": "judgment_day_prime_release_2027_03_12",
+      "canonical": "deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412",
+      "published_at": "2026-12-24T13:12:28.508924+06:00"
+    },
+    {
+      "fingerprint": "emily paris|OTT / Streaming Availability|netflix might coming close with the looming its sixth and final but according star ashley park that might not mean audiences are saying goodbye the characters forever don want give anything away but doesn feel like the end park who plays the final arrives netflix this thursday ashley park doesn feel like the end lily collins hints possible spin offs final netflix thursday netflix 2026",
+      "work_key": "emily paris",
+      "priority_type": "OTT / Streaming Availability",
+      "headline": "Emily in Paris",
+      "event_text": "Emily in Paris Netflix’s “Emily in Paris” might be coming to a close with the looming premiere of its sixth and final season, but according to star Ashley Park, that might not mean audiences are saying goodbye to the characters forever. “I don’t want to give anything away, but it doesn’t feel like the end,” Park, who plays […] Season 6, the series’ final season, arrives on Netflix this Thursday. Ashley Park says Season 6 doesn’t feel like the end Lily Collins hints at possible spin‑offs Final season premieres on Netflix Thursday Netflix 2026-12-26",
+      "core": "netflix might coming close with the looming its sixth and final but according star ashley park that might not mean audiences are saying goodbye the characters forever don want give anything away but doesn feel like the end park who plays the final arrives netflix this thursday ashley park doesn feel like the end lily collins hints possible spin offs final netflix thursday netflix 2026",
+      "event_key": "emily_paris_s6_release_2026_12_24",
+      "canonical": "variety.com/2026/tv/news/emily-in-paris-ashley-park-lily-collins-season-6-1236984156",
+      "published_at": "2026-12-24T13:12:34.814301+06:00"
     }
   ],
   "fresh_start_at": "2026-09-07T13:58:06.173598+06:00",
@@ -42030,17 +42225,12 @@
       ]
     },
     "routine_interview": {
-      "observations": 5,
-      "low_score_count": 5,
-      "total_score": 156,
-      "avg_score": 31.2,
-      "last_seen": "2026-12-24T02:31:04.848825+06:00",
+      "observations": 6,
+      "low_score_count": 6,
+      "total_score": 174,
+      "avg_score": 29.0,
+      "last_seen": "2026-12-24T13:08:43.221244+06:00",
       "examples": [
-        {
-          "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
-          "score": 41,
-          "priority_type": "New Movie / Series Announcements"
-        },
         {
           "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
           "score": 41,
@@ -42060,211 +42250,16 @@
           "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
           "score": 18,
           "priority_type": "OTT / Streaming Availability"
+        },
+        {
+          "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
+          "score": 18,
+          "priority_type": "OTT / Streaming Availability"
         }
       ]
     }
   },
   "score_history": [
-    {
-      "title": "2026-27 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
-      "score": 40,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.122739+06:00"
-    },
-    {
-      "title": "'Knight Of The Seven Kingdoms' Sets Season 2 Release Date; Trailer",
-      "score": 87,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.123126+06:00"
-    },
-    {
-      "title": "Molly Shannon Latest To Join Netflix’s ‘Non-Refundable’",
-      "score": 64,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.123245+06:00"
-    },
-    {
-      "title": "Mekki Leeper’s ‘New Money’ Comedy Casts 4 As Series Regulars; Rhys Thomas To Direct Pilot",
-      "score": 58,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.123374+06:00"
-    },
-    {
-      "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
-      "score": 56,
-      "pattern": "celebrity_lifestyle",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.123481+06:00"
-    },
-    {
-      "title": "‘BioShock’ Boss on ‘Memento Mori’ Reveal and Why ‘The Hunter Games’ Director Is the Perfect Choice for the Live-Action Movie",
-      "score": 50,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-11T22:12:39.123621+06:00"
-    },
-    {
-      "title": "‘Hunger Games: Sunrise on the Reaping’ Star Iona Bell Joins Netflix’s ‘Assassin’s Creed’ Series (EXCLUSIVE)",
-      "score": 45,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-11T22:12:39.123776+06:00"
-    },
-    {
-      "title": "Netflix Sets ‘Malbaie’ As First French-Canadian Scripted Series",
-      "score": 45,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.123894+06:00"
-    },
-    {
-      "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
-      "score": 45,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-11T22:12:39.124030+06:00"
-    },
-    {
-      "title": "Linden Entertainment Signs ‘The Mummy: Book Of The Dead’s Tara Emad",
-      "score": 44,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.124147+06:00"
-    },
-    {
-      "title": "Sarah Pidgeon Joins Meryl Streep Netflix Series ‘The Corrections’",
-      "score": 44,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.124268+06:00"
-    },
-    {
-      "title": "James Cameron Inks Overall Skydance Deal Spanning Movies and TV, Plans to Direct ‘Two Event-Scale Theatrical Tentpoles’",
-      "score": 44,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-11T22:12:39.124402+06:00"
-    },
-    {
-      "title": "‘Love Story’ Star Sarah Pidgeon Joins ‘The Corrections’ Series at Netflix",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-11T22:12:39.124522+06:00"
-    },
-    {
-      "title": "How the BFI and Universal Trained the U.K.’s Next Generation of Film Projectionists — With a Little Help From ‘The Odyssey’",
-      "score": 36,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-11T22:12:39.124664+06:00"
-    },
-    {
-      "title": "‘Wild Horse Nine’ Cinematographer Ben Davis Breaks Down the Film’s Intimate and Emotional Ending",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-11T22:12:39.124801+06:00"
-    },
-    {
-      "title": "BBC Chart Show Refuses To Play “Tasteless” AI Song Protesting Against “Netflix Tax”",
-      "score": 34,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.124927+06:00"
-    },
-    {
-      "title": "‘The Traitors’ Returns: BBC Sets Season 5 Premiere Date & Drops Teaser Trailer",
-      "score": 80,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-11T22:12:39.125044+06:00"
-    },
-    {
-      "title": "The Black List 2026: Two Nerds Steal Guy Fieri’s Lamborghini, Three Frat Boys Invent Four Loko, Reed Hastings and Marc Randolph Start Netfli",
-      "score": 40,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-12T14:37:53.814174+06:00"
-    },
-    {
-      "title": "Bhogi On OTT: శర్వానంద్‌కు షాక్.. రెండు వారాలకే ఓటీటీలోకి భోగి, స్ట్రీమింగ్ ఎందులో అంటే? | Bhogi OTT Release Date: Sharwanand's Film to Stre",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "telugu.filmibeat.com",
-      "seen_at": "2026-12-12T14:37:53.814282+06:00"
-    },
-    {
-      "title": "‘Vought Rising’ Showrunner Paul Grellong Inks New Sony Pictures TV Overall Deal, Sets ‘Ghost Army’ Drama For Development At Netflix With Eri",
-      "score": 56,
-      "pattern": "celebrity_lifestyle",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-12T14:37:53.814392+06:00"
-    },
-    {
-      "title": "OTT Release: மிஸ் பண்ணிடாதீங்க.. நாளை ஒரே நாளில் ஓடிடியில் இத்தனை படங்களா?  | List of Movies Releasing on OTT Tomorrow, December 11 - Tamil ",
-      "score": 60,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "tamil.filmibeat.com",
-      "seen_at": "2026-12-12T14:37:53.814473+06:00"
-    },
-    {
-      "title": "Percy Jackson and the Olympians Season 3 Is Now Streaming | Explore Disney+ - Disney Plus",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "disneyplus.com",
-      "seen_at": "2026-12-12T14:40:29.673448+06:00"
-    },
-    {
-      "title": "2026-27 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
-      "score": 69,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Deadline",
-      "seen_at": "2026-12-12T14:40:29.673570+06:00"
-    },
-    {
-      "title": "‘The Traitors’ Returns: BBC Sets Season 5 Premiere Date & Drops Teaser Trailer",
-      "score": 82,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-12-12T14:40:29.673687+06:00"
-    },
-    {
-      "title": "David Harbour On Reuniting With Kristen Bell In ‘Violent Night 2’ After They Were “Broadway Kids Together”",
-      "score": 79,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Deadline",
-      "seen_at": "2026-12-12T14:40:29.673815+06:00"
-    },
     {
       "title": "‘BioShock’ Boss on ‘Memento Mori’ Reveal and Why ‘The Hunter Games’ Director Is the Perfect Choice for the Live-Action Movie",
       "score": 65,
@@ -46064,18 +46059,218 @@
       "priority_type": "OTT Platform Acquisition / Streaming Rights",
       "source": "Deadline",
       "seen_at": "2026-12-24T02:31:04.849709+06:00"
+    },
+    {
+      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
+      "score": 31,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:08:43.220202+06:00"
+    },
+    {
+      "title": "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexua",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:08:43.220337+06:00"
+    },
+    {
+      "title": "Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:08:43.220457+06:00"
+    },
+    {
+      "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Sh",
+      "score": 40,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:08:43.220593+06:00"
+    },
+    {
+      "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:08:43.220724+06:00"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Lis",
+      "score": 36,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:08:43.220852+06:00"
+    },
+    {
+      "title": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE",
+      "score": 43,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:08:43.220962+06:00"
+    },
+    {
+      "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
+      "score": 18,
+      "pattern": "routine_interview",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:08:43.221251+06:00"
+    },
+    {
+      "title": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
+      "score": 65,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.938657+06:00"
+    },
+    {
+      "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
+      "score": 65,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:09:15.938786+06:00"
+    },
+    {
+      "title": "Matthew Mercer on ‘Critical Role’ Live-Action Movie Script, Unique ‘Warframe’ Role and What Disney IP He Wants in ‘Kingdom Hearts 4’",
+      "score": 53,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:09:15.938921+06:00"
+    },
+    {
+      "title": "Where to Stream Clint Eastwood’s Biggest Movies",
+      "score": 44,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:09:15.939027+06:00"
+    },
+    {
+      "title": "For ‘Club Kid’s Jordan Firstman, Writing From The Heart Hurts “Like A Bad Ayahuasca Trip”",
+      "score": 41,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.939154+06:00"
+    },
+    {
+      "title": "Harold Perrineau Celebrates ‘From’ Getting Billions Of Views On Netflix; Teases “A Lot Of People Will Die” In Final Season",
+      "score": 41,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.939281+06:00"
+    },
+    {
+      "title": "Clint Eastwood Remembered: TV’s ‘Rawhide’ Star On The Directors Who Made Him A Hollywood Legend",
+      "score": 34,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.939399+06:00"
+    },
+    {
+      "title": "How the British Royal Family Is Stealing Harry and Meghan’s TV Crown With a New Streaming Push",
+      "score": 25,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:09:15.939529+06:00"
+    },
+    {
+      "title": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
+      "score": 56,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.939654+06:00"
+    },
+    {
+      "title": "All Five ‘Twilight Saga’ Films Starring New Bond Robert Pattinson Set For China Release; ‘Dune 3’ Tickets Still On Sale",
+      "score": 100,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.939778+06:00"
+    },
+    {
+      "title": "Jenna Ortega’s ‘Nasty’ Sets September Release Date After Movie Title Dispute With Jennifer Aniston’s ‘Naughty’ (EXCLUSIVE)",
+      "score": 100,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:09:15.939898+06:00"
+    },
+    {
+      "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
+      "score": 100,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.940009+06:00"
+    },
+    {
+      "title": "Netflix Greenlights German Version Of ‘Got Talent’ & Recruits Former ‘America’s Got Talent’ Judge Heidi Klum",
+      "score": 64,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.940133+06:00"
+    },
+    {
+      "title": "Swedish Filmmaker Alex Schulman, Whose ‘Adult Supervision’ Was Recently Oscar-Longlisted, Lines Up Family Drama Next",
+      "score": 54,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.940256+06:00"
+    },
+    {
+      "title": "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
+      "score": 90,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-24T13:09:15.940388+06:00"
+    },
+    {
+      "title": "‘Emily in Paris’ Stars Tease There’s “Always The Potential For More” After Final Season: “We’re Open To It”",
+      "score": 90,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.940516+06:00"
+    },
+    {
+      "title": "‘Nemesis’: Four Cast Members Leaving Ahead Of Season 2 Of Netflix Series Amid Budget Cuts",
+      "score": 24,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2026-12-24T13:09:15.940640+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 64,
-    "pre_cerebras_rejected": 35354,
-    "hard_rejected": 12749,
+    "raw_discovered": 69,
+    "pre_cerebras_rejected": 35460,
+    "hard_rejected": 12786,
     "duplicate_rejected": 246,
-    "learned_rejected": 22359,
-    "passed_to_cerebras": 5122,
-    "cerebras_ranked": 11826,
-    "published": 1050,
-    "estimated_candidates_avoided": 35354
+    "learned_rejected": 22428,
+    "passed_to_cerebras": 5129,
+    "cerebras_ranked": 11843,
+    "published": 1054,
+    "estimated_candidates_avoided": 35460
   },
   "source_quality": {
     "collider.com": {
@@ -46107,11 +46302,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5462,
-      "low_score_count": 4431,
-      "total_score": 274616,
+      "observations": 5473,
+      "low_score_count": 4439,
+      "total_score": 275285,
       "avg_score": 50.3,
-      "last_seen": "2026-12-24T02:31:04.849794+06:00"
+      "last_seen": "2026-12-24T13:09:15.940775+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -46128,11 +46323,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5670,
-      "low_score_count": 4691,
-      "total_score": 269198,
+      "observations": 5676,
+      "low_score_count": 4695,
+      "total_score": 269575,
       "avg_score": 47.5,
-      "last_seen": "2026-12-24T02:31:04.849790+06:00"
+      "last_seen": "2026-12-24T13:09:15.940763+06:00"
     },
     "indiewire.com": {
       "observations": 10,
@@ -46256,7 +46451,7 @@
   },
   "category_coverage": {
     "Major Film Announcements": "2026-11-06T22:18:20.099531+06:00",
-    "Release Dates": "2026-12-24T02:39:12.242473+06:00",
+    "Release Dates": "2026-12-24T13:12:34.814319+06:00",
     "Studio Business": "2026-10-24T20:35:57.113797+06:00",
     "Streaming Platform News": "2026-11-06T22:17:44.559012+06:00",
     "Franchises and IP": "2026-11-06T22:17:34.555229+06:00",
