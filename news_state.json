@@ -1,440 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"aff3e549f648e588942e4d8348c7e3cf\"",
-      "last_modified": "Thu, 24 Dec 2026 21:00:14 GMT",
-      "last_checked": "2026-12-25T03:07:01.647212+06:00",
+      "etag": "W/\"3b151ab83c339e25cf301b0404b0051b\"",
+      "last_modified": "Fri, 25 Dec 2026 06:14:41 GMT",
+      "last_checked": "2026-12-25T13:29:32.527527+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"c71a7e3364851947bad61f84c6dd3434\"",
-      "last_modified": "Thu, 24 Dec 2026 20:15:15 GMT",
-      "last_checked": "2026-12-25T03:07:02.655084+06:00",
+      "etag": "W/\"d099b3071f3d38e0519cc967580cbf26\"",
+      "last_modified": "Fri, 25 Dec 2026 05:36:17 GMT",
+      "last_checked": "2026-12-25T13:29:33.627188+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"e3ff9fdc482d7a2aabd1c0ce0d68276b\"",
-      "last_modified": "Thu, 24 Dec 2026 20:54:26 GMT",
-      "last_checked": "2026-12-25T03:07:03.600204+06:00",
+      "etag": "W/\"9d090c906cb8eb242fbc5ffb8f34640d\"",
+      "last_modified": "Fri, 25 Dec 2026 04:24:26 GMT",
+      "last_checked": "2026-12-25T13:29:34.454459+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"61edf523d8c62b8317e2a525af061b09\"",
-      "last_modified": "Thu, 24 Dec 2026 21:00:00 GMT",
-      "last_checked": "2026-12-25T03:07:04.242452+06:00",
+      "etag": "\"fa2d19f292b002fac20040705b9b3885\"",
+      "last_modified": "Thu, 24 Dec 2026 22:33:08 GMT",
+      "last_checked": "2026-12-25T13:29:35.122931+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"41fc6e5413ef60749fdb02e2014ebe12\"",
-      "last_modified": "Thu, 24 Dec 2026 20:16:24 GMT",
-      "last_checked": "2026-12-25T03:07:04.828533+06:00",
+      "etag": "W/\"b0942eb059ee6bf3259044b1e5743591\"",
+      "last_modified": "Thu, 24 Dec 2026 23:42:11 GMT",
+      "last_checked": "2026-12-25T13:29:35.716393+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-25T03:07:05.231683+06:00",
+      "last_checked": "2026-12-25T13:29:36.032798+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"6728449f3274dd322541ddd78c803653\"",
-      "last_modified": "Thu, 24 Dec 2026 15:46:21 GMT",
-      "last_checked": "2026-12-25T03:07:05.957305+06:00",
+      "etag": "\"8c5b9371a241b2fc72609ed973d23416\"",
+      "last_modified": "Thu, 24 Dec 2026 22:12:00 GMT",
+      "last_checked": "2026-12-25T13:29:36.875197+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-25T03:07:08.147296+06:00",
+      "last_checked": "2026-12-25T13:29:38.782661+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 20:59:25 GMT",
-      "last_checked": "2026-12-25T03:07:08.510282+06:00",
+      "last_modified": "Fri, 25 Dec 2026 07:25:56 GMT",
+      "last_checked": "2026-12-25T13:29:39.061816+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-25T03:07:09.263395+06:00",
+      "last_checked": "2026-12-25T13:29:39.471638+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"406bd34aae27cc2b0de6968fccadbf2c\"",
-      "last_modified": "Thu, 24 Dec 2026 17:23:31 GMT",
-      "last_checked": "2026-12-25T03:07:09.484516+06:00",
+      "etag": "\"fb59d2a4216fa5a9e476929d0138e436\"",
+      "last_modified": "Fri, 25 Dec 2026 07:23:04 GMT",
+      "last_checked": "2026-12-25T13:29:39.496320+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-25T03:07:10.540194+06:00",
-      "fail_count": 316,
+      "last_checked": "2026-12-25T13:29:40.920889+06:00",
+      "fail_count": 317,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"2aa0a358421c759064dd895eb0f1c0fc\"",
-      "last_modified": "Thu, 24 Dec 2026 16:06:49 GMT",
-      "last_checked": "2026-12-25T03:07:10.785216+06:00",
+      "etag": "W/\"94b10cee5a18e388ccee43b3b100db1a\"",
+      "last_modified": "Fri, 25 Dec 2026 07:28:04 GMT",
+      "last_checked": "2026-12-25T13:29:41.075298+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
       "last_modified": "Thu, 24 Dec 2026 19:39:37 GMT",
-      "last_checked": "2026-12-25T03:07:12.464577+06:00",
+      "last_checked": "2026-12-25T13:29:42.347226+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-25T03:07:13.532999+06:00",
-      "fail_count": 316,
+      "last_checked": "2026-12-25T13:29:42.533470+06:00",
+      "fail_count": 317,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-25T03:07:13.849790+06:00",
-      "fail_count": 316,
+      "last_checked": "2026-12-25T13:29:42.723116+06:00",
+      "fail_count": 317,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-25T03:07:14.514345+06:00",
-      "fail_count": 316,
+      "last_checked": "2026-12-25T13:29:43.419720+06:00",
+      "fail_count": 317,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-25T03:07:14.626282+06:00",
+      "last_checked": "2026-12-25T13:29:43.444100+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-25T03:07:14.960446+06:00",
-      "fail_count": 316,
+      "last_checked": "2026-12-25T13:29:43.689128+06:00",
+      "fail_count": 317,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-25T03:07:15.259534+06:00",
-      "fail_count": 24,
+      "last_checked": "2026-12-25T13:29:44.253028+06:00",
+      "fail_count": 25,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-25T03:07:15.774692+06:00",
-      "fail_count": 316,
+      "last_checked": "2026-12-25T13:29:44.630234+06:00",
+      "fail_count": 317,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-25T03:07:15.878114+06:00",
-      "fail_count": 316,
+      "last_checked": "2026-12-25T13:29:44.666827+06:00",
+      "fail_count": 317,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-25T03:07:16.257060+06:00",
-      "fail_count": 316,
+      "last_checked": "2026-12-25T13:29:44.968024+06:00",
+      "fail_count": 317,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407": {
-      "title": "‘The Gilded Age’ Star Cynthia Nixon Talks Ada’s Forbidden Love Story In Season 4; Sonja Warfield On Picking Ada For Interracial Storyline",
-      "url": "https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/",
-      "canonical": "deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407",
-      "published_dt": "2026-12-21T09:34:19+06:00",
-      "published_date": "2026-12-21T09:34:19+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "SPOILER ALERT: The following reveals major plot points from tonight’s The Gilded Age Season 4 finale. HBO’s The Gilded Age‘s fourth season brought love again to Ada Forte’s (Cynthia Nixon) front door by way of a handsome gentleman named Dr. Reginald Harris (Dennis Haysbert). Harris, a mentor of Dr. William Kirkland’s (Jordan Donica), shared a […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/cynthia-nixon-dennis-haysbert_1.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:05.098684+06:00",
-      "last_seen": "2026-12-21T12:59:05.098704+06:00",
-      "importance_score": 0,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "International",
-      "rank_reason": "Unscored fallback; withheld from publication.",
-      "last_ranked_at": "2026-12-22T05:30:22.766774+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372": {
-      "title": "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexuality",
-      "url": "https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/",
-      "canonical": "deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372",
-      "published_dt": "2026-12-21T09:09:25+06:00",
-      "published_date": "2026-12-21T09:09:25+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "SPOILER ALERT: The following reveals major plot points for The Gilded Age‘s Season 4 finale titled “Break the Glass.” Blake Ritson was still riding high when he spoke to Deadline last week about the Season 4 finale of HBO’s hit period drama The Gilded Age, in which he brings to life the character of Oscar […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Blake-Ritson.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:05.416904+06:00",
-      "last_seen": "2026-12-21T12:59:05.416925+06:00",
-      "importance_score": 0,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "International",
-      "rank_reason": "Unscored fallback; withheld from publication.",
-      "last_ranked_at": "2026-12-22T05:30:22.766900+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730": {
-      "title": "Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia Nixon",
-      "url": "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/",
-      "canonical": "deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730",
-      "published_dt": "2026-12-21T09:00:00+06:00",
-      "published_date": "2026-12-21T09:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "We have the first major cast addition for Season 5 of HBO’s hit series The Gilded Age — Peter Gallagher. After The O.C. alum made a surprise cameo at the end of the Season 4 finale of the period drama, he confirmed to Deadline that he will be back next season — in a big […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/PeterGallagher2.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:05.609038+06:00",
-      "last_seen": "2026-12-21T12:59:05.609059+06:00",
-      "importance_score": 0,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "International",
-      "rank_reason": "Unscored fallback; withheld from publication.",
-      "last_ranked_at": "2026-12-22T05:30:22.767020+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097": {
-      "title": "‘The Gilded Age’ Co-Showrunners Break Down Season 4 Finale Episode From Couples’ Joy & Heartbreak To Season 5’s European Implications",
-      "url": "https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/",
-      "canonical": "deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097",
-      "published_dt": "2026-12-21T09:00:00+06:00",
-      "published_date": "2026-12-21T09:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "SPOILER ALERT: This post spoils major plot points for The Gilded Age Season 4 finale episode. Another season of HBO’s The Gilded Age has come to a close with a packed finale episode. Several tense relationships have mended, and the construction of The Statue of Liberty reached its climax. The action pinged between Peggy’s speech, […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/The-Gilded-Age-Season-4-Finale.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:05.784526+06:00",
-      "last_seen": "2026-12-21T12:59:05.784544+06:00",
-      "importance_score": 40,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Article is a spoiler‑filled recap; it does not announce a new release date or platform, so it scores well below the publishable threshold.",
-      "last_ranked_at": "2026-12-22T05:30:22.765348+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364": {
-      "title": "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”",
-      "url": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
-      "canonical": "deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364",
-      "published_dt": "2026-12-21T05:42:14+06:00",
-      "published_date": "2026-12-21T05:42:14+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "As the cinematic event of the year hits the theaters, the box office king Tom Cruise is showing his support. The 3x Golden Globe winner participated in the Dunesday opening weekend madness, posing at the entrances of Dune: Part Three and Avengers: Doomsday with his tickets in hand. “Dunesday. Let the holidays begin,” wrote Cruise […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Dunesday-Tom-Cruise.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:06.061177+06:00",
-      "last_seen": "2026-12-21T12:59:06.061198+06:00",
-      "importance_score": 40,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "The piece highlights a promotional appearance for an already‑opening film; it lacks a new release announcement, so its score remains below the publishable threshold.",
-      "last_ranked_at": "2026-12-22T05:30:22.765607+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350": {
-      "title": "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
-      "url": "https://deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350/",
-      "canonical": "deadline.com/2026/12/rhobh-bozoma-saint-john-injuries-3-story-fall-honeymoon-1237255350",
-      "published_dt": "2026-12-21T04:21:39+06:00",
-      "published_date": "2026-12-21T04:21:39+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Bozoma Saint John is recovering after being airlifted for surgery following a three-story fall on her honeymoon with Keely Watson. On Sunday, the Real Housewives of Beverly Hills star and former Netflix CMO revealed that she “suffered devastating and severe injuries to my entire body,” sharing photos and video of her injuries from the hospital […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/04/NUP_210044_00534_Bozoma-e1797803285258.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:06.408065+06:00",
-      "last_seen": "2026-12-21T12:59:06.408085+06:00",
-      "importance_score": 40,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Personal injury news; no release component.",
-      "last_ranked_at": "2026-12-21T22:47:31.720383+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449": {
-      "title": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia",
-      "url": "https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/",
-      "canonical": "variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449",
-      "published_dt": "2026-12-21T10:35:00+06:00",
-      "published_date": "2026-12-21T10:35:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "In his HBO series “Scams for a Better Tomorrow,” comedian and gonzo journalist Oobah Butler exposes — and exploits — the bullshit clogging American industries. He develops a skin serum made from “ethically sourced” children’s tears to stick it to the wellness world, and he uses mind tricks to fool top sommeliers into endorsing smoke-tainted wine. His […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/prince-charles-henri-de-lobkowicz-oobah-butler.jpeg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:06.644390+06:00",
-      "last_seen": "2026-12-21T12:59:06.644411+06:00",
-      "importance_score": 0,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Unscored fallback; withheld from publication.",
-      "last_ranked_at": "2026-12-22T05:30:22.766324+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048": {
-      "title": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
-      "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/",
-      "canonical": "variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048",
-      "published_dt": "2026-12-21T10:15:10+06:00",
-      "published_date": "2026-12-21T10:15:10+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. No cause of death was given. Valli’s family released a statement on Dec. 20 on his official social media accounts announcing the news. “Frankie lived his […]",
-      "image": "https://variety.com/wp-content/uploads/2020/04/GettyImages-1462923099.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:06.799505+06:00",
-      "last_seen": "2026-12-21T12:59:06.799521+06:00",
-      "importance_score": 0,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Unscored fallback; withheld from publication.",
-      "last_ranked_at": "2026-12-22T05:30:22.766437+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507": {
-      "title": "Randeep Hooda Makes South Indian Debut With Kannada Film ‘Paraak’ Opposite Sriimurali (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507/",
-      "canonical": "variety.com/2026/film/news/randeep-hooda-south-indian-debut-kannada-film-paraak-1236980507",
-      "published_dt": "2026-12-21T09:30:00+06:00",
-      "published_date": "2026-12-21T09:30:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Randeep Hooda is set to make his first South Indian film with “Paraak,” a Kannada-language feature in which he plays a character inspired by Ashwatthama, the immortal warrior of the Hindu epic the “Mahabharata.” Kannada star Sriimurali co-stars in the film, which is the directorial debut of Halesh Kogundi. Brand Studios is producing. “The mythology […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Randeep-Hooda.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:06.945750+06:00",
-      "last_seen": "2026-12-21T12:59:06.945769+06:00",
-      "importance_score": 0,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Unscored fallback; withheld from publication.",
-      "last_ranked_at": "2026-12-22T05:30:22.766558+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163": {
-      "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
-      "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
-      "canonical": "variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163",
-      "published_dt": "2026-12-21T09:00:00+06:00",
-      "published_date": "2026-12-21T09:00:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "SPOILER ALERT: This story contains plot details from “Break the Glass,” the Season 4 finale of “The Gilded Age,” now streaming on HBO Max. The sun has now set on another season of “The Gilded Age,” and true to an action-packed installment of HBO’s hit costume drama, this finale had everything: A shotgun wedding! Marital […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/TheGildedAge-finale-postmortem-Coon-Spector-Baranski-Nixon.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:07.283560+06:00",
-      "last_seen": "2026-12-21T12:59:07.283581+06:00",
-      "importance_score": 40,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Similar to ID 1, this piece provides behind‑the‑scenes commentary without a new release announcement, keeping the score well under 80.",
-      "last_ranked_at": "2026-12-22T05:30:22.765470+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873": {
-      "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
-      "url": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
-      "canonical": "variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873",
-      "published_dt": "2026-12-21T07:18:27+06:00",
-      "published_date": "2026-12-21T07:18:27+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s forthcoming “Harry Potter” series, is speaking about her “support” for the transgender community ahead of the show’s premiere. J.K. Rowling, author of the original book series, has long been outspoken about her controversial views on the community, biological sex and gender identity, prompting several of the […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/janet-mcteer_0.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:07.493723+06:00",
-      "last_seen": "2026-12-21T12:59:07.493743+06:00",
-      "importance_score": 35,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "The story discusses an actor’s statement ahead of a premiere but gives no concrete release date or platform details, resulting in a low overall score.",
-      "last_ranked_at": "2026-12-22T05:30:22.765711+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745": {
-      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Listen to Him’",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745/",
-      "canonical": "variety.com/2026/film/news/avengers-doomsday-russo-brothers-direction-onset-1236980745",
-      "published_dt": "2026-12-21T03:47:02+06:00",
-      "published_date": "2026-12-21T03:47:02+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "“Avengers: Doomsday” co-directors Joe and Anthony Russo may have helmed the film responsible for delivering the biggest domestic debut of all time, but according to some of the Marvel superhero epic’s stars, the two aren’t above behaving like any other non-famous siblings. In a recent interview with BBC Radio 1, Sebastian Stan, who plays the […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-21T12:59:08.123850+06:00",
-      "last_seen": "2026-12-21T12:59:08.123870+06:00",
-      "importance_score": 36,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "The story is an interview‑based behind‑the‑scenes piece and does not announce a release date, platform or language availability, so it cannot reach a publishable score. It is given a low overall score despite decent source authority.",
-      "last_ranked_at": "2026-12-21T22:47:31.720508+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/2026/12/kaia-gerber-sunita-mani-lukita-maxwell-cast-film-catnap-1237255560": {
       "title": "Kaia Gerber, Sunita Mani & Lukita Maxwell Wrap “Time-Loop Love Story” ‘Catnap’; David Lowery, Toby Halbrooks & Cassian Elwes Exec-Produce",
       "url": "https://deadline.com/2026/12/kaia-gerber-sunita-mani-lukita-maxwell-cast-film-catnap-1237255560/",
@@ -763,7 +475,7 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-22T13:22:50.563037+06:00",
-      "last_seen": "2026-12-22T13:22:50.563052+06:00",
+      "last_seen": "2026-12-25T13:29:33.331416+06:00",
       "importance_score": 36,
       "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
@@ -1777,17 +1489,18 @@
       "image": "https://deadline.com/wp-content/uploads/2026/12/image0-4.jpeg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-24T21:29:53.233344+06:00",
       "last_seen": "2026-12-24T21:29:53.233361+06:00",
-      "importance_score": 81,
+      "importance_score": 80,
       "priority_type": "OTT Platform Acquisition / Streaming Rights",
       "priority_tier": 2,
       "priority_rank": 8,
       "sector": "International",
-      "rank_reason": "Confirms acquisition by HBO Max for UK & Ireland with streaming start date (1 Jan 2027), meeting release‑only criteria.",
-      "last_ranked_at": "2026-12-25T03:07:25.215303+06:00",
-      "learning_pattern": ""
+      "rank_reason": "Exclusive announcement that HBO Max will stream the film in the UK & Ireland starting 1 January 2027, giving a clear date, platform and territory.",
+      "last_ranked_at": "2026-12-25T13:38:46.381790+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-25T13:40:58.575639+06:00"
     },
     "deadline.com/2026/12/emily-in-paris-season-6-darren-star-interview-ending-1237257728": {
       "title": "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series",
@@ -1803,14 +1516,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-25T03:07:01.778559+06:00",
-      "last_seen": "2026-12-25T03:07:01.778566+06:00",
+      "last_seen": "2026-12-25T13:29:33.511062+06:00",
       "importance_score": 87,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Provides exact release date (Christmas Eve 2026) and platform (Netflix) for the final season, satisfying release‑only requirements.",
-      "last_ranked_at": "2026-12-25T03:07:25.214367+06:00",
+      "sector": "International",
+      "rank_reason": "The piece announces the final season of ‘Emily in Paris’ premiering on Christmas Eve 2026 on Netflix, giving a definitive release window and platform.",
+      "last_ranked_at": "2026-12-25T13:38:46.381280+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/gemma-chan-interview-josephine-crazy-rich-asians-update-1237256115": {
@@ -1828,13 +1541,13 @@
       "status": "pending",
       "first_seen": "2026-12-25T03:07:01.951785+06:00",
       "last_seen": "2026-12-25T03:07:01.951791+06:00",
-      "importance_score": 35,
+      "importance_score": 48,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Provides interview content without a concrete release date; scores below publishable threshold.",
-      "last_ranked_at": "2026-12-25T03:07:25.214695+06:00",
+      "sector": "Indian",
+      "rank_reason": "Interview content without a confirmed release date or platform; score remains under 80.",
+      "last_ranked_at": "2026-12-25T13:38:46.381587+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/top-10-new-tv-shows-2026-1237257493": {
@@ -1852,13 +1565,13 @@
       "status": "pending",
       "first_seen": "2026-12-25T03:07:02.025234+06:00",
       "last_seen": "2026-12-25T03:07:02.025238+06:00",
-      "importance_score": 35,
+      "importance_score": 44,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "List article; no specific release date, thus low publishable score.",
-      "last_ranked_at": "2026-12-25T03:07:25.214851+06:00",
+      "rank_reason": "List article without a specific release announcement; total score below 80.",
+      "last_ranked_at": "2026-12-25T13:38:46.381683+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/the-traitors-s5-ariana-grande-concert-film-nbc-peacock-1237258135": {
@@ -1873,17 +1586,18 @@
       "image": "https://deadline.com/wp-content/uploads/2026/05/NUP_207889_01735-e1782312352439.jpg",
       "discovery": "rss",
       "date_estimated": false,
-      "status": "pending",
+      "status": "posted",
       "first_seen": "2026-12-25T03:07:02.222155+06:00",
       "last_seen": "2026-12-25T03:07:02.222161+06:00",
-      "importance_score": 75,
-      "priority_type": "Release Date Confirmations",
+      "importance_score": 80,
+      "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
-      "priority_rank": 4,
+      "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Announces January broadcast dates for both titles on NBC, providing clear release windows and platforms.",
-      "last_ranked_at": "2026-12-25T03:07:25.214461+06:00",
-      "learning_pattern": ""
+      "rank_reason": "The article states that both Peacock’s ‘The Traitors’ Season 5 premiere and Ariana Grande’s ‘The Eternal Sunshine Tour’ concert film will air on NBC in January, providing clear broadcast dates and platforms.",
+      "last_ranked_at": "2026-12-25T13:38:46.380987+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-25T13:40:48.196108+06:00"
     },
     "variety.com/2026/tv/global/harry-potter-hbo-max-app-features-profiles-1236984298": {
       "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features, Profiles (EXCLUSIVE)",
@@ -1899,14 +1613,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-25T03:07:02.737739+06:00",
-      "last_seen": "2026-12-25T03:07:02.737744+06:00",
-      "importance_score": 35,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "last_seen": "2026-12-25T13:29:33.967563+06:00",
+      "importance_score": 49,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
       "sector": "Hollywood",
-      "rank_reason": "Marketing feature announcement without a release date for new content; low score.",
-      "last_ranked_at": "2026-12-25T03:07:25.214780+06:00",
+      "rank_reason": "Describes a platform feature update, not a title release; score stays below 80.",
+      "last_ranked_at": "2026-12-25T13:38:46.380892+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346": {
@@ -1923,14 +1637,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-25T03:07:02.838072+06:00",
-      "last_seen": "2026-12-25T03:07:02.838078+06:00",
-      "importance_score": 35,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "last_seen": "2026-12-25T13:29:34.094120+06:00",
+      "importance_score": 44,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Mentions a new special but lacks a confirmed release date; scores below publishable threshold.",
-      "last_ranked_at": "2026-12-25T03:07:25.214925+06:00",
+      "rank_reason": "Mentions a new special but gives no release date or platform window; therefore score remains under 80.",
+      "last_ranked_at": "2026-12-25T13:38:46.381183+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135": {
@@ -1947,14 +1661,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-25T03:07:02.930202+06:00",
-      "last_seen": "2026-12-25T03:07:02.930207+06:00",
-      "importance_score": 71,
-      "priority_type": "Release Date Confirmations",
+      "last_seen": "2026-12-25T13:29:34.209142+06:00",
+      "importance_score": 77,
+      "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
-      "priority_rank": 4,
+      "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Same release information as ID 6; still qualifies as a release announcement.",
-      "last_ranked_at": "2026-12-25T03:07:25.214542+06:00",
+      "rank_reason": "Same release information as ID 9, confirmed by Variety; slightly lower evidence strength due to redundancy.",
+      "last_ranked_at": "2026-12-25T13:38:46.381087+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810": {
@@ -1981,6 +1695,79 @@
       "last_ranked_at": "2026-12-25T03:07:25.214616+06:00",
       "learning_pattern": "",
       "posted_at": "2026-12-25T03:09:26.666535+06:00"
+    },
+    "deadline.com/2026/12/yule-logs-film-tv-themed-1237258413": {
+      "title": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
+      "url": "https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
+      "canonical": "deadline.com/2026/12/yule-logs-film-tv-themed-1237258413",
+      "published_dt": "2026-12-25T05:27:05+06:00",
+      "published_date": "2026-12-25T05:27:05+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Christmas isn’t just for giving anymore, it’s also for streaming. And while there will be HBO’s new Harry Potter series and an NBA quintiple-header on ABC and ESPN, some folks prefer tradition. For that there is the Yule Log. The Original The original, of course, is the WPIX Yule Log, a three-hour-long loop of a […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/yule-log-bridgerton.png",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-25T13:29:32.996969+06:00",
+      "last_seen": "2026-12-25T13:29:32.996981+06:00",
+      "importance_score": 54,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "Provides viewing suggestions for holiday Yule Logs but contains no new title release information; therefore total score is below 80.",
+      "last_ranked_at": "2026-12-25T13:38:46.380748+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246": {
+      "title": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview",
+      "url": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
+      "canonical": "deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246",
+      "published_dt": "2026-12-25T05:00:00+06:00",
+      "published_date": "2026-12-25T05:00:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Artificial beams onto the big screen Friday with Mubi’s Coward, also in limited releases, and Focus Features’ arthouse gore-fest Werewulf opening wide. A24’s The Debut by Jesse Eisenberg expands to 1,227 theaters this holiday weekend. Neon is sending Artificial, the Luca Guadagnino film that Amazon produced then dropped (for its unflattering portrayal of a key […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Artificial.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "posted",
+      "first_seen": "2026-12-25T13:29:33.076757+06:00",
+      "last_seen": "2026-12-25T13:29:33.076766+06:00",
+      "importance_score": 87,
+      "priority_type": "Theatrical Releases / Re-releases",
+      "priority_tier": 1,
+      "priority_rank": 5,
+      "sector": "Hollywood",
+      "rank_reason": "The article confirms the film ‘Artificial’ opens in theatres on Friday with specific distributors and a holiday‑weekend rollout, providing a clear release date, platform and territory.",
+      "last_ranked_at": "2026-12-25T13:38:46.381480+06:00",
+      "learning_pattern": "",
+      "posted_at": "2026-12-25T13:40:53.503450+06:00"
+    },
+    "variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207": {
+      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+      "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
+      "canonical": "variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207",
+      "published_dt": "2026-12-25T05:00:00+06:00",
+      "published_date": "2026-12-25T05:00:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren Star heroine. After cutting his teeth on primetime soaps, the prolific showrunner pivoted to cable with […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-25T13:29:33.882294+06:00",
+      "last_seen": "2026-12-25T13:29:33.882305+06:00",
+      "importance_score": 64,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
+      "sector": "International",
+      "rank_reason": "The article discusses the final season now streaming on Netflix but does not announce a new release window; it is a review rather than a fresh release announcement, so score stays below 80.",
+      "last_ranked_at": "2026-12-25T13:38:46.381379+06:00",
+      "learning_pattern": ""
     }
   },
   "events": {
@@ -3628,6 +3415,81 @@
       "selected_at": "2026-12-25T03:09:26.666636+06:00",
       "status": "published",
       "message_id": 1394
+    },
+    "traitors_grande_airing_jan2027": {
+      "event_id": "traitors_grande_airing_jan2027",
+      "canonical_url": "deadline.com/2026/12/the-traitors-s5-ariana-grande-concert-film-nbc-peacock-1237258135",
+      "original_url": "https://deadline.com/2026/12/the-traitors-s5-ariana-grande-concert-film-nbc-peacock-1237258135/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Peacock / NBC",
+      "event_cluster_id": "evt_592a0df1ac",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "The Traitors",
+      "summary": "Season 5 premiere of the Emmy‑winning reality competition will air on NBC in January.",
+      "highlights": [
+        "NBC will broadcast the two‑hour Season 5 premiere on Jan 18 at 9 p.m.",
+        "Contestants vie for up to $300,000, the biggest prize in series history",
+        "The series streams on Peacock between broadcasts"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-25T00:00:00+06:00",
+      "selected_at": "2026-12-25T13:40:48.196230+06:00",
+      "status": "published",
+      "message_id": 1395
+    },
+    "artificial_release_feb2027": {
+      "event_id": "artificial_release_feb2027",
+      "canonical_url": "deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246",
+      "original_url": "https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "Mubi / Focus Features / Neon",
+      "event_cluster_id": "evt_d93ba3a256",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Artificial",
+      "summary": "Luca Guadagnino’s AI‑drama ‘Artificial’ opens in limited theatrical release this weekend.",
+      "highlights": [
+        "Limited release at five theaters in New York and Los Angeles",
+        "Neon will add San Francisco and Mountain View screenings on Jan 1",
+        "Wide release slated for Jan 8 across the U.S."
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-25T05:00:00+06:00",
+      "selected_at": "2026-12-25T13:40:53.503485+06:00",
+      "status": "published",
+      "message_id": 1396
+    },
+    "onceupona_timeincinema_uk_ireland_2027_01_01": {
+      "event_id": "onceupona_timeincinema_uk_ireland_2027_01_01",
+      "canonical_url": "deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060",
+      "original_url": "https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "topic": "Release Dates",
+      "institution": "HBO Max",
+      "event_cluster_id": "evt_2593aaeac8",
+      "event_confidence": 0.6,
+      "event_source_count": 1,
+      "headline": "Once Upon a Time in a Cinema",
+      "summary": "David Gleeson’s comedy‑drama about a chaotic Friday night at a small‑town Irish cinema is now streaming on HBO Max in the UK and Ireland.",
+      "highlights": [
+        "Streaming begins on HBO Max on January 1",
+        "Acquired UK & Ireland rights from Myriad Pictures",
+        "Stars Colin Morgan and Calam Lynch"
+      ],
+      "concepts": [],
+      "key_numbers": [],
+      "published_at": "2026-12-24T15:32:42+06:00",
+      "selected_at": "2026-12-25T13:40:58.575674+06:00",
+      "status": "published",
+      "message_id": 1397
     }
   },
   "event_clusters": {
@@ -24030,7 +23892,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-25T03:07:25.238478+06:00",
+      "last_seen": "2026-12-25T13:38:46.397660+06:00",
       "headline": "HBO Max Picks Up David Gleeson’s ‘Once Upon A Time In A Cinema’ For UK & Ireland"
     },
     "evt_49a8b4c19e": {
@@ -24042,7 +23904,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-25T03:07:25.238470+06:00",
+      "last_seen": "2026-12-25T13:38:46.397654+06:00",
       "headline": "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series"
     },
     "evt_9030045d6e": {
@@ -24056,12 +23918,33 @@
       "confidence": 0.6,
       "last_seen": "2026-12-25T03:07:25.238476+06:00",
       "headline": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film"
+    },
+    "evt_592a0df1ac": {
+      "event_id": "evt_592a0df1ac",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-25T13:38:46.397648+06:00",
+      "headline": "‘The Traitors’ Season 5 Premiere & Ariana Grande ‘Eternal Sunshine’ Concert Film Get NBC Airings; ‘Reggie Dinkins’ Dates Season 2 Finale"
+    },
+    "evt_d93ba3a256": {
+      "event_id": "evt_d93ba3a256",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-25T13:38:46.397658+06:00",
+      "headline": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview"
     }
   },
   "posted_event_ids": [
-    "evt_a3aa06ff45",
-    "evt_aa9a923042",
-    "evt_3ade01dafb",
     "evt_c53f3a0c2f",
     "evt_6fa61b5ea9",
     "evt_2fcd2852f4",
@@ -24558,10 +24441,12 @@
     "evt_92faad3852",
     "evt_bd9974d000",
     "evt_666060f2f9",
-    "evt_9030045d6e"
+    "evt_9030045d6e",
+    "evt_592a0df1ac",
+    "evt_d93ba3a256",
+    "evt_2593aaeac8"
   ],
   "recent_titles": [
-    "tall tales murder",
     "paper tiger",
     "tiger shroff",
     "paradise lost",
@@ -24961,7 +24846,10 @@
     "nasty",
     "judgment day",
     "emily in paris",
-    "werwulf"
+    "werwulf",
+    "the traitors",
+    "artificial",
+    "once upon a time in a cinema"
   ],
   "work_memory": {
     "you can see everything": {
@@ -25382,15 +25270,6 @@
         "Release Date Confirmations": "2026-11-07T13:07:17.181374+06:00"
       },
       "last_published_at": "2026-11-07T13:07:17.181370+06:00"
-    },
-    "paramount global": {
-      "title": "Paramount Global",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-26T11:59:50.377213+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-26T11:59:50.377219+06:00"
-      },
-      "last_published_at": "2026-09-26T11:59:50.377217+06:00"
     },
     "they were good dogs": {
       "title": "They Were Good Dogs",
@@ -26139,9 +26018,10 @@
       "sector": "Hollywood",
       "first_published_at": "2026-10-02T20:03:17.177968+06:00",
       "published_events": {
-        "Release Date Confirmations": "2026-10-02T20:03:17.177976+06:00"
+        "Release Date Confirmations": "2026-10-02T20:03:17.177976+06:00",
+        "Theatrical Releases / Re-releases": "2026-12-25T13:40:53.503542+06:00"
       },
-      "last_published_at": "2026-10-02T20:03:17.177973+06:00"
+      "last_published_at": "2026-12-25T13:40:53.503540+06:00"
     },
     "american muscle": {
       "title": "American Muscle",
@@ -31104,42 +30984,27 @@
         "Theatrical Releases / Re-releases": "2026-12-25T03:09:26.666669+06:00"
       },
       "last_published_at": "2026-12-25T03:09:26.666667+06:00"
+    },
+    "the traitors": {
+      "title": "The Traitors",
+      "sector": "Hollywood",
+      "first_published_at": "2026-12-25T13:40:48.196268+06:00",
+      "published_events": {
+        "New Movie / Series Announcements": "2026-12-25T13:40:48.196274+06:00"
+      },
+      "last_published_at": "2026-12-25T13:40:48.196272+06:00"
+    },
+    "once upon a time a cinema": {
+      "title": "Once Upon a Time in a Cinema",
+      "sector": "International",
+      "first_published_at": "2026-12-25T13:40:58.575727+06:00",
+      "published_events": {
+        "OTT / Streaming Availability": "2026-12-25T13:40:58.575732+06:00"
+      },
+      "last_published_at": "2026-12-25T13:40:58.575731+06:00"
     }
   },
   "publication_fingerprints": [
-    {
-      "fingerprint": "untold raygun breaking badly|OTT / Streaming Availability|the latest entry the documentary offers kind story the minute doc tells the tale olympian rachael gunn the phd holding breakdancer from australia who became viral sensation for her catastrophic shutout iconic point run during the paris 2024 olympics some see her fearless force reckoned with others view her farce and embarrassment her country but after the land down under dancer went down under she got tell her story from her perspective but what did the doc reveal that wasn already widely known ",
-      "work_key": "untold raygun breaking badly",
-      "priority_type": "OTT / Streaming Availability",
-      "headline": "Untold: Raygun: Breaking Badly",
-      "event_text": "Untold: Raygun: Breaking Badly The latest entry in the Untold documentary series, Raygun: Breaking Badly, offers a new kind of story. The 72‑minute doc tells the tale of Olympian Dr. Rachael Gunn—the PhD‑holding breakdancer from Australia who became a viral sensation for her catastrophic shutout (an iconic 0‑point run) during the Paris 2024 Olympics. Some see her as a fearless force to be reckoned with; others view her as a farce and an embarrassment to her country. But now, after the land‑down‑under dancer went down under, she got to tell her story from her perspective. But what did the doc reveal that wasn’t already widely known about the kangaroo‑hopping, sprinkler‑spreading breakdancer?\nShe got into breakdancing through her husband, a Breakin' fan.\nGunn met her husband Sam Free (aka emcee Sammy Sex) in 2008. He was always enthralled by the ’80s movie Breakin’ and, like the protagonist Kelly, made breakdancing his entire personality. Unlike every other woman he dated, when Samuel showed Rachael his world, she didn’t run in the opposite direction. Instead, she fell in love with it—mostly because of its gender intersectionality.\nAustralia doesn't have much of a B‑girl scene.\nBreakdancing was a niche activity am Netflix’s new 72‑minute documentary follows Olympian breakdancer Dr. Rachael Gunn and reveals her limited training and controversial Olympic run. The film debunks claim",
-      "core": "the latest entry the documentary offers kind story the minute doc tells the tale olympian rachael gunn the phd holding breakdancer from australia who became viral sensation for her catastrophic shutout iconic point run during the paris 2024 olympics some see her fearless force reckoned with others view her farce and embarrassment her country but after the land down under dancer went down under she got tell her story from her perspective but what did the doc reveal that wasn already widely known ",
-      "event_key": "Untold Raygun Documentary",
-      "canonical": "whats-on-netflix.com/what-to-watch/untold-raygun-breaking-badly-netflix-reveals",
-      "published_at": "2026-09-09T17:10:20.014478+06:00"
-    },
-    {
-      "fingerprint": "netflix india|New Movie / Series Announcements|monika shergill content the streamer has moved comedy from individual bets long term programming pillar because how many different audience needs the genre can serve comedy deeply personal and subjective what makes one person laugh may not work for another our job expanding its comedy lineup with films and stand specials this dhamaal and family comedy chumbak lead the slate stand specials include zakir khan papa yaar and sumukhi suresh hoemonal bhuvan bam dhindora and more got latent added",
-      "work_key": "netflix india",
-      "priority_type": "New Movie / Series Announcements",
-      "headline": "Netflix India",
-      "event_text": "Netflix India Monika Shergill, VP, content, Netflix India, says the streamer has moved comedy from a series of individual bets to a long-term programming pillar because of how many different audience needs the genre can serve. “Comedy is deeply personal and subjective. What makes one person laugh may not work for another, so our job is to […] Netflix India is expanding its comedy lineup with new films, series, and stand‑up specials this season. New film \"Dhamaal 4\" and family comedy \"Chumbak\" lead the slate Stand‑up specials include Zakir Khan’s \"Papa Yaar\" and Sumukhi Suresh’s \"Hoemonal\" Season 2 of Bhuvan Bam’s \"Dhindora\" and more episodes of \"India’s Got Latent\" added Netflix",
-      "core": "monika shergill content the streamer has moved comedy from individual bets long term programming pillar because how many different audience needs the genre can serve comedy deeply personal and subjective what makes one person laugh may not work for another our job expanding its comedy lineup with films and stand specials this dhamaal and family comedy chumbak lead the slate stand specials include zakir khan papa yaar and sumukhi suresh hoemonal bhuvan bam dhindora and more got latent added",
-      "event_key": "Netflix_India_Comedy_Slate",
-      "canonical": "variety.com/2026/tv/news/netflix-india-comedy-slate-monika-shergill-1236854380",
-      "published_at": "2026-09-09T17:10:25.401469+06:00"
-    },
-    {
-      "fingerprint": "shaftesbury|New Movie / Series Announcements|exclusive canada supercharging its creative team the murdoch mysteries maker has hired former rogers content nataline rodrigues role and promoted susan alexander the same level both execs creative content with the latter upped from her senior post rodrigues will work primetime shows has hired nataline rodrigues creative content and promoted susan alexander the same role nataline rodrigues from grit grace entertainment susan alexander promoted from senior both will focus primetime and comedy slat",
-      "work_key": "shaftesbury",
-      "priority_type": "New Movie / Series Announcements",
-      "headline": "Shaftesbury",
-      "event_text": "Shaftesbury EXCLUSIVE: Canada’s Shaftesbury is supercharging its creative team. The Murdoch Mysteries maker has hired former Rogers content director Nataline Rodrigues in a VP role and promoted Susan Alexander to the same level. Both execs be VP, Creative Content, with the latter upped from her Senior Director post. Rodrigues will work on Shaftesbury’s primetime shows in […] Shaftesbury has hired Nataline Rodrigues as VP, Creative Content and promoted Susan Alexander to the same role. Nataline Rodrigues joins from Grit & Grace Entertainment Susan Alexander is promoted from Senior Director Both will focus on primetime and comedy slate",
-      "core": "exclusive canada supercharging its creative team the murdoch mysteries maker has hired former rogers content nataline rodrigues role and promoted susan alexander the same level both execs creative content with the latter upped from her senior post rodrigues will work primetime shows has hired nataline rodrigues creative content and promoted susan alexander the same role nataline rodrigues from grit grace entertainment susan alexander promoted from senior both will focus primetime and comedy slat",
-      "event_key": "Executive Hire",
-      "canonical": "deadline.com/2026/09/shaftesbury-hires-nataline-rodrigues-murdoch-mysteries-1237069370",
-      "published_at": "2026-09-09T17:10:30.068059+06:00"
-    },
     {
       "fingerprint": "lorne|OTT / Streaming Availability|you missed its run earlier this spring its initial window got good the acclaimed documentary exploring the life and legacy saturday night live creator michaels officially coming netflix october 5th 2026 theatrically back april focus features the documentary directed academy award winner morgan neville the acclaimed filmmaker behind won you neighbor feet from stardom and piece piece plus some other titles you seen netflix late including saint second chances and breakdown 1975 rather than dry ency",
       "work_key": "lorne",
@@ -42106,6 +41971,39 @@
       "event_key": "werwulf_theatrical_release",
       "canonical": "variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810",
       "published_at": "2026-12-25T03:09:26.666848+06:00"
+    },
+    {
+      "fingerprint": "the traitors|New Movie / Series Announcements|ariana grande eternal sunshine tour concert and both which stream peacock are heading nbc january additionally network has set finale date for hit comedy fall and rise reggie dinkins and has slotted today 75th emmy winning reality competition will air nbc january nbc will broadcast two hour jan contestants vie for 300 000 biggest prize history streams peacock between broadcasts nbc 2027",
+      "work_key": "the traitors",
+      "priority_type": "New Movie / Series Announcements",
+      "headline": "The Traitors",
+      "event_text": "The Traitors Ariana Grande’s The Eternal Sunshine Tour concert film and the Season 5 premiere of The Traitors, both of which stream on Peacock, are heading to NBC in January. Additionally, the network has set the season 2 finale date for hit comedy The Fall and Rise of Reggie Dinkins, and has slotted the Today Show 75th […] Season 5 premiere of the Emmy‑winning reality competition will air on NBC in January. NBC will broadcast the two‑hour Season 5 premiere on Jan 18 at 9 p.m. Contestants vie for up to $300,000, the biggest prize in series history The series streams on Peacock between broadcasts NBC 2027-01-18",
+      "core": "ariana grande eternal sunshine tour concert and both which stream peacock are heading nbc january additionally network has set finale date for hit comedy fall and rise reggie dinkins and has slotted today 75th emmy winning reality competition will air nbc january nbc will broadcast two hour jan contestants vie for 300 000 biggest prize history streams peacock between broadcasts nbc 2027",
+      "event_key": "Traitors_Grande_Airing_Jan2027",
+      "canonical": "deadline.com/2026/12/the-traitors-s5-ariana-grande-concert-film-nbc-peacock-1237258135",
+      "published_at": "2026-12-25T13:40:48.196522+06:00"
+    },
+    {
+      "fingerprint": "artificial|Theatrical Releases / Re-releases|beams onto the big screen friday with mubi coward also limited releases and focus features arthouse gore fest werewulf opening wide a24 the debut jesse eisenberg expands 227 theaters this holiday weekend neon sending the luca guadagnino that amazon produced then dropped for its unflattering portrayal key luca guadagnino drama opens limited this weekend limited five theaters york and los angeles neon will add san francisco and mountain view screenings jan wide slated for jan across the neon 2026",
+      "work_key": "artificial",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "headline": "Artificial",
+      "event_text": "Artificial Artificial beams onto the big screen Friday with Mubi’s Coward, also in limited releases, and Focus Features’ arthouse gore-fest Werewulf opening wide. A24’s The Debut by Jesse Eisenberg expands to 1,227 theaters this holiday weekend. Neon is sending Artificial, the Luca Guadagnino film that Amazon produced then dropped (for its unflattering portrayal of a key […] Luca Guadagnino’s AI‑drama ‘Artificial’ opens in limited theatrical release this weekend. Limited release at five theaters in New York and Los Angeles Neon will add San Francisco and Mountain View screenings on Jan 1 Wide release slated for Jan 8 across the U.S. Neon 2026-12-25",
+      "core": "beams onto the big screen friday with mubi coward also limited releases and focus features arthouse gore fest werewulf opening wide a24 the debut jesse eisenberg expands 227 theaters this holiday weekend neon sending the luca guadagnino that amazon produced then dropped for its unflattering portrayal key luca guadagnino drama opens limited this weekend limited five theaters york and los angeles neon will add san francisco and mountain view screenings jan wide slated for jan across the neon 2026",
+      "event_key": "Artificial_Release_Feb2027",
+      "canonical": "deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246",
+      "published_at": "2026-12-25T13:40:53.503795+06:00"
+    },
+    {
+      "fingerprint": "once upon a time a cinema|OTT / Streaming Availability|exclusive hbo max has and irish david gleeson the will begin the platform january the comedy drama stars colin morgan belfast merlin and calam lynch bridgerton the had its world the opening title the 2026 dublin david gleeson comedy drama about chaotic friday night small town irish hbo max the and ireland begins hbo max january ireland from myriad pictures stars colin morgan and calam lynch hbo max january",
+      "work_key": "once upon a time a cinema",
+      "priority_type": "OTT / Streaming Availability",
+      "headline": "Once Upon a Time in a Cinema",
+      "event_text": "Once Upon a Time in a Cinema EXCLUSIVE: HBO Max has acquired UK and Irish rights to David Gleeson’s Once Upon a Time in a Cinema. The film will begin streaming on the platform on January 1. The comedy-drama stars Colin Morgan (Belfast, Merlin) and Calam Lynch (Bridgerton). The film had its world premiere as the opening title of the 2026 Dublin […] David Gleeson’s comedy‑drama about a chaotic Friday night at a small‑town Irish cinema is now streaming on HBO Max in the UK and Ireland. Streaming begins on HBO Max on January 1 Acquired UK & Ireland rights from Myriad Pictures Stars Colin Morgan and Calam Lynch HBO Max January 1",
+      "core": "exclusive hbo max has and irish david gleeson the will begin the platform january the comedy drama stars colin morgan belfast merlin and calam lynch bridgerton the had its world the opening title the 2026 dublin david gleeson comedy drama about chaotic friday night small town irish hbo max the and ireland begins hbo max january ireland from myriad pictures stars colin morgan and calam lynch hbo max january",
+      "event_key": "OnceUponA_TimeInCinema_UK_Ireland_2027-01-01",
+      "canonical": "deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060",
+      "published_at": "2026-12-25T13:40:58.576119+06:00"
     }
   ],
   "fresh_start_at": "2026-09-07T13:58:06.173598+06:00",
@@ -42256,15 +42154,15 @@
       ]
     },
     "routine_interview": {
-      "observations": 8,
-      "low_score_count": 8,
-      "total_score": 210,
-      "avg_score": 26.2,
-      "last_seen": "2026-12-25T03:07:01.579055+06:00",
+      "observations": 9,
+      "low_score_count": 9,
+      "total_score": 228,
+      "avg_score": 25.3,
+      "last_seen": "2026-12-25T13:29:32.511910+06:00",
       "examples": [
         {
           "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
-          "score": 28,
+          "score": 18,
           "priority_type": "OTT / Streaming Availability"
         },
         {
@@ -42291,110 +42189,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "‘Harry Potter’ Premiere: HBO Urges Fans To Stay Away From London Event",
-      "score": 36,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T02:08:24.372213+06:00"
-    },
-    {
-      "title": "Johnny Depp Docuseries Set At Netflix",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T02:08:24.372288+06:00"
-    },
-    {
-      "title": "‘Star Trek’s Next Frontier: New Series For HBO – The Dish",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T02:08:24.372372+06:00"
-    },
-    {
-      "title": "How 2026 Oscar Contenders From ‘Obsession’ to ‘The Invite’ Put Los Angeles Back to Work",
-      "score": 32,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-16T02:08:24.372462+06:00"
-    },
-    {
-      "title": "Meg Cabot’s ‘Kissing Cowboys’ Series Adaptation In Works At Hulu With Erin & Sara Foster Producing",
-      "score": 32,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T02:08:24.372555+06:00"
-    },
-    {
-      "title": "‘Million Dollar Nannies’ Renewed For Season 2 At Freeform & Hulu",
-      "score": 39,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T02:08:24.372640+06:00"
-    },
-    {
-      "title": "‘Crystal Lake’ Renewed For Season 2 At Peacock",
-      "score": 38,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T02:08:24.372718+06:00"
-    },
-    {
-      "title": "‘Stillwater’ Casts Robert Bailey Jr., Jayson Warner Smith & Terrence Mann In Recurring Roles",
-      "score": 37,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T02:08:24.372807+06:00"
-    },
-    {
-      "title": "‘Harry Potter’ Actor Arabella Stanton Says Emma Watson ‘Hasn’t Reached Out’ Yet, but She Hopes to ‘Chat About Hermione’ in the Future: ‘It W",
-      "score": 44,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-16T18:08:15.551050+06:00"
-    },
-    {
-      "title": "HBO’s ‘Harry Potter’ Release Will Include American and British Sign Language Versions",
-      "score": 87,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-16T18:09:42.345703+06:00"
-    },
-    {
-      "title": "‘Harry Potter And The Philosopher’s Stone’ To Be Streamed In British Sign Language In Franchise & HBO Max First",
-      "score": 85,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T18:09:42.345812+06:00"
-    },
-    {
-      "title": "‘Harry Potter’: HBO Urges Fans to Stay Away From London World Premiere",
-      "score": 53,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-12-16T18:09:42.345908+06:00"
-    },
-    {
-      "title": "‘Harry Potter’ Premiere: HBO Urges Fans To Stay Away From London Event",
-      "score": 50,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Deadline",
-      "seen_at": "2026-12-16T18:09:42.346005+06:00"
-    },
     {
       "title": "SAG-AFTRA Members Ratify New Netflix Contract",
       "score": 53,
@@ -46290,18 +46084,122 @@
       "priority_type": "OTT Platform Acquisition / Streaming Rights",
       "source": "Deadline",
       "seen_at": "2026-12-25T03:07:25.216394+06:00"
+    },
+    {
+      "title": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE",
+      "score": 43,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-25T13:29:32.511711+06:00"
+    },
+    {
+      "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
+      "score": 18,
+      "pattern": "routine_interview",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-25T13:29:32.511916+06:00"
+    },
+    {
+      "title": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
+      "score": 54,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Deadline",
+      "seen_at": "2026-12-25T13:38:46.381972+06:00"
+    },
+    {
+      "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features, Profiles (EXCLUSIVE)",
+      "score": 49,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-25T13:38:46.382063+06:00"
+    },
+    {
+      "title": "‘The Traitors’ Season 5 Premiere & Ariana Grande ‘Eternal Sunshine’ Concert Film Get NBC Airings; ‘Reggie Dinkins’ Dates Season 2 Finale",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-25T13:38:46.382159+06:00"
+    },
+    {
+      "title": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
+      "score": 77,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-25T13:38:46.382250+06:00"
+    },
+    {
+      "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
+      "score": 44,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-25T13:38:46.382344+06:00"
+    },
+    {
+      "title": "‘Emily In Paris’ Boss Darren Star Breaks Down Season 6’s “Difficult” New Romance & Bids Adieu To French Soap Series",
+      "score": 87,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-25T13:38:46.382439+06:00"
+    },
+    {
+      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
+      "score": 64,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-25T13:38:46.382537+06:00"
+    },
+    {
+      "title": "‘Artificial’ Gets Real In Buzzy Limited Opening – Specialty Preview",
+      "score": 87,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-25T13:38:46.382640+06:00"
+    },
+    {
+      "title": "Gemma Chan On The “Very Relevant” ‘Josephine’, ‘Hello & Paris’ & Thoughts On The ‘Crazy Rich Asians’ Series",
+      "score": 48,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-25T13:38:46.382733+06:00"
+    },
+    {
+      "title": "Pass The Clicker, Hold My Beverage: Deadline’s Top 10 New TV Shows Of 2026",
+      "score": 44,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-25T13:38:46.382837+06:00"
+    },
+    {
+      "title": "HBO Max Picks Up David Gleeson’s ‘Once Upon A Time In A Cinema’ For UK & Ireland",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "OTT Platform Acquisition / Streaming Rights",
+      "source": "Deadline",
+      "seen_at": "2026-12-25T13:38:46.382933+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 76,
-    "pre_cerebras_rejected": 35656,
-    "hard_rejected": 12854,
-    "duplicate_rejected": 248,
-    "learned_rejected": 22554,
-    "passed_to_cerebras": 5144,
-    "cerebras_ranked": 11867,
-    "published": 1055,
-    "estimated_candidates_avoided": 35656
+    "raw_discovered": 67,
+    "pre_cerebras_rejected": 35748,
+    "hard_rejected": 12892,
+    "duplicate_rejected": 249,
+    "learned_rejected": 22607,
+    "passed_to_cerebras": 5152,
+    "cerebras_ranked": 11878,
+    "published": 1058,
+    "estimated_candidates_avoided": 35748
   },
   "source_quality": {
     "collider.com": {
@@ -46333,11 +46231,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5488,
-      "low_score_count": 4451,
-      "total_score": 275929,
+      "observations": 5495,
+      "low_score_count": 4454,
+      "total_score": 276409,
       "avg_score": 50.3,
-      "last_seen": "2026-12-25T03:07:25.216465+06:00"
+      "last_seen": "2026-12-25T13:38:46.383008+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -46354,11 +46252,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5685,
-      "low_score_count": 4703,
-      "total_score": 269941,
+      "observations": 5689,
+      "low_score_count": 4707,
+      "total_score": 270175,
       "avg_score": 47.5,
-      "last_seen": "2026-12-25T03:07:25.216457+06:00"
+      "last_seen": "2026-12-25T13:38:46.382990+06:00"
     },
     "indiewire.com": {
       "observations": 10,
@@ -46482,7 +46380,7 @@
   },
   "category_coverage": {
     "Major Film Announcements": "2026-11-06T22:18:20.099531+06:00",
-    "Release Dates": "2026-12-25T03:09:26.666862+06:00",
+    "Release Dates": "2026-12-25T13:40:58.576137+06:00",
     "Studio Business": "2026-10-24T20:35:57.113797+06:00",
     "Streaming Platform News": "2026-11-06T22:17:44.559012+06:00",
     "Franchises and IP": "2026-11-06T22:17:34.555229+06:00",
