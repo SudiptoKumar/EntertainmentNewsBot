@@ -1,248 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"174069e8106758044818dcc90c1958d0\"",
-      "last_modified": "Sat, 26 Dec 2026 06:54:30 GMT",
-      "last_checked": "2026-12-26T13:01:50.256566+06:00",
+      "etag": "W/\"db5cd705c1179b3205c5c14e33dda22e\"",
+      "last_modified": "Sat, 26 Dec 2026 14:06:37 GMT",
+      "last_checked": "2026-12-26T20:45:14.997955+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"e685e42573312269821fc47fde1597f5\"",
-      "last_modified": "Sat, 26 Dec 2026 00:40:19 GMT",
-      "last_checked": "2026-12-26T13:01:51.722595+06:00",
+      "etag": "W/\"d35c1af9df0b557d8b3d12ee25360795\"",
+      "last_modified": "Sat, 26 Dec 2026 12:30:50 GMT",
+      "last_checked": "2026-12-26T20:45:15.873167+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"cb08c3060b775ee5b8b5d41fca418a55\"",
-      "last_modified": "Sat, 26 Dec 2026 04:25:20 GMT",
-      "last_checked": "2026-12-26T13:01:53.260797+06:00",
+      "etag": "W/\"4c1deac4bff4363919511669dc8f568e\"",
+      "last_modified": "Sat, 26 Dec 2026 07:16:03 GMT",
+      "last_checked": "2026-12-26T20:45:17.105798+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
       "etag": "\"ccd2ff98d63cba2e7d882d83e4045e35\"",
       "last_modified": "Fri, 25 Dec 2026 17:03:02 GMT",
-      "last_checked": "2026-12-26T13:01:54.074636+06:00",
+      "last_checked": "2026-12-26T20:45:17.658711+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
       "etag": "W/\"056539c56bb06ac876ddc20208fb21d6\"",
       "last_modified": "Sat, 26 Dec 2026 01:30:31 GMT",
-      "last_checked": "2026-12-26T13:01:54.784589+06:00",
+      "last_checked": "2026-12-26T20:45:17.930033+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-26T13:01:55.476659+06:00",
+      "last_checked": "2026-12-26T20:45:18.158500+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"129095217c327916ca7bdc10f869d2e1\"",
-      "last_modified": "Fri, 25 Dec 2026 20:52:00 GMT",
-      "last_checked": "2026-12-26T13:01:56.912456+06:00",
+      "etag": "\"7fbfb287ba9ca8bf733dd5ad34035d94\"",
+      "last_modified": "Sat, 26 Dec 2026 09:12:00 GMT",
+      "last_checked": "2026-12-26T20:45:18.911441+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-26T13:01:58.609893+06:00",
+      "last_checked": "2026-12-26T20:45:20.774892+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Sat, 26 Dec 2026 07:01:59 GMT",
-      "last_checked": "2026-12-26T13:01:59.035796+06:00",
+      "last_modified": "Sat, 26 Dec 2026 14:45:21 GMT",
+      "last_checked": "2026-12-26T20:45:21.293654+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-26T13:01:59.884179+06:00",
+      "last_checked": "2026-12-26T20:45:22.207483+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"580a8913c5446c63e2f735bfe87cc1cd\"",
-      "last_modified": "Sat, 26 Dec 2026 06:40:46 GMT",
-      "last_checked": "2026-12-26T13:02:00.031944+06:00",
+      "etag": "\"e597de1028673db55826c697aa6a24d9\"",
+      "last_modified": "Sat, 26 Dec 2026 14:39:13 GMT",
+      "last_checked": "2026-12-26T20:45:22.418054+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-26T13:02:01.480450+06:00",
-      "fail_count": 320,
+      "last_checked": "2026-12-26T20:45:23.487437+06:00",
+      "fail_count": 321,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"738cc490ec658920fb0950c20f8561a9\"",
-      "last_modified": "Sat, 26 Dec 2026 05:26:52 GMT",
-      "last_checked": "2026-12-26T13:02:01.762237+06:00",
+      "etag": "W/\"4678d7f7fcfd00fd838a4be996f6abc4\"",
+      "last_modified": "Sat, 26 Dec 2026 13:54:51 GMT",
+      "last_checked": "2026-12-26T20:45:23.743873+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
       "last_modified": "Fri, 25 Dec 2026 15:09:44 GMT",
-      "last_checked": "2026-12-26T13:02:03.797770+06:00",
+      "last_checked": "2026-12-26T20:45:25.112156+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-26T13:02:04.474432+06:00",
-      "fail_count": 320,
+      "last_checked": "2026-12-26T20:45:25.595378+06:00",
+      "fail_count": 321,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-26T13:02:04.865468+06:00",
-      "fail_count": 320,
+      "last_checked": "2026-12-26T20:45:26.156037+06:00",
+      "fail_count": 321,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-26T13:02:05.785166+06:00",
-      "fail_count": 320,
+      "last_checked": "2026-12-26T20:45:26.963104+06:00",
+      "fail_count": 321,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-26T13:02:05.955301+06:00",
+      "last_checked": "2026-12-26T20:45:27.210976+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-26T13:02:06.397778+06:00",
-      "fail_count": 320,
+      "last_checked": "2026-12-26T20:45:27.634316+06:00",
+      "fail_count": 321,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-26T13:02:07.387251+06:00",
-      "fail_count": 28,
+      "last_checked": "2026-12-26T20:45:28.115322+06:00",
+      "fail_count": 29,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-26T13:02:07.852999+06:00",
-      "fail_count": 320,
+      "last_checked": "2026-12-26T20:45:28.591233+06:00",
+      "fail_count": 321,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-26T13:02:08.131393+06:00",
-      "fail_count": 320,
+      "last_checked": "2026-12-26T20:45:28.791364+06:00",
+      "fail_count": 321,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-26T13:02:08.572921+06:00",
-      "fail_count": 320,
+      "last_checked": "2026-12-26T20:45:29.326067+06:00",
+      "fail_count": 321,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313": {
-      "title": "David Corenswet On Why He Thinks ‘Superman’ Sequel Is Better & How ‘Man Of Tomorrow’ Will Explore “Deeper” Relationship With Lex Luthor",
-      "url": "https://deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313/",
-      "canonical": "deadline.com/2026/12/david-corenswet-superman-sequel-man-of-tomorrow-lex-luthor-1237256313",
-      "published_dt": "2026-12-22T09:10:44+06:00",
-      "published_date": "2026-12-22T09:10:44+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "David Corenswet is set to reprise the role of Clark Kent in the Superman sequel set to release in 2027. In a new interview, the Mr. Irrelevant actor teased James Gunn’s Man of Tomorrow and why he thinks the follow-up DC Studios film is better than the first movie. “I think it’s better,” he said […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/superman-man-of-tomorrow.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:50.087264+06:00",
-      "last_seen": "2026-12-22T13:22:50.087282+06:00",
-      "importance_score": 24,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Mentions future sequel without a confirmed release date; remains below publishable threshold.",
-      "last_ranked_at": "2026-12-23T03:16:43.080014+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288": {
-      "title": "Tom Holland Recalls “Horrendous” ‘Spider-Man: Brand New Day’ Edit After First Audience Test Screening",
-      "url": "https://deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288/",
-      "canonical": "deadline.com/2026/12/tom-holland-spider-man-brand-new-day-edit-screening-1237256288",
-      "published_dt": "2026-12-22T08:10:07+06:00",
-      "published_date": "2026-12-22T08:10:07+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Tom Holland reprised his superhero role in Spider-Man: Brand New Day, a box-office success, but to get there, the studio made some “horrendous” cuts. The actor recently recalled the process director Destin Daniel Cretton and the studio went through to get the Sony and Marvel movie to the cut audiences saw in theaters over the […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/tom-holland-spider-man-brand-new-day-marvel.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:50.220385+06:00",
-      "last_seen": "2026-12-22T13:22:50.220402+06:00",
-      "importance_score": 35,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Article discusses behind‑the‑scenes editing after test screenings but does not announce a new release date or platform, so it scores low on release relevance.",
-      "last_ranked_at": "2026-12-23T03:16:43.078827+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/gene-jankowski-dead-cbs-president-1237256258": {
-      "title": "Gene Jankowski Dies: Former CBS President Was 92",
-      "url": "https://deadline.com/2026/12/gene-jankowski-dead-cbs-president-1237256258/",
-      "canonical": "deadline.com/2026/12/gene-jankowski-dead-cbs-president-1237256258",
-      "published_dt": "2026-12-22T08:00:10+06:00",
-      "published_date": "2026-12-22T08:00:10+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Top 1980s television executive Gene Jankowski, who served as President of the CBS Broadcast Group from 1977 to 1989, died on December 15, 2026 at his home in Gulf Stream, FL. He was 92. During his tenure as President, Jankowski led CBS’ ascent from third to first place in primetime with such hits as M*A*S*H […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Larry-Herbert.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:50.296499+06:00",
-      "last_seen": "2026-12-22T13:22:50.296512+06:00",
-      "importance_score": 28,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Obituary; no release information, therefore low priority.",
-      "last_ranked_at": "2026-12-23T03:16:43.078927+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196": {
-      "title": "Richard Portnow Dies: ‘The Sopranos’ Actor Was 79",
-      "url": "https://deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196/",
-      "canonical": "deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196",
-      "published_dt": "2026-12-22T07:05:04+06:00",
-      "published_date": "2026-12-22T07:05:04+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Richard Portnow, an actor on The Sopranos, has died. He was 79. The actor played Harold Melvoin, Uncle Junior’s attorney, in the HBO drama series. “We are deeply saddened to announce the sudden loss of our beloved Uncle Richard Portnow, who died unexpectedly in Los Angeles just prior to the holidays,” Portnow’s family said in […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Richard-Portnow-obituary.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:50.490394+06:00",
-      "last_seen": "2026-12-22T13:22:50.490406+06:00",
-      "importance_score": 22,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Obituary; no new release announced.",
-      "last_ranked_at": "2026-12-23T03:16:43.079105+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/feature/tv-show-based-on-books-this-year-1236035246": {
       "title": "TV Show Book Adaptations Arriving In 2027 So Far",
       "url": "https://deadline.com/feature/tv-show-based-on-books-this-year-1236035246/",
@@ -265,126 +169,6 @@
       "sector": "International",
       "rank_reason": "Lists future TV adaptations but provides no concrete release dates or platforms for any specific title, limiting its release relevance.",
       "last_ranked_at": "2026-12-23T03:16:43.078636+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/tinx-reflects-hosting-the-circle-finale-hulu-1237256179": {
-      "title": "Tinx Reflects On Hosting ‘The Circle’ After Finale: “Cannot Believe It’s Over”",
-      "url": "https://deadline.com/2026/12/tinx-reflects-hosting-the-circle-finale-hulu-1237256179/",
-      "canonical": "deadline.com/2026/12/tinx-reflects-hosting-the-circle-finale-hulu-1237256179",
-      "published_dt": "2026-12-22T06:36:17+06:00",
-      "published_date": "2026-12-22T06:36:17+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Hulu rebooted The Circle and named Tinx host, who is now reflecting on fronting the competition after the season finale. Christina Najjar, better known as Tinx, took to social media to share her feelings after hosting her first season of the Studio Lambert production. “Cannot believe it’s over,” the podcaster and host shared on Instagram. […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/tinx-the-circle.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:50.671975+06:00",
-      "last_seen": "2026-12-22T13:22:50.671990+06:00",
-      "importance_score": 31,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "International",
-      "rank_reason": "Discusses season finale of a reality series; no new season or release date announced, so low release relevance.",
-      "last_ranked_at": "2026-12-23T03:16:43.080750+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119": {
-      "title": "‘Ray Gunn’s Brad Bird On Supporting Original Films, The Price Of Fame & Creating Utopia",
-      "url": "https://deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119/",
-      "canonical": "deadline.com/2026/12/ray-gunn-brad-bird-interview-1237256119",
-      "published_dt": "2026-12-22T05:32:11+06:00",
-      "published_date": "2026-12-22T05:32:11+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Brad Bird thought Ray Gunn would be his first movie. Instead, the prolific filmmaker spent the next three decades waiting for someone to take a chance on his animated detective story while churning out hits including The Iron Giant, The Incredibles and Ratatouille. Now, eight years after The Incredibles 2, Bird is finally taking audiences […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/RAYgUNN.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:50.937505+06:00",
-      "last_seen": "2026-12-22T13:22:50.937520+06:00",
-      "importance_score": 35,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "Hollywood",
-      "rank_reason": "Article mentions a long‑delayed original film but does not confirm a release date or platform, keeping its release score low.",
-      "last_ranked_at": "2026-12-23T03:16:43.079394+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181": {
-      "title": "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama ‘Baawri’ (EXCLUSIVE)",
-      "url": "https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181/",
-      "canonical": "variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181",
-      "published_dt": "2026-12-22T12:24:00+06:00",
-      "published_date": "2026-12-22T12:24:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Taapsee Pannu and Sakshi Tanwar headline “Baawri,” a Hindi crime drama about a mismatched pair of police officers chasing a spate of suspicious deaths in rural Rajasthan, set to debut on Prime Video on Jan. 8. Anupam Sinha and Maqbool Khan directed the film, which Anubhav Sinha produced through his Benaras Media Works banner, with […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Baawri-poster.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:51.299763+06:00",
-      "last_seen": "2026-12-22T13:22:51.299780+06:00",
-      "importance_score": 100,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Indian",
-      "rank_reason": "Confirms the series will debut on Prime Video on Jan 8, meeting the release‑only criteria.",
-      "last_ranked_at": "2026-12-23T03:16:43.078728+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083": {
-      "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
-      "url": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/",
-      "canonical": "variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083",
-      "published_dt": "2026-12-22T08:00:00+06:00",
-      "published_date": "2026-12-22T08:00:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Gene Jankowski, who spent more than a decade as the president of the CBS Broadcast Group and nearly 30 years total at the Eye, died Dec. 15 at his home in Gulf Stream, Florida. He was 92. Jankowski led CBS as it aired two of the most-watched television broadcasts of all time: the “Who Shot […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Gene-Jankowski-e1797903058533.png",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:52.123776+06:00",
-      "last_seen": "2026-12-22T13:22:52.123792+06:00",
-      "importance_score": 28,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Same story as ID 2, reported by Variety; no release details.",
-      "last_ranked_at": "2026-12-23T03:16:43.079011+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012": {
-      "title": "Richard Portnow, ‘The Sopranos’ Actor, Dies at 79",
-      "url": "https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012/",
-      "canonical": "variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012",
-      "published_dt": "2026-12-22T06:54:33+06:00",
-      "published_date": "2026-12-22T06:54:33+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Richard Portnow, who most notably appeared on “The Sopranos” as lawyer Harold “Mel” Melvoin, died Sunday in Los Angeles. He was 79. TMZ was first to report the news of Portnow’s death. His official cause of death was not released, though the outlet reported that Portnow died by suicide at his West Hollywood home. “We […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1137004610.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-22T13:22:52.316540+06:00",
-      "last_seen": "2026-12-22T13:22:52.316554+06:00",
-      "importance_score": 22,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Duplicate obituary; no release information.",
-      "last_ranked_at": "2026-12-23T03:16:43.079208+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/cinema-united-chief-2026-moviegoing-trends-1237256102": {
@@ -1566,13 +1350,13 @@
       "status": "pending",
       "first_seen": "2026-12-25T21:31:54.768810+06:00",
       "last_seen": "2026-12-26T03:10:10.837406+06:00",
-      "importance_score": 30,
+      "importance_score": 0,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Feature article about a Netflix title; no release date disclosed, low score.",
-      "last_ranked_at": "2026-12-26T13:02:23.762439+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612595+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177": {
@@ -1590,13 +1374,13 @@
       "status": "pending",
       "first_seen": "2026-12-25T21:31:54.926729+06:00",
       "last_seen": "2026-12-26T03:10:10.960319+06:00",
-      "importance_score": 64,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
+      "importance_score": 84,
+      "priority_type": "Season Renewals / New Season Updates",
+      "priority_tier": 2,
+      "priority_rank": 7,
       "sector": "Hollywood",
-      "rank_reason": "Announces a slate of returning series for 2027, indicating future releases but without specific dates, still notable for OTT audience.",
-      "last_ranked_at": "2026-12-26T13:02:23.761353+06:00",
+      "rank_reason": "Netflix announced 19 scripted series, including new seasons for ‘Wednesday’, ‘One Piece’, etc., to launch in 2027, providing clear release windows and platform details.",
+      "last_ranked_at": "2026-12-26T20:45:41.612755+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502": {
@@ -1686,14 +1470,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-26T03:10:10.034602+06:00",
-      "last_seen": "2026-12-26T13:01:50.851680+06:00",
-      "importance_score": 30,
+      "last_seen": "2026-12-26T20:45:15.425394+06:00",
+      "importance_score": 0,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Spoiler‑heavy article about upcoming season but no confirmed release date; low score.",
-      "last_ranked_at": "2026-12-26T13:02:23.761924+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612297+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396": {
@@ -1710,14 +1494,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-26T03:10:10.432186+06:00",
-      "last_seen": "2026-12-26T13:01:51.320681+06:00",
-      "importance_score": 30,
+      "last_seen": "2026-12-26T20:45:15.703948+06:00",
+      "importance_score": 0,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Reviews of already‑released episodes; does not announce a new release, thus low score.",
-      "last_ranked_at": "2026-12-26T13:02:23.762058+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612379+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777": {
@@ -1734,14 +1518,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-26T03:10:10.551438+06:00",
-      "last_seen": "2026-12-26T13:01:51.459296+06:00",
-      "importance_score": 30,
+      "last_seen": "2026-12-26T20:45:15.787282+06:00",
+      "importance_score": 0,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Content analysis of released episodes; no new release info, low overall score.",
-      "last_ranked_at": "2026-12-26T13:02:23.762187+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612454+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764": {
@@ -1759,13 +1543,13 @@
       "status": "pending",
       "first_seen": "2026-12-26T03:10:10.659843+06:00",
       "last_seen": "2026-12-26T13:01:51.585183+06:00",
-      "importance_score": 30,
+      "importance_score": 0,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Focuses on creative differences in the premiere; lacks new release announcement, low score.",
-      "last_ranked_at": "2026-12-26T13:02:23.762318+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612525+06:00",
       "learning_pattern": ""
     },
     "deadline.com/feature/2026-tv-premiere-dates-1236391902": {
@@ -1806,14 +1590,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-26T03:10:11.552241+06:00",
-      "last_seen": "2026-12-26T13:01:52.432766+06:00",
-      "importance_score": 30,
+      "last_seen": "2026-12-26T20:45:16.417487+06:00",
+      "importance_score": 0,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Interview/feature piece lacking release details; score remains below publishable threshold.",
-      "last_ranked_at": "2026-12-26T13:02:23.761779+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612212+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/j-k-rowling-harry-potter-series-critics-1237258678": {
@@ -1830,14 +1614,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-26T13:01:50.501360+06:00",
-      "last_seen": "2026-12-26T13:01:50.501379+06:00",
-      "importance_score": 30,
+      "last_seen": "2026-12-26T20:45:15.216242+06:00",
+      "importance_score": 0,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Provides reaction from author but does not announce a new release; therefore score stays well below publishable threshold.",
-      "last_ranked_at": "2026-12-26T13:02:23.761520+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612050+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474": {
@@ -1854,14 +1638,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-26T13:01:52.078701+06:00",
-      "last_seen": "2026-12-26T13:01:52.078723+06:00",
-      "importance_score": 30,
+      "last_seen": "2026-12-26T20:45:16.204843+06:00",
+      "importance_score": 0,
       "priority_type": "Release Date Confirmations",
       "priority_tier": 1,
       "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Similar to ID 1 – commentary without new release information, low overall score.",
-      "last_ranked_at": "2026-12-26T13:02:23.761642+06:00",
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612121+06:00",
       "learning_pattern": ""
     },
     "variety.com/lists/harry-potter-tv-show-cast-characters": {
@@ -1878,14 +1662,38 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-26T13:01:52.983785+06:00",
-      "last_seen": "2026-12-26T13:01:52.983805+06:00",
-      "importance_score": 90,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "last_seen": "2026-12-26T20:45:16.742243+06:00",
+      "importance_score": 83,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
       "sector": "Hollywood",
-      "rank_reason": "First‑ever TV adaptation of a globally‑known franchise with a clear launch window and weekly rollout schedule.",
-      "last_ranked_at": "2026-12-26T13:02:23.762827+06:00",
+      "rank_reason": "The article confirms the HBO adaptation of ‘Harry Potter’ will release on Christmas with two episodes, followed by weekly drops, providing explicit release date and platform information.",
+      "last_ranked_at": "2026-12-26T20:45:41.611944+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527": {
+      "title": "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
+      "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+      "canonical": "variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527",
+      "published_dt": "2026-12-26T17:05:10+06:00",
+      "published_date": "2026-12-26T17:05:10+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Bollywood star Shah Rukh Khan’s action thriller “King” is losing a fight scene set around the Hindu festival of Durga Puja two days after opening in theaters, according to a certification document, following religious objections to the sequence. Director Siddharth Anand announced the change on X on Saturday. He did not name the scene, saying […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/King-trailer-image-grab.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-26T20:45:15.986583+06:00",
+      "last_seen": "2026-12-26T20:45:15.986598+06:00",
+      "importance_score": 0,
+      "priority_type": "",
+      "priority_tier": 2,
+      "priority_rank": 5,
+      "sector": "International",
+      "rank_reason": "Unscored fallback; withheld from publication.",
+      "last_ranked_at": "2026-12-26T20:45:41.612678+06:00",
       "learning_pattern": ""
     }
   },
@@ -24045,8 +23853,20 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2026-12-26T13:02:23.806827+06:00",
+      "last_seen": "2026-12-26T20:45:41.633849+06:00",
       "headline": "‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?"
+    },
+    "evt_9aed66ea24": {
+      "event_id": "evt_9aed66ea24",
+      "topic": "New Season Releases",
+      "region": "Entertainment",
+      "sources": [
+        "Deadline"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2026-12-26T20:45:41.633858+06:00",
+      "headline": "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027"
     }
   },
   "posted_event_ids": [
@@ -25391,15 +25211,6 @@
         "New Movie / Series Announcements": "2026-10-31T19:28:46.778233+06:00"
       },
       "last_published_at": "2026-10-31T19:28:46.778229+06:00"
-    },
-    "eyes kings": {
-      "title": "Eyes of Kings",
-      "sector": "International",
-      "first_published_at": "2026-09-27T19:00:33.688675+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-09-27T19:00:33.688684+06:00"
-      },
-      "last_published_at": "2026-09-27T19:00:33.688680+06:00"
     },
     "pirates the caribbean": {
       "title": "Pirates of the Caribbean",
@@ -42211,11 +42022,11 @@
       ]
     },
     "routine_interview": {
-      "observations": 12,
-      "low_score_count": 12,
-      "total_score": 282,
-      "avg_score": 23.5,
-      "last_seen": "2026-12-26T13:01:50.134648+06:00",
+      "observations": 13,
+      "low_score_count": 13,
+      "total_score": 300,
+      "avg_score": 23.1,
+      "last_seen": "2026-12-26T20:45:14.813881+06:00",
       "examples": [
         {
           "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
@@ -42246,118 +42057,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "Emma Watts Signs First-Look Producing Deal at Paramount",
-      "score": 56,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-18T01:35:38.699366+06:00"
-    },
-    {
-      "title": "‘Gilded Age’ Star Carrie Coon Joins ‘The Corrections’ Series at Netflix",
-      "score": 54,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-18T01:35:38.699494+06:00"
-    },
-    {
-      "title": "‘Josephine’: Read The Screenplay That Turns A Filmmaker’s Childhood Trauma Into A Coming-Of-Age Drama",
-      "score": 47,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-18T01:35:38.699621+06:00"
-    },
-    {
-      "title": "‘Nocturne’ Renewed For Season 2 At Apple TV",
-      "score": 63,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-18T01:35:38.699726+06:00"
-    },
-    {
-      "title": "Dominic Cooper-Led Drama ‘The Lightkeeper’ Gets Sales Deal Ahead Of EFM",
-      "score": 61,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-12-18T01:35:38.699840+06:00"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownershi",
-      "score": 66,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-12-18T12:19:57.973094+06:00"
-    },
-    {
-      "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State",
-      "score": 64,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-18T12:19:57.973202+06:00"
-    },
-    {
-      "title": "This ‘Narnia’ Jewelry Collection Turns the Film’s Famed Wardrobe Portal Into a Wearable Heirloom",
-      "score": 49,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "Variety",
-      "seen_at": "2026-12-18T12:20:24.587165+06:00"
-    },
-    {
-      "title": "‘Maxton Hall’ Tops 60M Viewers & Is Prime Video’s Most-Watched Non-English Original Series Ever",
-      "score": 43,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "Deadline",
-      "seen_at": "2026-12-18T12:20:24.587257+06:00"
-    },
-    {
-      "title": "Dominic Cooper-Led Drama ‘The Lightkeeper’ Gets Sales Deal Ahead Of EFM",
-      "score": 43,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "Deadline",
-      "seen_at": "2026-12-18T12:20:24.587341+06:00"
-    },
-    {
-      "title": "‘Drag Race Philippines All Stars’ Edition to Premiere on WOW Presents Plus in 2027 (EXCLUSIVE)",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Variety",
-      "seen_at": "2026-12-18T12:20:24.587437+06:00"
-    },
-    {
-      "title": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
-      "score": 36,
-      "pattern": "",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Variety",
-      "seen_at": "2026-12-18T12:20:24.587524+06:00"
-    },
-    {
-      "title": "‘Paradise’ Confirms Release Date For Third & Final Season",
-      "score": 88,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Deadline",
-      "seen_at": "2026-12-18T12:20:24.587599+06:00"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
-      "score": 52,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-12-18T12:20:24.587681+06:00"
-    },
     {
       "title": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix’s ‘Affairs of State’",
       "score": 67,
@@ -46245,18 +45944,130 @@
       "priority_type": "Season Renewals / New Season Updates",
       "source": "Deadline",
       "seen_at": "2026-12-26T13:02:23.764667+06:00"
+    },
+    {
+      "title": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE",
+      "score": 43,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-26T20:45:14.813725+06:00"
+    },
+    {
+      "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
+      "score": 18,
+      "pattern": "routine_interview",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-26T20:45:14.813886+06:00"
+    },
+    {
+      "title": "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noi",
+      "score": 30,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-26T20:45:14.813962+06:00"
+    },
+    {
+      "title": "‘Harry Potter’ TV Show Cast Guide: Who’s Who in Hogwarts?",
+      "score": 83,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-26T20:45:41.612895+06:00"
+    },
+    {
+      "title": "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-26T20:45:41.612964+06:00"
+    },
+    {
+      "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-26T20:45:41.613043+06:00"
+    },
+    {
+      "title": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2026-12-26T20:45:41.613127+06:00"
+    },
+    {
+      "title": "‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings”",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-26T20:45:41.613217+06:00"
+    },
+    {
+      "title": "‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-26T20:45:41.613292+06:00"
+    },
+    {
+      "title": "How HBO’s ‘Harry Potter’ Series Introduces Paapa Essiedu’s Professor Severus Snape",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-26T20:45:41.613362+06:00"
+    },
+    {
+      "title": "HBO’s ‘Harry Potter’ TV Series Distinguishes Itself With Key Changes In Premiere Episode",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-26T20:45:41.613432+06:00"
+    },
+    {
+      "title": "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noi",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2026-12-26T20:45:41.613515+06:00"
+    },
+    {
+      "title": "Shah Rukh Khan’s ‘King’ to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film",
+      "score": 0,
+      "pattern": "",
+      "priority_type": "",
+      "source": "Variety",
+      "seen_at": "2026-12-26T20:45:41.613590+06:00"
+    },
+    {
+      "title": "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
+      "score": 84,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2026-12-26T20:45:41.613660+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 72,
-    "pre_cerebras_rejected": 36026,
-    "hard_rejected": 13010,
+    "raw_discovered": 64,
+    "pre_cerebras_rejected": 36102,
+    "hard_rejected": 13045,
     "duplicate_rejected": 252,
-    "learned_rejected": 22764,
-    "passed_to_cerebras": 5182,
-    "cerebras_ranked": 11916,
+    "learned_rejected": 22805,
+    "passed_to_cerebras": 5190,
+    "cerebras_ranked": 11927,
     "published": 1059,
-    "estimated_candidates_avoided": 36026
+    "estimated_candidates_avoided": 36102
   },
   "source_quality": {
     "collider.com": {
@@ -46288,11 +46099,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5520,
-      "low_score_count": 4476,
-      "total_score": 277617,
-      "avg_score": 50.3,
-      "last_seen": "2026-12-26T13:02:23.764775+06:00"
+      "observations": 5527,
+      "low_score_count": 4482,
+      "total_score": 277701,
+      "avg_score": 50.2,
+      "last_seen": "2026-12-26T20:45:41.613726+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -46309,11 +46120,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5702,
-      "low_score_count": 4718,
-      "total_score": 270823,
+      "observations": 5706,
+      "low_score_count": 4721,
+      "total_score": 270906,
       "avg_score": 47.5,
-      "last_seen": "2026-12-26T13:02:23.764769+06:00"
+      "last_seen": "2026-12-26T20:45:41.613722+06:00"
     },
     "indiewire.com": {
       "observations": 10,
