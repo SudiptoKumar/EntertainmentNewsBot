@@ -1,272 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"71eba91608482e7bf43f0284ddbc7831\"",
-      "last_modified": "Tue, 29 Dec 2026 16:16:37 GMT",
-      "last_checked": "2026-12-29T22:20:02.061676+06:00",
+      "etag": "W/\"e658746a4684034be7edfb70416b9f1c\"",
+      "last_modified": "Tue, 29 Dec 2026 22:34:45 GMT",
+      "last_checked": "2026-12-30T04:36:35.912003+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"72201c43aa8c85f9a07beb7196dac824\"",
-      "last_modified": "Tue, 29 Dec 2026 16:15:58 GMT",
-      "last_checked": "2026-12-29T22:20:03.409884+06:00",
+      "etag": "W/\"ca4d65e0963df7bd17afb27f2e420b8b\"",
+      "last_modified": "Tue, 29 Dec 2026 22:33:11 GMT",
+      "last_checked": "2026-12-30T04:36:37.021000+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"c8ce038c252d12a67ca6029afe9901ba\"",
-      "last_modified": "Tue, 29 Dec 2026 15:05:59 GMT",
-      "last_checked": "2026-12-29T22:20:05.295481+06:00",
+      "etag": "W/\"77b598866cf81dc98cb996178140c278\"",
+      "last_modified": "Tue, 29 Dec 2026 22:33:47 GMT",
+      "last_checked": "2026-12-30T04:36:37.865005+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"3d4d134e2cfb8da1ed4f003655e8753a\"",
-      "last_modified": "Tue, 29 Dec 2026 15:56:02 GMT",
-      "last_checked": "2026-12-29T22:20:06.342869+06:00",
+      "etag": "\"b76709272b789aa8fa21565da0a0a963\"",
+      "last_modified": "Tue, 29 Dec 2026 22:25:13 GMT",
+      "last_checked": "2026-12-30T04:36:38.505789+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"7b1a34d3864f8f87d588707e94970dd2\"",
-      "last_modified": "Tue, 29 Dec 2026 15:42:21 GMT",
-      "last_checked": "2026-12-29T22:20:07.320893+06:00",
+      "etag": "W/\"5878ea061e1dc7f94945a0afcb66f34c\"",
+      "last_modified": "Tue, 29 Dec 2026 20:30:05 GMT",
+      "last_checked": "2026-12-30T04:36:39.303650+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-29T22:20:08.153676+06:00",
+      "last_checked": "2026-12-30T04:36:40.099227+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"9d7acb9010a334ecb9195775965e9bf3\"",
-      "last_modified": "Tue, 29 Dec 2026 10:08:40 GMT",
-      "last_checked": "2026-12-29T22:20:09.802069+06:00",
+      "etag": "\"6fd9906eb73ff6026fe3d55db035e3d2\"",
+      "last_modified": "Tue, 29 Dec 2026 17:12:00 GMT",
+      "last_checked": "2026-12-30T04:36:40.756739+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2026-12-29T22:20:12.617172+06:00",
+      "last_checked": "2026-12-30T04:36:43.150662+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Tue, 29 Dec 2026 16:11:55 GMT",
-      "last_checked": "2026-12-29T22:20:12.936994+06:00",
+      "last_modified": "Tue, 29 Dec 2026 22:32:24 GMT",
+      "last_checked": "2026-12-30T04:36:43.576538+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-29T22:20:13.601288+06:00",
+      "last_checked": "2026-12-30T04:36:43.843653+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"9b913436b76dbb7fccbc238606881cb1\"",
-      "last_modified": "Tue, 29 Dec 2026 15:51:19 GMT",
-      "last_checked": "2026-12-29T22:20:14.159095+06:00",
+      "etag": "\"8142609af1d7a00107af80f459e5ffc5\"",
+      "last_modified": "Tue, 29 Dec 2026 19:31:51 GMT",
+      "last_checked": "2026-12-30T04:36:43.934455+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2026-12-29T22:20:15.914380+06:00",
-      "fail_count": 329,
+      "last_checked": "2026-12-30T04:36:45.141915+06:00",
+      "fail_count": 330,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"77fa99274ebe0773be8440d1a263136a\"",
-      "last_modified": "Tue, 29 Dec 2026 16:20:03 GMT",
-      "last_checked": "2026-12-29T22:20:16.117773+06:00",
+      "etag": "W/\"a89591b3bcb4e6c8e6fa5c1c0b8f86b4\"",
+      "last_modified": "Tue, 29 Dec 2026 22:18:22 GMT",
+      "last_checked": "2026-12-30T04:36:45.365726+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
       "last_modified": "Tue, 29 Dec 2026 12:12:54 GMT",
-      "last_checked": "2026-12-29T22:20:19.418085+06:00",
+      "last_checked": "2026-12-30T04:36:47.110751+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2026-12-29T22:20:20.583201+06:00",
-      "fail_count": 329,
+      "last_checked": "2026-12-30T04:36:47.770192+06:00",
+      "fail_count": 330,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2026-12-29T22:20:20.838265+06:00",
-      "fail_count": 329,
+      "last_checked": "2026-12-30T04:36:48.208946+06:00",
+      "fail_count": 330,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2026-12-29T22:20:21.469202+06:00",
-      "fail_count": 329,
+      "last_checked": "2026-12-30T04:36:49.190399+06:00",
+      "fail_count": 330,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-29T22:20:21.613339+06:00",
+      "last_checked": "2026-12-30T04:36:49.268072+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2026-12-29T22:20:22.017860+06:00",
-      "fail_count": 329,
+      "last_checked": "2026-12-30T04:36:49.731786+06:00",
+      "fail_count": 330,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2026-12-29T22:20:22.349143+06:00",
-      "fail_count": 1,
+      "last_checked": "2026-12-30T04:36:50.738027+06:00",
+      "fail_count": 2,
       "alerted": false
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2026-12-29T22:20:22.856003+06:00",
-      "fail_count": 329,
+      "last_checked": "2026-12-30T04:36:51.325491+06:00",
+      "fail_count": 330,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2026-12-29T22:20:23.005376+06:00",
-      "fail_count": 329,
+      "last_checked": "2026-12-30T04:36:51.450515+06:00",
+      "fail_count": 330,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2026-12-29T22:20:23.445897+06:00",
-      "fail_count": 329,
+      "last_checked": "2026-12-30T04:36:51.642857+06:00",
+      "fail_count": 330,
       "alerted": true
     }
   },
   "queue": {
-    "variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207": {
-      "title": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
-      "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
-      "canonical": "variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207",
-      "published_dt": "2026-12-25T05:00:00+06:00",
-      "published_date": "2026-12-25T05:00:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren Star heroine. After cutting his teeth on primetime soaps, the prolific showrunner pivoted to cable with […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-25T13:29:33.882294+06:00",
-      "last_seen": "2026-12-26T03:10:12.373405+06:00",
-      "importance_score": 40,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "International",
-      "rank_reason": "Opinion piece with spoilers; no release‑date confirmation, thus score remains under 80.",
-      "last_ranked_at": "2026-12-26T03:10:37.420642+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504": {
-      "title": "A Christmas Cocktail With Cliff Booth: Mixologist Lonnie Finley On The Tiki Secrets Of David Fincher And Quentin Tarantino’s ’70s-set LA Noir",
-      "url": "https://deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504/",
-      "canonical": "deadline.com/2026/12/cliff-booth-cocktails-brad-pitt-david-fincher-quentin-tarantino-1237258504",
-      "published_dt": "2026-12-25T21:30:00+06:00",
-      "published_date": "2026-12-25T21:30:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Brad Pitt is certainly a Jack of all trades in Netflix’s Christmas release The Further Mis-Adventures of Cliff Booth. In David Fincher’s vision of Quentin Tarantino’s scripted sequel to Once Upon a Time in Hollywood, the actor supplements the title character’s dwindling work as a ’70s stuntman with side hustles as a rep-cinema projectionist, a […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/UFP25_R4_Rec709_2p4gamma_6188x3240_20260828.0363314_R2.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-25T21:31:54.768810+06:00",
-      "last_seen": "2026-12-26T03:10:10.837406+06:00",
-      "importance_score": 0,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "International",
-      "rank_reason": "Unscored fallback; withheld from publication.",
-      "last_ranked_at": "2026-12-26T20:45:41.612595+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177": {
-      "title": "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
-      "url": "https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/",
-      "canonical": "deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177",
-      "published_dt": "2026-12-25T21:00:00+06:00",
-      "published_date": "2026-12-25T21:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Nineteen Netflix scripted series are confirmed to deliver new seasons in 2027. Netflix revealed their returns in a promo spot released Dec. 25 and featured during the streamer’s NFL Christmas Gameday coverage. The list includes Netflix’s top English-language series, Wednesday, whose upcoming third season will come out two years after Season 2’s 2025 debut, as […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/WEdnesday-One-Piece-Untamed.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-25T21:31:54.926729+06:00",
-      "last_seen": "2026-12-26T03:10:10.960319+06:00",
-      "importance_score": 84,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "Hollywood",
-      "rank_reason": "Netflix announced 19 scripted series, including new seasons for ‘Wednesday’, ‘One Piece’, etc., to launch in 2027, providing clear release windows and platform details.",
-      "last_ranked_at": "2026-12-26T20:45:41.612755+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502": {
-      "title": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
-      "url": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
-      "canonical": "deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502",
-      "published_dt": "2026-12-25T19:00:00+06:00",
-      "published_date": "2026-12-25T19:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton and Masali Baduza as Michaela Stirling — will debut all eight of its episodes on May 13, 2027. This […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/Franchaela.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-25T21:31:54.999914+06:00",
-      "last_seen": "2026-12-26T03:10:11.012938+06:00",
-      "importance_score": 100,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "Hollywood",
-      "rank_reason": "Officially confirmed release date for a highly‑anticipated season on a major streaming platform, driving strong audience anticipation.",
-      "last_ranked_at": "2026-12-26T13:02:23.762943+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042": {
-      "title": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
-      "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
-      "canonical": "variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042",
-      "published_dt": "2026-12-25T17:00:00+06:00",
-      "published_date": "2026-12-25T17:00:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. Wands at the ready! It’s time to head back to Hogwarts with HBO’s highly anticipated “Harry Potter” TV remake. Christmas is right on time for Potterheads. as the first two episodes […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/dominic-mclaughlin.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-25T21:31:56.513178+06:00",
-      "last_seen": "2026-12-26T03:10:12.226958+06:00",
-      "importance_score": 30,
-      "priority_type": "Release Date Confirmations",
-      "priority_tier": 1,
-      "priority_rank": 4,
-      "sector": "Hollywood",
-      "rank_reason": "Spoiler‑focused piece without new release announcement; remains below publishable threshold.",
-      "last_ranked_at": "2026-12-26T13:02:23.762695+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528": {
       "title": "‘Emily In Paris’ Star Lily Collins Breaks Down “More Mature” New Love Interest In Season 6: “They Couldn’t Help Their Feelings”",
       "url": "https://deadline.com/2026/12/emily-in-paris-season-6-new-love-interest-lily-collins-1237258528/",
@@ -1075,13 +955,13 @@
       "status": "pending",
       "first_seen": "2026-12-29T13:56:12.406485+06:00",
       "last_seen": "2026-12-29T22:20:02.604302+06:00",
-      "importance_score": 49,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Discusses development details but lacks a confirmed release window, so it remains under the publishable threshold.",
-      "last_ranked_at": "2026-12-29T22:20:34.784640+06:00",
+      "rank_reason": "Provides background on an upcoming series but lacks a confirmed release date, keeping the score below 80.",
+      "last_ranked_at": "2026-12-30T04:37:00.639224+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/harry-potter-david-ellison-congratulations-1237259392": {
@@ -1099,13 +979,13 @@
       "status": "pending",
       "first_seen": "2026-12-29T13:56:12.696597+06:00",
       "last_seen": "2026-12-29T22:20:02.872136+06:00",
-      "importance_score": 49,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Celebrates the series debut without announcing any upcoming release details.",
-      "last_ranked_at": "2026-12-29T22:20:34.784902+06:00",
+      "rank_reason": "Praise article without a new release announcement; total stays under 80.",
+      "last_ranked_at": "2026-12-30T04:37:00.639570+06:00",
       "learning_pattern": ""
     },
     "deadline.com/2026/12/the-only-living-pickpocket-in-new-york-script-noah-segan-1237258879": {
@@ -1123,13 +1003,13 @@
       "status": "pending",
       "first_seen": "2026-12-29T13:56:12.882430+06:00",
       "last_seen": "2026-12-29T22:20:03.046654+06:00",
-      "importance_score": 49,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Features a screenplay read‑through; no release date or platform is disclosed.",
-      "last_ranked_at": "2026-12-29T22:20:34.785035+06:00",
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Features a screenplay read; no release date or platform info, keeping score below publishable threshold.",
+      "last_ranked_at": "2026-12-30T04:37:00.639674+06:00",
       "learning_pattern": ""
     },
     "deadline.com/feature/one-piece-season-3-news-updates-everything-we-know-1236864762": {
@@ -1172,13 +1052,13 @@
       "status": "pending",
       "first_seen": "2026-12-29T13:56:14.458347+06:00",
       "last_seen": "2026-12-29T13:56:14.458358+06:00",
-      "importance_score": 49,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Highlights record viewership after the premiere but does not announce a new release date or platform, keeping the score low.",
-      "last_ranked_at": "2026-12-29T22:20:34.784760+06:00",
+      "rank_reason": "Reports on premiere performance; no future release information, so total stays under 80.",
+      "last_ranked_at": "2026-12-30T04:37:00.639339+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317": {
@@ -1196,13 +1076,13 @@
       "status": "pending",
       "first_seen": "2026-12-29T13:56:15.048725+06:00",
       "last_seen": "2026-12-29T13:56:15.048741+06:00",
-      "importance_score": 49,
-      "priority_type": "OTT / Streaming Availability",
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
-      "priority_rank": 1,
+      "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Mentions the series is already streaming and contains spoilers; no new release window is provided.",
-      "last_ranked_at": "2026-12-29T22:20:34.784031+06:00",
+      "rank_reason": "Announces that a title is streaming but gives no new release window; score remains below publishable threshold.",
+      "last_ranked_at": "2026-12-30T04:37:00.639452+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154": {
@@ -1244,13 +1124,13 @@
       "status": "pending",
       "first_seen": "2026-12-29T22:20:02.322421+06:00",
       "last_seen": "2026-12-29T22:20:02.322441+06:00",
-      "importance_score": 49,
+      "importance_score": 50,
       "priority_type": "Upcoming OTT Releases",
       "priority_tier": 1,
       "priority_rank": 3,
       "sector": "International",
-      "rank_reason": "Provides a curated list of future festival titles without any concrete release dates or platforms, keeping the score below the publishable level.",
-      "last_ranked_at": "2026-12-29T22:20:34.784191+06:00",
+      "rank_reason": "List of prospective festival titles without confirmed release windows; score remains under publishable threshold.",
+      "last_ranked_at": "2026-12-30T04:37:00.638459+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/tv/global/johnny-flynn-jason-isaacs-approval-lucius-malfoy-harry-potter-1236985490": {
@@ -1268,13 +1148,13 @@
       "status": "pending",
       "first_seen": "2026-12-29T22:20:04.086582+06:00",
       "last_seen": "2026-12-29T22:20:04.086604+06:00",
-      "importance_score": 49,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
       "sector": "Hollywood",
-      "rank_reason": "Article reveals casting and actor approval but does not announce a new release window; therefore it scores below the publishable threshold.",
-      "last_ranked_at": "2026-12-29T22:20:34.784500+06:00",
+      "rank_reason": "Mentions casting for an existing series; no release date provided, so total stays below 80.",
+      "last_ranked_at": "2026-12-30T04:37:00.639101+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/news/spider-man-brand-new-day-disney-plus-streaming-date-1236839598": {
@@ -1301,6 +1181,126 @@
       "last_ranked_at": "2026-12-29T22:20:34.783853+06:00",
       "learning_pattern": "",
       "posted_at": "2026-12-29T22:20:38.135540+06:00"
+    },
+    "deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729": {
+      "title": "‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026",
+      "url": "https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/",
+      "canonical": "deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729",
+      "published_dt": "2026-12-30T02:45:58+06:00",
+      "published_date": "2026-12-30T02:45:58+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Nick Cannon has a lot of children and thanks to his profligate ways he now has a big hit on Netflix. The entertainer, who has 12 children with six mothers, is the star of Raising the Cannons, which just became Netflix’s biggest new reality series of the year. In its second week on the service, […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/Raising_The_Cannons_n_S1_E7_00_33_07_12R.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-30T04:36:36.169526+06:00",
+      "last_seen": "2026-12-30T04:36:36.169545+06:00",
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Article reports viewership success of an existing Netflix reality series but does not announce a new release date or platform change, so score stays below publishable threshold.",
+      "last_ranked_at": "2026-12-30T04:37:00.638603+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/the-good-daughter-rose-byrne-meghann-fahy-interview-1237255844": {
+      "title": "‘The Good Daughter’s Rose Byrne & Meghann Fahy  On Who’s Truly Worthy Of The Title; Plus, Author Karin Slaughter Addresses Sequel Hopes",
+      "url": "https://deadline.com/2026/12/the-good-daughter-rose-byrne-meghann-fahy-interview-1237255844/",
+      "canonical": "deadline.com/2026/12/the-good-daughter-rose-byrne-meghann-fahy-interview-1237255844",
+      "published_dt": "2026-12-30T01:15:00+06:00",
+      "published_date": "2026-12-30T01:15:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "The title of Peacock’s exhilarating limited series The Good Daughter seems to suggest that only one of the two main characters is worthy of patriarchal praise. But stars Rose Byrne and Meghann Fahy hope that viewers don’t take the story by Karin Slaughter too literally while watching the six-episode thriller. “I understand how it could […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/09/NUP_211706_00001.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-30T04:36:36.432642+06:00",
+      "last_seen": "2026-12-30T04:36:36.432656+06:00",
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Discusses a limited series without announcing a release window; therefore it remains below publishable threshold.",
+      "last_ranked_at": "2026-12-30T04:37:00.638784+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244": {
+      "title": "‘The Rookie North’ Star Jay Ellis Talks Playing Black Cop On TV In 2027, Teases Multiple ‘The Rookie’ Crossovers, Including Tim & Lucy Visit, And More",
+      "url": "https://deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244/",
+      "canonical": "deadline.com/2026/12/the-rookie-north-jay-ellis-crossovers-tim-lucy-interview-1237258244",
+      "published_dt": "2026-12-30T00:00:00+06:00",
+      "published_date": "2026-12-30T00:00:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Jay Ellis, who came to prominence with his series regular roles on BET’s The Game revival and HBO’s Insecure, has been busy juggling multiple streaming shows in the last two years: he was a series regular on Peacock’s limited drama series All Her Fault and Hulu’s 20somethings comedy Not Suitable For Work and has been […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/JayEllisTheRookie.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-30T04:36:36.738344+06:00",
+      "last_seen": "2026-12-30T04:36:36.738363+06:00",
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Interview content without a concrete release announcement; score stays under 80.",
+      "last_ranked_at": "2026-12-30T04:37:00.638897+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597": {
+      "title": "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
+      "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597/",
+      "canonical": "variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597",
+      "published_dt": "2026-12-30T02:15:10+06:00",
+      "published_date": "2026-12-30T02:15:10+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "The sixth and final season of “Emily in Paris” made a strong debut in the Netflix Top 10. Season 6 of the popular show scored the number one position in the English language TV chart for the week of Dec. 21 with 12.7 million views. Netflix defines a view as total hours viewed divided by […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_02171RC.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-30T04:36:37.274849+06:00",
+      "last_seen": "2026-12-30T04:36:37.274865+06:00",
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Provides ratings data for a season already streaming; no new release information, keeping total score under 80.",
+      "last_ranked_at": "2026-12-30T04:37:00.638694+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536": {
+      "title": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
+      "url": "https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536/",
+      "canonical": "variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536",
+      "published_dt": "2026-12-29T23:46:34+06:00",
+      "published_date": "2026-12-29T23:46:34+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Sean “Diddy” Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of 2028. The 57-year-old mogul, who is currently serving a 50-month sentence, is slated to be released from prison on January 7, 2028, up from his previous date of […]",
+      "image": "https://variety.com/wp-content/uploads/2025/06/GettyImages-1183500242-e1750799285124.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2026-12-30T04:36:37.713341+06:00",
+      "last_seen": "2026-12-30T04:36:37.713355+06:00",
+      "importance_score": 45,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Legal news, not an entertainment release; kept below publishable score.",
+      "last_ranked_at": "2026-12-30T04:37:00.639013+06:00",
+      "learning_pattern": ""
     }
   },
   "events": {
@@ -24038,7 +24038,6 @@
     "evt_fb7151267a"
   ],
   "recent_titles": [
-    "d orc",
     "attention please tales from a distracted mind",
     "star wars funday football",
     "lizard music",
@@ -24813,15 +24812,6 @@
       },
       "last_published_at": "2026-11-02T13:35:02.230454+06:00"
     },
-    "paramount warner bros merger": {
-      "title": "Paramount-Warner Bros. Streaming Merger",
-      "sector": "Hollywood",
-      "first_published_at": "2026-09-22T17:21:34.726993+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-10-01T01:13:09.474764+06:00"
-      },
-      "last_published_at": "2026-10-01T01:13:09.474761+06:00"
-    },
     "the further mis adventures cliff booth": {
       "title": "The Further Mis-Adventures of Cliff Booth",
       "sector": "Hollywood",
@@ -24899,33 +24889,6 @@
         "New Movie / Series Announcements": "2026-11-04T22:29:11.163633+06:00"
       },
       "last_published_at": "2026-11-04T22:29:11.163631+06:00"
-    },
-    "wednesday": {
-      "title": "Wednesday",
-      "sector": "Hollywood",
-      "first_published_at": "2026-10-01T01:13:14.397615+06:00",
-      "published_events": {
-        "Production / Filming Updates": "2026-10-01T01:13:14.397624+06:00"
-      },
-      "last_published_at": "2026-10-01T01:13:14.397620+06:00"
-    },
-    "the social reckoning": {
-      "title": "The Social Reckoning",
-      "sector": "Hollywood",
-      "first_published_at": "2026-10-01T01:13:19.061495+06:00",
-      "published_events": {
-        "Production / Filming Updates": "2026-10-01T01:13:19.061503+06:00"
-      },
-      "last_published_at": "2026-10-01T01:13:19.061500+06:00"
-    },
-    "orange county choppers originals": {
-      "title": "Orange County Choppers Originals",
-      "sector": "Hollywood",
-      "first_published_at": "2026-10-01T01:13:24.673204+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-10-01T01:13:24.673217+06:00"
-      },
-      "last_published_at": "2026-10-01T01:13:24.673212+06:00"
     },
     "starz": {
       "title": "Starz",
@@ -41433,182 +41396,6 @@
   },
   "score_history": [
     {
-      "title": "‘The Circle’ Season 8 Crowns Winner On Hulu",
-      "score": 30,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-20T02:05:23.645441+06:00"
-    },
-    {
-      "title": "‘Beef’ Season 3 Is Currently Being Cast, Says Creator Lee Sung Jin",
-      "score": 30,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-12-20T02:05:23.645525+06:00"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownershi",
-      "score": 66,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-12-20T11:57:09.930650+06:00"
-    },
-    {
-      "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State",
-      "score": 71,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-12-20T11:57:09.930870+06:00"
-    },
-    {
-      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weapon",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T11:57:09.931056+06:00"
-    },
-    {
-      "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Want",
-      "score": 30,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T11:57:09.931245+06:00"
-    },
-    {
-      "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Want",
-      "score": 100,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "Variety",
-      "seen_at": "2026-12-20T11:57:39.149710+06:00"
-    },
-    {
-      "title": "King Charles III Recalls Meeting The Spice Girls In New Netflix Film",
-      "score": 100,
-      "pattern": "sports",
-      "priority_type": "Upcoming OTT Releases",
-      "source": "Deadline",
-      "seen_at": "2026-12-20T11:57:39.149760+06:00"
-    },
-    {
-      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-      "score": 100,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-20T11:57:39.149883+06:00"
-    },
-    {
-      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
-      "score": 60,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T11:57:39.149992+06:00"
-    },
-    {
-      "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
-      "score": 60,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T11:57:39.150085+06:00"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownershi",
-      "score": 66,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-12-20T17:56:00.312733+06:00"
-    },
-    {
-      "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State",
-      "score": 71,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-12-20T17:56:00.312842+06:00"
-    },
-    {
-      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weapon",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T17:56:00.312943+06:00"
-    },
-    {
-      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
-      "score": 60,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T17:56:00.313040+06:00"
-    },
-    {
-      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T17:56:24.044474+06:00"
-    },
-    {
-      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T17:56:24.044583+06:00"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownershi",
-      "score": 66,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-12-20T23:02:40.486916+06:00"
-    },
-    {
-      "title": "Matthew McConaughey And Rosamund Pike To Play The American President And British Prime Minister In Romantic Comedy Package ‘Affairs Of State",
-      "score": 71,
-      "pattern": "",
-      "priority_type": "OTT Platform Acquisition / Streaming Rights",
-      "source": "Deadline",
-      "seen_at": "2026-12-20T23:02:40.487060+06:00"
-    },
-    {
-      "title": "Justin Timberlake Was ‘Hurt’ by Britney Spears Writing About Her Abortion: ‘We Both Agreed We’d Never Talk About It’ and Then It Got ‘Weapon",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T23:02:40.487206+06:00"
-    },
-    {
-      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T23:02:40.487334+06:00"
-    },
-    {
-      "title": "Pete Davidson Returns to ‘SNL’ as Howard Lutnick, Mocks Trump: ‘Once the Epstein Files Are Released, His Privates Will Be Public’",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-20T23:03:09.846563+06:00"
-    },
-    {
       "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
       "score": 31,
       "pattern": "",
@@ -45431,18 +45218,194 @@
       "priority_type": "Season Renewals / New Season Updates",
       "source": "Variety",
       "seen_at": "2026-12-29T22:20:34.787088+06:00"
+    },
+    {
+      "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Las",
+      "score": 32,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:36:33.947102+06:00"
+    },
+    {
+      "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never On",
+      "score": 33,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:36:33.947228+06:00"
+    },
+    {
+      "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With Davi",
+      "score": 33,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:36:33.947353+06:00"
+    },
+    {
+      "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Chara",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:36:33.947452+06:00"
+    },
+    {
+      "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong",
+      "score": 25,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:36:33.947552+06:00"
+    },
+    {
+      "title": "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next Book",
+      "score": 25,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:36:33.947649+06:00"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpec",
+      "score": 49,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:36:33.947741+06:00"
+    },
+    {
+      "title": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIV",
+      "score": 25,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:36:33.947839+06:00"
+    },
+    {
+      "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were Al",
+      "score": 49,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:36:33.947939+06:00"
+    },
+    {
+      "title": "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertai",
+      "score": 49,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:36:33.948037+06:00"
+    },
+    {
+      "title": "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertai",
+      "score": 50,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:37:00.639892+06:00"
+    },
+    {
+      "title": "‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:37:00.639982+06:00"
+    },
+    {
+      "title": "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:37:00.640073+06:00"
+    },
+    {
+      "title": "‘The Good Daughter’s Rose Byrne & Meghann Fahy  On Who’s Truly Worthy Of The Title; Plus, Author Karin Slaughter Addresses Sequel Hopes",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:37:00.640188+06:00"
+    },
+    {
+      "title": "‘The Rookie North’ Star Jay Ellis Talks Playing Black Cop On TV In 2027, Teases Multiple ‘The Rookie’ Crossovers, Including Tim & Lucy Visit",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:37:00.640315+06:00"
+    },
+    {
+      "title": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:37:00.640404+06:00"
+    },
+    {
+      "title": "New Lucius Malfoy Actor Johnny Flynn Got ‘Approval’ From Jason Isaacs: ‘There’s Not a Sense of Taking Over… This Is its Own World’",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:37:00.640509+06:00"
+    },
+    {
+      "title": "Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:37:00.640598+06:00"
+    },
+    {
+      "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:37:00.640703+06:00"
+    },
+    {
+      "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were Al",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2026-12-30T04:37:00.640817+06:00"
+    },
+    {
+      "title": "Hooray Hogwarts! David Ellison Lauds ‘Harry Potter’ TV Series Debut Success: “Can’t Wait For You To See The Rest Of The Season”",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:37:00.640917+06:00"
+    },
+    {
+      "title": "‘The Only Living Pickpocket In New York’: Read The Screenplay For Noah Segan’s Bite Of A Changing Big Apple",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2026-12-30T04:37:00.641019+06:00"
     }
   ],
   "adaptive_metrics": {
     "raw_discovered": 48,
-    "pre_cerebras_rejected": 36838,
-    "hard_rejected": 13340,
+    "pre_cerebras_rejected": 36941,
+    "hard_rejected": 13383,
     "duplicate_rejected": 255,
-    "learned_rejected": 23243,
-    "passed_to_cerebras": 5251,
-    "cerebras_ranked": 12007,
+    "learned_rejected": 23303,
+    "passed_to_cerebras": 5256,
+    "cerebras_ranked": 12019,
     "published": 1062,
-    "estimated_candidates_avoided": 36838
+    "estimated_candidates_avoided": 36941
   },
   "source_quality": {
     "collider.com": {
@@ -45474,11 +45437,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5560,
-      "low_score_count": 4514,
-      "total_score": 279055,
+      "observations": 5567,
+      "low_score_count": 4521,
+      "total_score": 279375,
       "avg_score": 50.2,
-      "last_seen": "2026-12-29T22:20:34.787184+06:00"
+      "last_seen": "2026-12-30T04:37:00.641100+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -45495,11 +45458,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5753,
-      "low_score_count": 4763,
-      "total_score": 273068,
+      "observations": 5758,
+      "low_score_count": 4768,
+      "total_score": 273293,
       "avg_score": 47.5,
-      "last_seen": "2026-12-29T22:20:34.787190+06:00"
+      "last_seen": "2026-12-30T04:37:00.641091+06:00"
     },
     "indiewire.com": {
       "observations": 10,
