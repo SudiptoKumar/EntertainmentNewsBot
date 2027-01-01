@@ -1,296 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"e8537a962f36765a6b7c4bb13a3cf45a\"",
-      "last_modified": "Fri, 01 Jan 2027 14:30:01 GMT",
-      "last_checked": "2027-01-01T22:30:44.806618+06:00",
+      "etag": "W/\"18fd1384cd63d2b6db93f00441018018\"",
+      "last_modified": "Fri, 01 Jan 2027 22:14:26 GMT",
+      "last_checked": "2027-01-02T04:36:47.066848+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"5634b0c04acd29dafa9b414d47a750f1\"",
-      "last_modified": "Fri, 01 Jan 2027 16:15:15 GMT",
-      "last_checked": "2027-01-01T22:30:45.457750+06:00",
+      "etag": "W/\"460be8a4d2ebbab4c574c26b6846c9f3\"",
+      "last_modified": "Fri, 01 Jan 2027 22:36:25 GMT",
+      "last_checked": "2027-01-02T04:36:48.333038+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"d04bb59b11d9d9684e2cf777f9d3ac72\"",
-      "last_modified": "Fri, 01 Jan 2027 15:34:22 GMT",
-      "last_checked": "2027-01-01T22:30:46.213780+06:00",
+      "etag": "W/\"43022994cce340179732f183d7c4ad6c\"",
+      "last_modified": "Fri, 01 Jan 2027 22:15:33 GMT",
+      "last_checked": "2027-01-02T04:36:49.319437+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"09632d42ae743f10ff25f99ee8ba2996\"",
-      "last_modified": "Fri, 01 Jan 2027 16:00:00 GMT",
-      "last_checked": "2027-01-01T22:30:46.682387+06:00",
+      "etag": "\"d7cc67066739ac0e0ddb1eaa437032a4\"",
+      "last_modified": "Fri, 01 Jan 2027 20:15:00 GMT",
+      "last_checked": "2027-01-02T04:36:49.832637+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
-      "etag": "W/\"69a685485b900d4867d4c6cd815a357c\"",
-      "last_modified": "Fri, 01 Jan 2027 15:21:40 GMT",
-      "last_checked": "2027-01-01T22:30:47.236592+06:00",
+      "etag": "W/\"2c38a09aa1ec492605834fc4af4bca8c\"",
+      "last_modified": "Fri, 01 Jan 2027 19:31:02 GMT",
+      "last_checked": "2027-01-02T04:36:50.461521+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:30:47.703634+06:00",
+      "last_checked": "2027-01-02T04:36:51.017517+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"c9981df1610f646cee2ddc4d24a87b9f\"",
-      "last_modified": "Fri, 01 Jan 2027 11:12:00 GMT",
-      "last_checked": "2027-01-01T22:30:48.619974+06:00",
+      "etag": "\"af82b021203108ea08b1e26a65306c96\"",
+      "last_modified": "Fri, 01 Jan 2027 17:12:00 GMT",
+      "last_checked": "2027-01-02T04:36:51.868346+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2027-01-01T22:30:50.894988+06:00",
+      "last_checked": "2027-01-02T04:36:54.603792+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Fri, 01 Jan 2027 16:29:16 GMT",
-      "last_checked": "2027-01-01T22:30:51.168729+06:00",
+      "last_modified": "Fri, 01 Jan 2027 22:35:23 GMT",
+      "last_checked": "2027-01-02T04:36:55.047413+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:30:51.747914+06:00",
+      "last_checked": "2027-01-02T04:36:55.290395+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"a76e32debd2162d500b6a0b3f1ed3cc8\"",
-      "last_modified": "Fri, 01 Jan 2027 16:03:52 GMT",
-      "last_checked": "2027-01-01T22:30:51.836899+06:00",
+      "etag": "\"0e91764df4277b57018b2501e7dbe2e7\"",
+      "last_modified": "Fri, 01 Jan 2027 17:04:48 GMT",
+      "last_checked": "2027-01-02T04:36:55.386455+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2027-01-01T22:30:53.039211+06:00",
-      "fail_count": 338,
+      "last_checked": "2027-01-02T04:36:56.666484+06:00",
+      "fail_count": 339,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
       "etag": "W/\"c1e580366717d365c12e279be8045edf\"",
       "last_modified": "Fri, 01 Jan 2027 16:30:43 GMT",
-      "last_checked": "2027-01-01T22:30:53.208543+06:00",
+      "last_checked": "2027-01-02T04:36:56.835274+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
       "last_modified": "Thu, 31 Dec 2026 18:53:08 GMT",
-      "last_checked": "2027-01-01T22:30:53.902600+06:00",
+      "last_checked": "2027-01-02T04:36:57.025251+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2027-01-01T22:30:54.097943+06:00",
-      "fail_count": 338,
+      "last_checked": "2027-01-02T04:36:57.262509+06:00",
+      "fail_count": 339,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2027-01-01T22:30:54.305272+06:00",
-      "fail_count": 338,
+      "last_checked": "2027-01-02T04:36:57.644488+06:00",
+      "fail_count": 339,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2027-01-01T22:30:54.878832+06:00",
-      "fail_count": 338,
+      "last_checked": "2027-01-02T04:36:58.531285+06:00",
+      "fail_count": 339,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:30:54.909227+06:00",
+      "last_checked": "2027-01-02T04:36:58.685076+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2027-01-01T22:30:54.941763+06:00",
-      "fail_count": 338,
+      "last_checked": "2027-01-02T04:36:59.116151+06:00",
+      "fail_count": 339,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T22:30:55.369425+06:00",
-      "fail_count": 10,
+      "last_checked": "2027-01-02T04:36:59.919935+06:00",
+      "fail_count": 11,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2027-01-01T22:30:55.704306+06:00",
-      "fail_count": 338,
+      "last_checked": "2027-01-02T04:37:00.442761+06:00",
+      "fail_count": 339,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2027-01-01T22:30:55.742737+06:00",
-      "fail_count": 338,
+      "last_checked": "2027-01-02T04:37:00.580284+06:00",
+      "fail_count": 339,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2027-01-01T22:30:56.078749+06:00",
-      "fail_count": 338,
+      "last_checked": "2027-01-02T04:37:00.781162+06:00",
+      "fail_count": 339,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/dig-renewed-season-2-peacock-1237259145": {
-      "title": "‘Dig’ Renewed For Season 2 At Peacock",
-      "url": "https://deadline.com/2026/12/dig-renewed-season-2-peacock-1237259145/",
-      "canonical": "deadline.com/2026/12/dig-renewed-season-2-peacock-1237259145",
-      "published_dt": "2026-12-29T00:00:00+06:00",
-      "published_date": "2026-12-29T00:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Amy Poehler will be searching for more rare statues after Dig was renewed for a second season. Peacock has renewed the ten-part comedy series, which comes from Mike Schur and Poehler. The series debuted all ten episodes on the streamer on November 23. The NBCUniversal streamer said that it had been viewed for 709M minutes […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/NUP_209611_00893_RF.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:44:00.400017+06:00",
-      "last_seen": "2026-12-29T00:44:00.400024+06:00",
-      "importance_score": 49,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "Hollywood",
-      "rank_reason": "Announces renewal but does not give a release window for the new season, keeping the score below the publishable threshold.",
-      "last_ranked_at": "2026-12-29T22:20:34.785300+06:00",
-      "learning_pattern": ""
-    },
-    "deadline.com/2026/12/uk-tv-dramas-2027-1237233959": {
-      "title": "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next BookTok Breakout",
-      "url": "https://deadline.com/2026/12/uk-tv-dramas-2027-1237233959/",
-      "canonical": "deadline.com/2026/12/uk-tv-dramas-2027-1237233959",
-      "published_dt": "2026-12-28T20:00:00+06:00",
-      "published_date": "2026-12-28T20:00:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "Next year is looking tantalizing for UK drama. From The Lords’ Day and Peter Morgan’s next project Boys in Brazil, both on Netflix, to the BBC’s reboot of global favorite Doctor Foster, huge shows starring the likes of Damson Idris, Jeremy Strong, Minnie Driver and Richard Gadd are coming to the small screen. And this […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-a-look-ahead-Max-Goldbart.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:44:00.792117+06:00",
-      "last_seen": "2026-12-29T00:44:00.792125+06:00",
-      "importance_score": 25,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Lists upcoming dramas without specific release dates or platforms.",
-      "last_ranked_at": "2026-12-29T13:57:45.231532+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914": {
-      "title": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed for Season 2",
-      "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/",
-      "canonical": "variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914",
-      "published_dt": "2026-12-29T00:00:00+06:00",
-      "published_date": "2026-12-29T00:00:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Peacock is set to unearth a second season of the Amy Poehler comedy “Dig.” The streamer announced Monday that it had ordered another 10-episode season of the show, which Poehler co-created with her “Parks and Recreation” pal Mike Schur. Poehler and Hugh Laurie star in the series, which takes place at an archaeological dig in […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/NUP_209611_00893_RF.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:44:00.926774+06:00",
-      "last_seen": "2026-12-29T00:44:00.926782+06:00",
-      "importance_score": 49,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "Hollywood",
-      "rank_reason": "Same renewal news as ID 10 with no specific release date, resulting in a low score.",
-      "last_ranked_at": "2026-12-29T22:20:34.785410+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128": {
-      "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
-      "url": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128/",
-      "canonical": "variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128",
-      "published_dt": "2026-12-28T22:34:33+06:00",
-      "published_date": "2026-12-28T22:34:33+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "SPOILER ALERT: This article contains spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” co-director Joe Russo is explaining that shocking post-credits scene, in which dinosaurs unexpectedly show up in the MCU. The scene, in which a Red Hulk is mounted on a ferocious dinosaur with a group of fellow Hulk riders behind him, […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_2885fb.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:44:01.062695+06:00",
-      "last_seen": "2026-12-29T00:44:01.062702+06:00",
-      "importance_score": 49,
-      "priority_type": "Theatrical Releases / Re-releases",
-      "priority_tier": 1,
-      "priority_rank": 5,
-      "sector": "Hollywood",
-      "rank_reason": "Provides spoiler details for a film currently in theaters; no new release information is given.",
-      "last_ranked_at": "2026-12-29T22:20:34.784362+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954": {
-      "title": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954/",
-      "canonical": "variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954",
-      "published_dt": "2026-12-28T18:28:17+06:00",
-      "published_date": "2026-12-28T18:28:17+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Malaysian actor Lee Sinje and Taiwan’s Caitlin Fang are playing a mother and her child in “The Daughter,” a Chinese-language body horror film that is now in production in Perak, Malaysia. It is the first feature from writer-director Guan Tian. The two actors, both winners at Taiwan’s Golden Horse Awards, were previously in Netflix’s “The […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/The-Daughter.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:44:01.746100+06:00",
-      "last_seen": "2026-12-29T00:44:01.746108+06:00",
-      "importance_score": 25,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Announces production start; no release window or platform disclosed.",
-      "last_ranked_at": "2026-12-29T13:57:45.231681+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/film/global/sundance-film-thirstygirl-chloe-zhao-paradise-city-sales-1236984907": {
-      "title": "Sundance Competition Film ‘Thirstygirl,’ Executive Produced by Chloé Zhao, Boarded by Paradise City Sales (EXCLUSIVE)",
-      "url": "https://variety.com/2026/film/global/sundance-film-thirstygirl-chloe-zhao-paradise-city-sales-1236984907/",
-      "canonical": "variety.com/2026/film/global/sundance-film-thirstygirl-chloe-zhao-paradise-city-sales-1236984907",
-      "published_dt": "2026-12-28T16:01:00+06:00",
-      "published_date": "2026-12-28T16:01:00+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Paradise City Sales has boarded international sales on “Thirstygirl,” the feature debut of French Filipino Chinese filmmaker Alexandra Qin, starring Brenda Song, Shirley Chen and Ed Harris. Executive produced by Oscar-winning filmmaker Chloé Zhao, the film is set to world premiere in the U.S. Dramatic Competition at the Sundance Film Festival. An irreverent road movie […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/yjwavk4kiThirstygirl_still_1.jpg.webp",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-29T00:44:01.860950+06:00",
-      "last_seen": "2026-12-29T00:44:01.860959+06:00",
-      "importance_score": 25,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
-      "sector": "International",
-      "rank_reason": "Notes sales board for a Sundance competition film; lacks a release schedule.",
-      "last_ranked_at": "2026-12-29T13:57:45.231831+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473": {
       "title": "Everything We Know About Netflix’s ‘The Corrections’ Adaptation So Far",
       "url": "https://deadline.com/feature/the-corrections-series-adaptation-netflix-news-updates-1237259473/",
@@ -1272,14 +1128,158 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2027-01-01T22:30:45.649774+06:00",
-      "last_seen": "2027-01-01T22:30:45.649785+06:00",
-      "importance_score": 36,
+      "last_seen": "2027-01-02T04:36:49.123948+06:00",
+      "importance_score": 35,
       "priority_type": "New Movie / Series Announcements",
       "priority_tier": 2,
       "priority_rank": 6,
       "sector": "International",
-      "rank_reason": "The article announces executive‑producer involvement but contains no release date, platform or theatrical window, so it cannot be treated as a publishable release story.",
-      "last_ranked_at": "2027-01-01T22:40:41.801193+06:00",
+      "rank_reason": "Announces production involvement but no release window, keeping the score below publishable level.",
+      "last_ranked_at": "2027-01-02T04:37:11.299712+06:00",
+      "learning_pattern": ""
+    },
+    "deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974": {
+      "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+      "url": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
+      "canonical": "deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974",
+      "published_dt": "2027-01-02T00:00:00+06:00",
+      "published_date": "2027-01-02T00:00:00+06:00",
+      "source": "Deadline",
+      "region": "Entertainment",
+      "excerpt": "Here is Deadline’s annual list of premiere dates for new and returning TV series. Updated daily, the roster covers hundreds of broadcast, cable and streaming programs debuting in 2027, many still listed as TBA (to be announced). It includes series premieres, season debuts, shows returning from hiatus and some one-offs such as live sports and […]",
+      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-premiere-dates-1.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-02T04:36:47.462017+06:00",
+      "last_seen": "2027-01-02T04:36:47.462033+06:00",
+      "importance_score": 35,
+      "priority_type": "Upcoming OTT Releases",
+      "priority_tier": 1,
+      "priority_rank": 3,
+      "sector": "Hollywood",
+      "rank_reason": "Provides a schedule overview without specific release confirmations for individual titles, thus low scoring.",
+      "last_ranked_at": "2027-01-02T04:37:11.299166+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/lists/best-movies-streaming-january-2027": {
+      "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+      "url": "https://variety.com/lists/best-movies-streaming-january-2027/",
+      "canonical": "variety.com/lists/best-movies-streaming-january-2027",
+      "published_dt": "2027-01-02T04:10:00+06:00",
+      "published_date": "2027-01-02T04:10:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime,” Pattinson’s buzzy A24 drama about “To Catch a Predator” host Chris Hansen. The movie was a box office hit in the fall with $65 million grossed at the […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDFJOR-EC005-MCDPRIM-EC083-MCDHOPE-EC060-1000.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-02T04:36:48.456530+06:00",
+      "last_seen": "2027-01-02T04:36:48.456550+06:00",
+      "importance_score": 100,
+      "priority_type": "OTT / Streaming Availability",
+      "priority_tier": 1,
+      "priority_rank": 1,
+      "sector": "Hollywood",
+      "rank_reason": "The article confirms that the A24 drama “Primetime” starring Robert Pattinson will be available on HBO Max, providing a clear release‑availability announcement for the streaming platform.",
+      "last_ranked_at": "2027-01-02T04:37:11.299085+06:00",
+      "learning_pattern": "low_value_editorial"
+    },
+    "variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744": {
+      "title": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
+      "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744/",
+      "canonical": "variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744",
+      "published_dt": "2027-01-02T01:29:00+06:00",
+      "published_date": "2027-01-02T01:29:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "Mark Rober is one of the most famous people on the planet, at least for those under the age of 30. Dubbed the Willy Wonka of engineering, Rober, a former NASA scientist, launched his eponymous YouTube channel in 2011. Fifteen years on, it boasts around 90 million subscribers, who tune in to watch videos titled […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Schooled-Mark-Rober.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-02T04:36:48.619872+06:00",
+      "last_seen": "2027-01-02T04:36:48.619891+06:00",
+      "importance_score": 35,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "The piece discusses the concept and casting of a new Netflix series but does not provide a release date or platform window, so it scores below the publishable threshold.",
+      "last_ranked_at": "2027-01-02T04:37:11.299467+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547": {
+      "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+      "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/",
+      "canonical": "variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547",
+      "published_dt": "2027-01-02T00:53:21+06:00",
+      "published_date": "2027-01-02T00:53:21+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted online, with kickoff scheduled for 1 p.m. PT/4 p.m. ET. It will also still be broadcast on ABC. Per the statement, […]",
+      "image": "https://variety.com/wp-content/uploads/2027/01/GettyImages-2312510941.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-02T04:36:48.689509+06:00",
+      "last_seen": "2027-01-02T04:36:48.689520+06:00",
+      "importance_score": 35,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
+      "sector": "International",
+      "rank_reason": "Sports event delay; not a release announcement for entertainment content, thus low scoring.",
+      "last_ranked_at": "2027-01-02T04:37:11.299265+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515": {
+      "title": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
+      "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
+      "canonical": "variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515",
+      "published_dt": "2027-01-02T00:46:00+06:00",
+      "published_date": "2027-01-02T00:46:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "In an unusual move, the freshman Bravo show “Small Town Trouble: Texas” has mysteriously been pulled from both the streaming service Peacock and from Bravo on Demand, not even appearing in search. Generally, Peacock viewers are able to watch even shows that have been canceled or, to use the Bravo term of art, “paused,” in […]",
+      "image": "https://variety.com/wp-content/uploads/2027/01/NUP_211100_00710.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-02T04:36:48.784447+06:00",
+      "last_seen": "2027-01-02T04:36:48.784460+06:00",
+      "importance_score": 35,
+      "priority_type": "Theatrical Releases / Re-releases",
+      "priority_tier": 1,
+      "priority_rank": 5,
+      "sector": "Hollywood",
+      "rank_reason": "The article reports a pull‑off, not a new release, so it remains below publishable score.",
+      "last_ranked_at": "2027-01-02T04:37:11.299352+06:00",
+      "learning_pattern": ""
+    },
+    "variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303": {
+      "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
+      "url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/",
+      "canonical": "variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303",
+      "published_dt": "2027-01-01T23:00:00+06:00",
+      "published_date": "2027-01-01T23:00:00+06:00",
+      "source": "Variety",
+      "region": "Entertainment",
+      "excerpt": "In case you missed it, Anne Hathaway had a massive 2026 at the movies. The Oscar winner’s individual box office gross surged to nearly $3 billion thanks to five movies: “The Odyssey,” “The Devil Wears Prada 2,” “Mother Mary,” “The End of Oak Street” and “Verity.” Plus, three of those five releases (“The Odyssey,” “Prada” […]",
+      "image": "https://variety.com/wp-content/uploads/2026/12/anne-hathaway-2026-movies.jpg",
+      "discovery": "rss",
+      "date_estimated": false,
+      "status": "pending",
+      "first_seen": "2027-01-02T04:36:48.938483+06:00",
+      "last_seen": "2027-01-02T04:36:48.938498+06:00",
+      "importance_score": 35,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
+      "sector": "Hollywood",
+      "rank_reason": "Focuses on past performance and awards speculation, not a concrete release announcement.",
+      "last_ranked_at": "2027-01-02T04:37:11.299583+06:00",
       "learning_pattern": ""
     }
   },
@@ -23608,6 +23608,18 @@
       "confidence": 0.6,
       "last_seen": "2027-01-01T13:56:58.942719+06:00",
       "headline": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences"
+    },
+    "evt_09d6c88bd3": {
+      "event_id": "evt_09d6c88bd3",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-02T04:37:11.307922+06:00",
+      "headline": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More"
     }
   },
   "posted_event_ids": [
@@ -41051,11 +41063,11 @@
       ]
     },
     "low_value_editorial": {
-      "observations": 13,
+      "observations": 14,
       "low_score_count": 13,
-      "total_score": 477,
-      "avg_score": 36.7,
-      "last_seen": "2026-12-31T22:04:58.404643+06:00",
+      "total_score": 577,
+      "avg_score": 41.2,
+      "last_seen": "2027-01-02T04:37:11.299872+06:00",
       "examples": [
         {
           "title": "29 Best Movies New to Streaming in December: ‘Cliff Booth,’ ‘La Bola Negra,’ ‘Practical Magic 2’ and Does ‘Spider-Man: Brand New Day’ Finall",
@@ -41120,110 +41132,6 @@
     }
   },
   "score_history": [
-    {
-      "title": "Gen Z Loves Movies, TikTok Sells Tickets and More Findings From Cinema United’s 2026 Impact Report",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:58:00.098680+06:00"
-    },
-    {
-      "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
-      "score": 34,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:58:00.098783+06:00"
-    },
-    {
-      "title": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE",
-      "score": 43,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:58:00.098884+06:00"
-    },
-    {
-      "title": "Everything We Know About ‘The Pitt’ Season 3 So Far",
-      "score": 36,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-23T12:58:00.098971+06:00"
-    },
-    {
-      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-23T20:44:21.923426+06:00"
-    },
-    {
-      "title": "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexua",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-23T20:44:21.923525+06:00"
-    },
-    {
-      "title": "Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-23T20:44:21.923627+06:00"
-    },
-    {
-      "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Sh",
-      "score": 40,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-23T20:44:21.923741+06:00"
-    },
-    {
-      "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-23T20:44:21.923837+06:00"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Lis",
-      "score": 36,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-23T20:44:21.923933+06:00"
-    },
-    {
-      "title": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE",
-      "score": 43,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-12-23T20:44:21.924016+06:00"
-    },
-    {
-      "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
-      "score": 41,
-      "pattern": "routine_interview",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-23T20:44:21.924192+06:00"
-    },
-    {
-      "title": "Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal",
-      "score": 28,
-      "pattern": "",
-      "priority_type": "OTT / Streaming Availability",
-      "source": "Variety",
-      "seen_at": "2026-12-23T20:44:49.389392+06:00"
-    },
     {
       "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming U",
       "score": 28,
@@ -45119,18 +45027,122 @@
       "priority_type": "New Movie / Series Announcements",
       "source": "Variety",
       "seen_at": "2027-01-01T22:40:41.801836+06:00"
+    },
+    {
+      "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were Al",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:36:47.032742+06:00"
+    },
+    {
+      "title": "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertai",
+      "score": 32,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2027-01-02T04:36:47.032855+06:00"
+    },
+    {
+      "title": "‘The Rookie North’ Star Jay Ellis Talks Playing Black Cop On TV In 2027, Teases Multiple ‘The Rookie’ Crossovers, Including Tim & Lucy Visit",
+      "score": 38,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2027-01-02T04:36:47.032956+06:00"
+    },
+    {
+      "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantas",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:36:47.033050+06:00"
+    },
+    {
+      "title": "‘The Rookie’: Nathan Fillion Reveals Pete Davidson Return, Teases More Visits, “All Out” S9 Premiere, Talks Eclipsing ‘Castle’ Run & Who May",
+      "score": 23,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2027-01-02T04:36:47.033154+06:00"
+    },
+    {
+      "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Dif",
+      "score": 26,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:36:47.033243+06:00"
+    },
+    {
+      "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+      "score": 100,
+      "pattern": "low_value_editorial",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:37:11.299874+06:00"
+    },
+    {
+      "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Deadline",
+      "seen_at": "2027-01-02T04:37:11.299960+06:00"
+    },
+    {
+      "title": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:37:11.300045+06:00"
+    },
+    {
+      "title": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:37:11.300155+06:00"
+    },
+    {
+      "title": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run O",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:37:11.300258+06:00"
+    },
+    {
+      "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:37:11.300365+06:00"
+    },
+    {
+      "title": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2027-01-02T04:37:11.300461+06:00"
     }
   ],
   "adaptive_metrics": {
     "raw_discovered": 47,
-    "pre_cerebras_rejected": 37786,
-    "hard_rejected": 13772,
+    "pre_cerebras_rejected": 37871,
+    "hard_rejected": 13805,
     "duplicate_rejected": 255,
-    "learned_rejected": 23759,
-    "passed_to_cerebras": 5293,
-    "cerebras_ranked": 12099,
+    "learned_rejected": 23811,
+    "passed_to_cerebras": 5301,
+    "cerebras_ranked": 12106,
     "published": 1067,
-    "estimated_candidates_avoided": 37786
+    "estimated_candidates_avoided": 37871
   },
   "source_quality": {
     "collider.com": {
@@ -45162,11 +45174,11 @@
       "last_seen": "2026-09-08T11:49:09.577970+06:00"
     },
     "deadline.com": {
-      "observations": 5592,
-      "low_score_count": 4544,
-      "total_score": 280385,
+      "observations": 5593,
+      "low_score_count": 4545,
+      "total_score": 280420,
       "avg_score": 50.1,
-      "last_seen": "2027-01-01T04:30:46.323228+06:00"
+      "last_seen": "2027-01-02T04:37:11.300486+06:00"
     },
     "thewrap.com": {
       "observations": 16,
@@ -45183,11 +45195,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5807,
-      "low_score_count": 4809,
-      "total_score": 275278,
+      "observations": 5813,
+      "low_score_count": 4814,
+      "total_score": 275553,
       "avg_score": 47.4,
-      "last_seen": "2027-01-01T22:40:41.801870+06:00"
+      "last_seen": "2027-01-02T04:37:11.300509+06:00"
     },
     "indiewire.com": {
       "observations": 10,
