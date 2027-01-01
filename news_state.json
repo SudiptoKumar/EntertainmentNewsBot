@@ -1,200 +1,152 @@
 {
   "feeds": {
     "https://deadline.com/feed/": {
-      "etag": "W/\"0baf51f1162a77cd813d24b9e33265d4\"",
-      "last_modified": "Thu, 31 Dec 2026 22:29:16 GMT",
-      "last_checked": "2027-01-01T04:30:13.853568+06:00",
+      "etag": "W/\"e6acd6630c80ee5a53f04ddb2395d8ee\"",
+      "last_modified": "Fri, 01 Jan 2027 05:20:18 GMT",
+      "last_checked": "2027-01-01T13:56:37.875464+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://variety.com/feed/": {
-      "etag": "W/\"8b9dfc238f8b93e6340e89cc54198293\"",
-      "last_modified": "Thu, 31 Dec 2026 22:25:59 GMT",
-      "last_checked": "2027-01-01T04:30:15.294146+06:00",
+      "etag": "W/\"e5f1908640eb7411245f9c5dbf367f45\"",
+      "last_modified": "Fri, 01 Jan 2027 06:15:18 GMT",
+      "last_checked": "2027-01-01T13:56:38.767819+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.hollywoodreporter.com/feed/": {
-      "etag": "W/\"cceacb539b0875247f70873f35ba609f\"",
-      "last_modified": "Thu, 31 Dec 2026 22:29:43 GMT",
-      "last_checked": "2027-01-01T04:30:16.991776+06:00",
+      "etag": "W/\"507ea362b14d8722c68638f255319815\"",
+      "last_modified": "Fri, 01 Jan 2027 06:09:48 GMT",
+      "last_checked": "2027-01-01T13:56:39.714643+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.thewrap.com/feed/": {
-      "etag": "\"9a26857d0a4a7b97fa1f2f151d8dac6b\"",
-      "last_modified": "Thu, 31 Dec 2026 22:26:19 GMT",
-      "last_checked": "2027-01-01T04:30:18.171917+06:00",
+      "etag": "\"b79f7e375bf9eea4cc03ab829ec92117\"",
+      "last_modified": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "last_checked": "2027-01-01T13:56:40.342605+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.indiewire.com/feed/": {
       "etag": "W/\"b6103e1e424d4f40919fef65b5438d1e\"",
       "last_modified": "Thu, 31 Dec 2026 21:04:13 GMT",
-      "last_checked": "2027-01-01T04:30:19.292615+06:00",
+      "last_checked": "2027-01-01T13:56:41.197500+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://collider.com/feed/": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T04:30:20.166772+06:00",
+      "last_checked": "2027-01-01T13:56:41.548656+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://tvline.com/feed/": {
-      "etag": "\"f08b64df1e8c10b2d412c47ef20cf1c5\"",
-      "last_modified": "Thu, 31 Dec 2026 16:12:00 GMT",
-      "last_checked": "2027-01-01T04:30:21.329511+06:00",
+      "etag": "\"028c6e8e609a488a2a04fbc77e15235e\"",
+      "last_modified": "Thu, 31 Dec 2026 22:12:00 GMT",
+      "last_checked": "2027-01-01T13:56:42.475062+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.ottplay.com/rss": {
       "etag": "\"b5496c89c58ff0f5d07d64a68d4efe07\"",
       "last_modified": "Thu, 27 May 2021 12:38:49 GMT",
-      "last_checked": "2027-01-01T04:30:23.027107+06:00",
+      "last_checked": "2027-01-01T13:56:43.024401+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.filmibeat.com/rss/feeds/filmibeat-news.xml": {
       "etag": null,
-      "last_modified": "Thu, 31 Dec 2026 22:30:23 GMT",
-      "last_checked": "2027-01-01T04:30:23.854467+06:00",
+      "last_modified": "Fri, 01 Jan 2027 07:54:25 GMT",
+      "last_checked": "2027-01-01T13:56:43.488131+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.pinkvilla.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T04:30:24.354215+06:00",
+      "last_checked": "2027-01-01T13:56:44.033310+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.bollywoodhungama.com/feed/": {
-      "etag": "\"19673f66db518a7562c917d6a82ef45c\"",
-      "last_modified": "Thu, 31 Dec 2026 18:53:02 GMT",
-      "last_checked": "2027-01-01T04:30:25.930707+06:00",
+      "etag": "\"0677d54b3512ff8195e85e9798f73bc4\"",
+      "last_modified": "Fri, 01 Jan 2027 07:15:54 GMT",
+      "last_checked": "2027-01-01T13:56:44.323863+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.gadgets360.com/entertainment/rss": {
-      "last_checked": "2027-01-01T04:30:27.550729+06:00",
-      "fail_count": 336,
+      "last_checked": "2027-01-01T13:56:45.849412+06:00",
+      "fail_count": 337,
       "alerted": true
     },
     "https://www.soompi.com/feed": {
-      "etag": "W/\"9f9c1623c4b606fae42f299ccf64d3d6\"",
-      "last_modified": "Thu, 31 Dec 2026 17:46:27 GMT",
-      "last_checked": "2027-01-01T04:30:27.798037+06:00",
+      "etag": "W/\"f9be9ee7f59d9674abed7df734f63ea8\"",
+      "last_modified": "Fri, 01 Jan 2027 07:44:08 GMT",
+      "last_checked": "2027-01-01T13:56:46.133482+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.whats-on-netflix.com/feed/": {
       "etag": null,
       "last_modified": "Thu, 31 Dec 2026 18:53:08 GMT",
-      "last_checked": "2027-01-01T04:30:29.551776+06:00",
+      "last_checked": "2027-01-01T13:56:47.929523+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.netflix.com/tudum/rss.xml": {
-      "last_checked": "2027-01-01T04:30:30.997703+06:00",
-      "fail_count": 336,
+      "last_checked": "2027-01-01T13:56:48.466069+06:00",
+      "fail_count": 337,
       "alerted": true
     },
     "https://press.wbd.com/us/en/rss": {
-      "last_checked": "2027-01-01T04:30:31.292888+06:00",
-      "fail_count": 336,
+      "last_checked": "2027-01-01T13:56:48.830781+06:00",
+      "fail_count": 337,
       "alerted": true
     },
     "https://www.apple.com/tv-pr/newsroom/feed/": {
-      "last_checked": "2027-01-01T04:30:31.563364+06:00",
-      "fail_count": 336,
+      "last_checked": "2027-01-01T13:56:49.151336+06:00",
+      "fail_count": 337,
       "alerted": true
     },
     "https://www.aboutamazon.com/rss": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T04:30:31.665014+06:00",
+      "last_checked": "2027-01-01T13:56:49.391953+06:00",
       "fail_count": 0,
       "alerted": false
     },
     "https://www.marvel.com/articles/feed": {
-      "last_checked": "2027-01-01T04:30:32.449527+06:00",
-      "fail_count": 336,
+      "last_checked": "2027-01-01T13:56:50.306281+06:00",
+      "fail_count": 337,
       "alerted": true
     },
     "https://www.dc.com/blog/rss.xml": {
       "etag": null,
       "last_modified": null,
-      "last_checked": "2027-01-01T04:30:33.374083+06:00",
-      "fail_count": 8,
+      "last_checked": "2027-01-01T13:56:51.316772+06:00",
+      "fail_count": 9,
       "alerted": true
     },
     "https://www.sonypictures.com/rss": {
-      "last_checked": "2027-01-01T04:30:33.760695+06:00",
-      "fail_count": 336,
+      "last_checked": "2027-01-01T13:56:51.705669+06:00",
+      "fail_count": 337,
       "alerted": true
     },
     "https://www.paramount.com/rss": {
-      "last_checked": "2027-01-01T04:30:33.804816+06:00",
-      "fail_count": 336,
+      "last_checked": "2027-01-01T13:56:51.859742+06:00",
+      "fail_count": 337,
       "alerted": true
     },
     "https://www.universalpictures.com/rss": {
-      "last_checked": "2027-01-01T04:30:34.143721+06:00",
-      "fail_count": 336,
+      "last_checked": "2027-01-01T13:56:52.091855+06:00",
+      "fail_count": 337,
       "alerted": true
     }
   },
   "queue": {
-    "deadline.com/2026/12/horror-movies-2027-release-dates-1236690410": {
-      "title": "Horror Movies’ Next Wave: What’s Coming In 2027, From Auteur Nightmares To Indie Breakouts",
-      "url": "https://deadline.com/2026/12/horror-movies-2027-release-dates-1236690410/",
-      "canonical": "deadline.com/2026/12/horror-movies-2027-release-dates-1236690410",
-      "published_dt": "2026-12-28T03:30:00+06:00",
-      "published_date": "2026-12-28T03:30:00+06:00",
-      "source": "Deadline",
-      "region": "Entertainment",
-      "excerpt": "It was another strong year for horror in 2026, with the genre bringing in more than $1 billion at the domestic box office, spearheaded by indie breakouts from Curry Barker with Obsession and Kane Parsons with Backrooms, two filmmakers who honed their craft on YouTube before making their mark on the big screen. The unveiling […]",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Horror.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T13:50:58.491937+06:00",
-      "last_seen": "2026-12-28T13:50:58.491949+06:00",
-      "importance_score": 35,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
-      "sector": "Hollywood",
-      "rank_reason": "Discusses upcoming horror releases for 2027 without specific titles, dates, or platforms, so it does not meet release‑only publishing standards.",
-      "last_ranked_at": "2026-12-29T00:44:25.331976+06:00",
-      "learning_pattern": ""
-    },
-    "variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835": {
-      "title": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
-      "url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/",
-      "canonical": "variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835",
-      "published_dt": "2026-12-28T06:19:48+06:00",
-      "published_date": "2026-12-28T06:19:48+06:00",
-      "source": "Variety",
-      "region": "Entertainment",
-      "excerpt": "Kit Harington, who will appear in Season 2 of HBO’s “Harry Potter” TV series as Gilderoy Lockhart, has issued a statement on author J.K. Rowling’s controversial beliefs regarding the transgender community, which is that he actually won’t be discussing the matter at all, or at least not in time-constrained interviews. Speaking with The Independent, the […]",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2272789827.jpg",
-      "discovery": "rss",
-      "date_estimated": false,
-      "status": "pending",
-      "first_seen": "2026-12-28T13:50:59.456211+06:00",
-      "last_seen": "2026-12-28T13:50:59.456231+06:00",
-      "importance_score": 25,
-      "priority_type": "Season Renewals / New Season Updates",
-      "priority_tier": 2,
-      "priority_rank": 7,
-      "sector": "Hollywood",
-      "rank_reason": "Provides a comment from Kit Harington about controversy; no release information, making it non‑publishable.",
-      "last_ranked_at": "2026-12-29T00:44:25.332493+06:00",
-      "learning_pattern": ""
-    },
     "deadline.com/2026/12/dig-renewed-season-2-peacock-1237259145": {
       "title": "‘Dig’ Renewed For Season 2 At Peacock",
       "url": "https://deadline.com/2026/12/dig-renewed-season-2-peacock-1237259145/",
@@ -1248,14 +1200,14 @@
       "date_estimated": false,
       "status": "pending",
       "first_seen": "2026-12-31T22:04:42.179509+06:00",
-      "last_seen": "2027-01-01T04:30:31.872506+06:00",
-      "importance_score": 100,
-      "priority_type": "Upcoming OTT Releases",
-      "priority_tier": 1,
-      "priority_rank": 3,
+      "last_seen": "2027-01-01T13:56:49.544717+06:00",
+      "importance_score": 90,
+      "priority_type": "New Movie / Series Announcements",
+      "priority_tier": 2,
+      "priority_rank": 6,
       "sector": "Hollywood",
-      "rank_reason": "Announces multiple new titles with release windows on Prime Video in January 2027, providing clear dates and platform details.",
-      "last_ranked_at": "2027-01-01T04:30:46.320544+06:00",
+      "rank_reason": "Announces multiple titles with release window and platform, providing clear release information.",
+      "last_ranked_at": "2027-01-01T13:56:58.940368+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996": {
@@ -1273,13 +1225,13 @@
       "status": "pending",
       "first_seen": "2027-01-01T04:30:16.523526+06:00",
       "last_seen": "2027-01-01T04:30:16.523543+06:00",
-      "importance_score": 35,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "importance_score": 80,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
       "sector": "Hollywood",
-      "rank_reason": "Provides analysis of stock movements but does not announce any new release.",
-      "last_ranked_at": "2027-01-01T04:30:46.320647+06:00",
+      "rank_reason": "Provides analysis of stock movements without any specific release details, thus low relevance for release‑only channel.",
+      "last_ranked_at": "2027-01-01T13:56:58.940122+06:00",
       "learning_pattern": ""
     },
     "variety.com/2026/film/news/cliff-booth-novelization-quentin-tarantino-book-differences-1236987100": {
@@ -1297,13 +1249,13 @@
       "status": "pending",
       "first_seen": "2027-01-01T04:30:16.943134+06:00",
       "last_seen": "2027-01-01T04:30:16.943152+06:00",
-      "importance_score": 31,
-      "priority_type": "New Movie / Series Announcements",
-      "priority_tier": 2,
-      "priority_rank": 6,
+      "importance_score": 80,
+      "priority_type": "Release Date Confirmations",
+      "priority_tier": 1,
+      "priority_rank": 4,
       "sector": "Hollywood",
-      "rank_reason": "Discusses a novelization and book‑film differences without a release date for a new title.",
-      "last_ranked_at": "2027-01-01T04:30:46.320781+06:00",
+      "rank_reason": "Focuses on book/film analysis without announcing a new release date or platform, so it scores low for publishable release content.",
+      "last_ranked_at": "2027-01-01T13:56:58.940258+06:00",
       "learning_pattern": ""
     }
   },
@@ -1332,31 +1284,6 @@
       "selected_at": "2026-12-03T04:31:28.720295+06:00",
       "status": "published",
       "message_id": 1339
-    },
-    "sakamoto_days_s2_release_2027": {
-      "event_id": "sakamoto_days_s2_release_2027",
-      "canonical_url": "netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news",
-      "original_url": "https://www.netflix.com/tudum/articles/sakamoto-days-season-2-release-date-news",
-      "source": "Netflix Tudum",
-      "region": "Entertainment",
-      "topic": "New Season Releases",
-      "institution": "Netflix",
-      "event_cluster_id": "evt_b15c99ecc6",
-      "event_confidence": 0.6,
-      "event_source_count": 1,
-      "headline": "Sakamoto Days",
-      "summary": "Season 2 of the anime Sakamoto Days will stream on Netflix on Jan 18 2027.",
-      "highlights": [
-        "New characters introduced: teacher Etsuko Satoda, student Amane Yotsumura, and Satoru Yatsumura",
-        "The plot follows Sakamoto and Shin infiltrating the assassin school JCC to hunt the mysterious ‘X’",
-        "Season 1 parts are currently available on Netflix"
-      ],
-      "concepts": [],
-      "key_numbers": [],
-      "published_at": "2026-12-02T05:25:11+06:00",
-      "selected_at": "2026-12-03T04:31:33.862214+06:00",
-      "status": "published",
-      "message_id": 1340
     },
     "kennedy_release_2027_03_25": {
       "event_id": "kennedy_release_2027_03_25",
@@ -23644,7 +23571,7 @@
       ],
       "source_count": 1,
       "confidence": 0.6,
-      "last_seen": "2027-01-01T04:30:46.353917+06:00",
+      "last_seen": "2027-01-01T13:56:58.942722+06:00",
       "headline": "What’s new on Prime Video in January 2027, including romantic comedy ‘You Deserve Each Other’ and Viking drama ‘Bloodaxe’"
     },
     "evt_9184a595cc": {
@@ -23658,6 +23585,30 @@
       "confidence": 0.6,
       "last_seen": "2026-12-31T22:04:58.461900+06:00",
       "headline": "What’s New on Netflix for January 2027"
+    },
+    "evt_0582773d5a": {
+      "event_id": "evt_0582773d5a",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T13:56:58.942713+06:00",
+      "headline": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More"
+    },
+    "evt_bfe9061ef9": {
+      "event_id": "evt_bfe9061ef9",
+      "topic": "Release Dates",
+      "region": "Entertainment",
+      "sources": [
+        "Variety"
+      ],
+      "source_count": 1,
+      "confidence": 0.6,
+      "last_seen": "2027-01-01T13:56:58.942719+06:00",
+      "headline": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Differences"
     }
   },
   "posted_event_ids": [
@@ -25043,15 +24994,6 @@
         "Theatrical Releases / Re-releases": "2026-12-25T13:40:53.503542+06:00"
       },
       "last_published_at": "2026-12-25T13:40:53.503540+06:00"
-    },
-    "new york muslim film festival": {
-      "title": "New York Muslim Film Festival",
-      "sector": "International",
-      "first_published_at": "2026-10-03T12:18:16.348083+06:00",
-      "published_events": {
-        "New Movie / Series Announcements": "2026-10-03T12:18:16.348091+06:00"
-      },
-      "last_published_at": "2026-10-03T12:18:16.348088+06:00"
     },
     "father father": {
       "title": "Father Father",
@@ -41216,102 +41158,6 @@
   },
   "score_history": [
     {
-      "title": "Livelier 2026 Moviegoing Fueled By Theater Reinvestment, Strong Slate, Says Cinema United",
-      "score": 21,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Deadline",
-      "seen_at": "2026-12-23T03:16:43.082782+06:00"
-    },
-    {
-      "title": "Gen Z Loves Movies, TikTok Sells Tickets and More Findings From Cinema United’s 2026 Impact Report",
-      "score": 21,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-23T03:16:43.082879+06:00"
-    },
-    {
-      "title": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-12-23T03:16:43.082978+06:00"
-    },
-    {
-      "title": "Tinx Reflects On Hosting ‘The Circle’ After Finale: “Cannot Believe It’s Over”",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-23T03:16:43.083085+06:00"
-    },
-    {
-      "title": "Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for ‘Dune’: ‘I Know I Did Disney Before, But I Can Do Other Things",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:56:32.819284+06:00"
-    },
-    {
-      "title": "Blake Ritson Talks ‘The Gilded Age’ Season 4 Surprise Ending For Oscar, Finding Love In Lavender Marriage & His Character’s Possible Bisexua",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-23T12:56:32.819387+06:00"
-    },
-    {
-      "title": "Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia",
-      "score": 0,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Deadline",
-      "seen_at": "2026-12-23T12:56:32.819479+06:00"
-    },
-    {
-      "title": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Sh",
-      "score": 40,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:56:32.819598+06:00"
-    },
-    {
-      "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional",
-      "score": 35,
-      "pattern": "",
-      "priority_type": "Release Date Confirmations",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:56:32.819699+06:00"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Stars Say Russo Brothers Gave Opposing Direction on Set; One Would Say ‘Do One Thing,’ While the Other Said, ‘Don’t Lis",
-      "score": 36,
-      "pattern": "",
-      "priority_type": "New Movie / Series Announcements",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:56:32.819799+06:00"
-    },
-    {
-      "title": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE",
-      "score": 31,
-      "pattern": "",
-      "priority_type": "Season Renewals / New Season Updates",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:56:32.819892+06:00"
-    },
-    {
-      "title": "Sundance-Bound ‘Memorial,’ Starring ‘Sirat’s’ Sergi López, Picked Up by Films Boutique (EXCLUSIVE)",
-      "score": 86,
-      "pattern": "",
-      "priority_type": "Theatrical Releases / Re-releases",
-      "source": "Variety",
-      "seen_at": "2026-12-23T12:58:00.097445+06:00"
-    },
-    {
       "title": "Jordanian Underworld Crime Thriller ‘Boomah’ Lights Up B.O. As Female Gangster Protagonist Delights & Divides Nation",
       "score": 37,
       "pattern": "",
@@ -45214,18 +45060,114 @@
       "priority_type": "New Movie / Series Announcements",
       "source": "Deadline",
       "seen_at": "2027-01-01T04:30:46.323126+06:00"
+    },
+    {
+      "title": "Ten Buzzy UK Dramas Arriving In 2027, From ‘The Crown’ Creator’s New Netflix Show To The Return Of ‘Doctor Foster’ & Prime Video’s Next Book",
+      "score": 25,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2027-01-01T13:56:37.704368+06:00"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpec",
+      "score": 49,
+      "pattern": "",
+      "priority_type": "Theatrical Releases / Re-releases",
+      "source": "Variety",
+      "seen_at": "2027-01-01T13:56:37.704475+06:00"
+    },
+    {
+      "title": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIV",
+      "score": 25,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2027-01-01T13:56:37.704578+06:00"
+    },
+    {
+      "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were Al",
+      "score": 45,
+      "pattern": "",
+      "priority_type": "Upcoming OTT Releases",
+      "source": "Variety",
+      "seen_at": "2027-01-01T13:56:37.704685+06:00"
+    },
+    {
+      "title": "78 Movies That Could Light Up Festivals In 2027, From Pedro Pascal’s Gay Romance To Billie Eilish’s Movie Debut & Long-Awaited ‘The Entertai",
+      "score": 32,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Deadline",
+      "seen_at": "2027-01-01T13:56:37.704801+06:00"
+    },
+    {
+      "title": "‘The Rookie North’ Star Jay Ellis Talks Playing Black Cop On TV In 2027, Teases Multiple ‘The Rookie’ Crossovers, Including Tim & Lucy Visit",
+      "score": 38,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Deadline",
+      "seen_at": "2027-01-01T13:56:37.704903+06:00"
+    },
+    {
+      "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantas",
+      "score": 35,
+      "pattern": "",
+      "priority_type": "OTT / Streaming Availability",
+      "source": "Variety",
+      "seen_at": "2027-01-01T13:56:37.705001+06:00"
+    },
+    {
+      "title": "‘The Rookie’: Nathan Fillion Reveals Pete Davidson Return, Teases More Visits, “All Out” S9 Premiere, Talks Eclipsing ‘Castle’ Run & Who May",
+      "score": 23,
+      "pattern": "",
+      "priority_type": "Season Renewals / New Season Updates",
+      "source": "Deadline",
+      "seen_at": "2027-01-01T13:56:37.705103+06:00"
+    },
+    {
+      "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Dif",
+      "score": 31,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Variety",
+      "seen_at": "2027-01-01T13:56:37.705197+06:00"
+    },
+    {
+      "title": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2027-01-01T13:56:58.940537+06:00"
+    },
+    {
+      "title": "Does Cliff Booth Survive His ‘Mis-Adventures’? How Quentin Tarantino Definitively Answers That in His Novelization, Plus Other Book/Film Dif",
+      "score": 80,
+      "pattern": "",
+      "priority_type": "Release Date Confirmations",
+      "source": "Variety",
+      "seen_at": "2027-01-01T13:56:58.940639+06:00"
+    },
+    {
+      "title": "What’s new on Prime Video in January 2027, including romantic comedy ‘You Deserve Each Other’ and Viking drama ‘Bloodaxe’",
+      "score": 90,
+      "pattern": "",
+      "priority_type": "New Movie / Series Announcements",
+      "source": "Prime Video / Amazon News",
+      "seen_at": "2027-01-01T13:56:58.940708+06:00"
     }
   ],
   "adaptive_metrics": {
-    "raw_discovered": 48,
-    "pre_cerebras_rejected": 37588,
-    "hard_rejected": 13667,
+    "raw_discovered": 46,
+    "pre_cerebras_rejected": 37680,
+    "hard_rejected": 13720,
     "duplicate_rejected": 255,
-    "learned_rejected": 23666,
-    "passed_to_cerebras": 5291,
-    "cerebras_ranked": 12093,
+    "learned_rejected": 23705,
+    "passed_to_cerebras": 5292,
+    "cerebras_ranked": 12096,
     "published": 1067,
-    "estimated_candidates_avoided": 37588
+    "estimated_candidates_avoided": 37680
   },
   "source_quality": {
     "collider.com": {
@@ -45278,11 +45220,11 @@
       "last_seen": "2026-09-08T21:05:13.366232+06:00"
     },
     "variety.com": {
-      "observations": 5802,
+      "observations": 5804,
       "low_score_count": 4806,
-      "total_score": 275026,
+      "total_score": 275186,
       "avg_score": 47.4,
-      "last_seen": "2027-01-01T04:30:46.323222+06:00"
+      "last_seen": "2027-01-01T13:56:58.940739+06:00"
     },
     "indiewire.com": {
       "observations": 10,
@@ -45320,11 +45262,11 @@
       "last_seen": "2026-09-27T01:36:45.714238+06:00"
     },
     "aboutamazon.com": {
-      "observations": 78,
+      "observations": 79,
       "low_score_count": 43,
-      "total_score": 5397,
-      "avg_score": 69.2,
-      "last_seen": "2027-01-01T04:30:46.323169+06:00"
+      "total_score": 5487,
+      "avg_score": 69.5,
+      "last_seen": "2027-01-01T13:56:58.940747+06:00"
     },
     "marvel.com": {
       "observations": 6,
